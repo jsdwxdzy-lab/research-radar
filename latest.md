@@ -1,25 +1,25 @@
-# 科研雷达 · 2026-11-28（周六）
+# 科研雷达 · 2026-11-29（周日）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 18:18 · 抓取窗口 11-27 02:18 → 现在 · 候选 745 → 本轮入库 31 → 今日累计 **2**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 08:08 · 抓取窗口 11-27 16:08 → 现在 · 候选 762 → 本轮入库 39 → 今日累计 **2**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：New Forms of Pyridine-2,6-Dicarboxylic Acid Hydrazide Oxo-Quinazoline: The Story of Polymo…（8.6）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（34 篇）
-- **构成**：分子晶体结构预测（CSP）与能量图景 1 · 化学相关生成模型（分子、材料与反应） 1
+- **最高相关度**：klasp: Performance-Portable Crystal Structure Prediction with Distributed Multipoles and M…（14.2）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（33 篇）
+- **构成**：分子晶体结构预测（CSP）与能量图景 1 · 手性分子与分子晶体 1
 
 ## 今日最值得看
 
-1. **[New Forms of Pyridine-2,6-Dicarboxylic Acid Hydrazide Oxo-Quinazoline: The Story of Polymorphism, Solvatomorphism, and Related Transformations](https://doi.org/10.1021/acs.cgd.6c00982)**
-   `CSP` · *Crystal Growth & Design* · 2026-11-27
-   <sub>命中：crystal structure、polymorphism、polymorph</sub>
-   > Solvent- and/or temperature-induced phase transformations are of considerable importance in pharmaceutical and materials chemistry because they can significantly alter the physicochemical properties of compounds.
+1. **[klasp: Performance-Portable Crystal Structure Prediction with Distributed Multipoles and Machine-Learned Interatomic Potentials](https://doi.org/10.26434/chemrxiv.15012881/v1)**
+   `CSP` · *ChemRxiv* · 2026-11-26
+   <sub>命中：crystal structure prediction (csp)、crystal structure prediction、molecular crystals、crystal structure、lattice energy</sub>
+   > Crystal structure prediction (CSP) of molecular crystals commonly begins with the lattice energy minimisation of very large numbers of trial structures, treating molecules as rigid bodies interacting through distributed multipoles and an empirical repulsion–dispersion potential.
 
-2. **[LeMat-GenBench: a unified evaluation framework for crystal generative models](https://doi.org/10.1038/s41524-026-02342-0)**
-   `生成模型` `生成设计` · *npj Computational Materials* · 2026-11-28
-   <sub>命中：generative models、inverse design</sub>
-   > Generative machine learning (ML) models hold great promise for accelerating materials discovery through the inverse design of inorganic crystals, enabling an unprecedented exploration of chemical space.
+2. **[Crystal-Structure-Guided Enantioselective Binding of Kynurenine by a Chiral Cd(II)−IMP−Phen Coordination Polymer](https://doi.org/10.1021/acs.cgd.6c01179)**
+   `手性晶体` · *Crystal Growth & Design* · 2026-11-28
+   <sub>命中：chiral molecular、enantiomeric、chirality、chiral</sub>
+   > A chiral cadmium−inosine monophosphate−phen coordination polymer, CP-1, was designed as a crystal-structure-guided host for enantioselective recognition of kynurenine (KYN). CP-1 forms a 1D phosphate-bridged chain. Two chains assemble into a 2D supramolecular network through π−π stacking between phen units.
 
 ## 按主题展开
 
@@ -35,21 +35,21 @@ _（窗口内没有命中关注主题的新闻）_
 
 ## 会议与活动（未来 120 天，日期以官网为准）
 
-- **12-01**（3 天后）[MRS Fall Meeting](https://www.mrs.org/fall-meeting) — 材料计算与 AI 相关 session
-- **12-08**（10 天后）[NeurIPS + ML4PS / AI4Science workshops](https://neurips.cc/) — 机器学习与物理科学交叉方法的最新动向
-- **03-10**（102 天后）[APS March Meeting](https://www.aps.org/meetings/march) — 凝聚态/材料模拟大本营，MLIP 与晶体方法学分会场集中
-- **03-20**（112 天后）[ACS Spring National Meeting](https://www.acs.org/meetings.html) — COMP 分会（计算化学）与晶体学相关 symposium
+- **12-01**（2 天后）[MRS Fall Meeting](https://www.mrs.org/fall-meeting) — 材料计算与 AI 相关 session
+- **12-08**（9 天后）[NeurIPS + ML4PS / AI4Science workshops](https://neurips.cc/) — 机器学习与物理科学交叉方法的最新动向
+- **03-10**（101 天后）[APS March Meeting](https://www.aps.org/meetings/march) — 凝聚态/材料模拟大本营，MLIP 与晶体方法学分会场集中
+- **03-20**（111 天后）[ACS Spring National Meeting](https://www.acs.org/meetings.html) — COMP 分会（计算化学）与晶体学相关 symposium
 
 ## 运行健康
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 667 | ok |
-| crossref | 54 | ok |
-| openalex | 27 | ok |
-| rss | 107 | ok |
+| arxiv | 645 | ok |
+| crossref | 66 | ok |
+| openalex | 58 | ok |
+| rss | 108 | ok |
 | github | 0 | ok |
 
-> 原始 855 → 去重 745 → 剔除标题噪声 9 → 低相关度 705 → 入库 31。
+> 原始 877 → 去重 762 → 剔除标题噪声 17 → 低相关度 706 → 入库 39。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
