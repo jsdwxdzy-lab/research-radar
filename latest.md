@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-11-30（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 17:02 · 抓取窗口 11-29 01:02 → 现在 · 候选 739 → 本轮入库 58 → 今日累计 **12**（本次 +5） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 19:30 · 抓取窗口 11-29 03:30 → 现在 · 候选 839 → 本轮入库 62 → 今日累计 **14**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learnin…（6.7）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
-- **构成**：化学相关生成模型（分子、材料与反应） 4 · 机器学习势与通用势函数（MLIP / UMA） 4 · 分子晶体结构预测（CSP）与能量图景 2 · 晶体生成模型与逆向设计 1 · 生成模型相关数学 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（30 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 6 · 化学相关生成模型（分子、材料与反应） 4 · 分子晶体结构预测（CSP）与能量图景 2 · 晶体生成模型与逆向设计 1 · 生成模型相关数学 1
 
 ## 今日最值得看
 
@@ -31,15 +31,15 @@
    <sub>命中：machine-learned interatomic potential、interatomic potential、active learning</sub>
    > Predicting the relative stability of molecular crystals requires free energies that account for nuclear quantum motion and anharmonicity. We present a Gaussian-process method that combines path-integral molecular dynamics, phonon calculations, and physical constraints to reconstruct Gibbs free-energy differences.
 
-5. **[Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching](https://arxiv.org/abs/2611.37801)**
+5. **[GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration](https://arxiv.org/abs/2611.37630)**
+   `MLIP` · *arXiv* · 2026-11-27 · 👤Shyue Ping Ong · [PDF](https://arxiv.org/pdf/2611.37630)
+   <sub>命中：density functional theory、potential energy surface</sub>
+   > Ion migration mechanisms govern ionic conductivity in solid electrolytes and battery electrodes, yet nudged elastic band (NEB) calculations require prescribed endpoints and an initial path, precluding the discovery of multi-step and concerted mechanisms with unknown intermediates.
+
+6. **[Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching](https://arxiv.org/abs/2611.37801)**
    `生成模型` · *arXiv* · 2026-11-27 · [PDF](https://arxiv.org/pdf/2611.37801)
    <sub>命中：generative models、flow matching</sub>
    > Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it.
-
-6. **[AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting](https://doi.org/10.1002/adma.75804)**
-   `生成设计` · *Advanced Materials* · 2026-11-27
-   <sub>命中：crystal generation、generative models</sub>
-   > Altermagnets combine zero net magnetization with momentum-dependent spin splitting, yet materials exhibiting sizable spin splitting remain scarce. Herein, a high-throughput discovery workflow is presented that integrates diffusion-based crystal generation with targeted screening and first-principles validation to ident…
 
 ## 按主题展开
 
@@ -54,6 +54,13 @@
   `CSP` · *arXiv* · 2026-11-26 · [PDF](https://arxiv.org/pdf/2611.35418)
   <sub>命中：molecular crystal</sub>
   > Understanding and controlling temperature-dependent phase transitions in molecular solid electrolytes is essential for achieving high lithium-ion conductivity.
+
+### 晶体生成模型与逆向设计 · 持平
+
+- **[AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting](https://doi.org/10.1002/adma.75804)**
+  `生成设计` · *Advanced Materials* · 2026-11-27
+  <sub>命中：crystal generation、generative models</sub>
+  > Altermagnets combine zero net magnetization with momentum-dependent spin splitting, yet materials exhibiting sizable spin splitting remain scarce.
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
 
@@ -70,6 +77,11 @@
   > Integrated Gradients (IG) rests on a principled axiomatic foundation, yet its standard black-baseline straight-line formulation suffers from baseline blindness and out-of-distribution artifacts.
 
 ### 机器学习势与通用势函数（MLIP / UMA） · 持平
+
+- **[Na/Vacancy Ordering and Its Interplay with Phase Stability, Redox Chemistry, and Local Structure in Na$_x$V$_2$(PO$_4$)$_3$](https://arxiv.org/abs/2611.37776)**
+  `MLIP` · *arXiv* · 2026-11-27 · [PDF](https://arxiv.org/pdf/2611.37776)
+  <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
+  > Na$_x$V$_2$(PO$_4$)$_3$ (N$_x$VP) is a promising NaSICON electrode material for sodium-ion batteries. Its cycling behavior is commonly described by two vanadium redox couples, yet the occurrence of in…
 
 - **[Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming](https://arxiv.org/abs/2611.37665)**
   `MLIP` · *arXiv* · 2026-11-27 · [PDF](https://arxiv.org/pdf/2611.37665)
@@ -89,6 +101,10 @@ _（窗口内没有关注工具的版本发布）_
 
 _（窗口内没有命中关注主题的新闻）_
 
+## 关注课题组的新作
+
+- [GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration](https://arxiv.org/abs/2611.37630) — *arXiv* · 2026-11-27（Shyue Ping Ong）
+
 ## 会议与活动（未来 120 天，日期以官网为准）
 
 - **12-01**（1 天后）[MRS Fall Meeting](https://www.mrs.org/fall-meeting) — 材料计算与 AI 相关 session
@@ -100,12 +116,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 617 | ok |
-| crossref | 18 | ok |
+| arxiv | 717 | ok |
+| crossref | 42 | ok |
 | openalex | 123 | ok |
-| rss | 91 | ok |
-| github | 0 | ok |
+| rss | 93 | ok |
+| github | 1 | ok |
 
-> 原始 849 → 去重 739 → 剔除标题噪声 30 → 低相关度 651 → 入库 58。
+> 原始 976 → 去重 839 → 剔除标题噪声 33 → 低相关度 744 → 入库 62。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
