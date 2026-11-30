@@ -1,54 +1,24 @@
-# 科研雷达 · 2026-11-29（周日）
+# 科研雷达 · 2026-11-30（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 18:16 · 抓取窗口 11-28 02:16 → 现在 · 候选 780 → 本轮入库 57 → 今日累计 **7**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 08:08 · 抓取窗口 11-28 16:08 → 现在 · 候选 732 → 本轮入库 55 → 今日累计 **1**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：klasp: Performance-Portable Crystal Structure Prediction with Distributed Multipoles and M…（14.2）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（36 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 3 · 分子晶体结构预测（CSP）与能量图景 2 · 手性分子与分子晶体 1 · 化学相关生成模型（分子、材料与反应） 1
+- **最高相关度**：AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting（5.3）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（24 篇）
+- **构成**：晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
-1. **[klasp: Performance-Portable Crystal Structure Prediction with Distributed Multipoles and Machine-Learned Interatomic Potentials](https://doi.org/10.26434/chemrxiv.15012881/v1)**
-   `CSP` · *ChemRxiv* · 2026-11-26
-   <sub>命中：crystal structure prediction (csp)、crystal structure prediction、molecular crystals、crystal structure、lattice energy</sub>
-   > Crystal structure prediction (CSP) of molecular crystals commonly begins with the lattice energy minimisation of very large numbers of trial structures, treating molecules as rigid bodies interacting through distributed multipoles and an empirical repulsion–dispersion potential.
-
-2. **[Crystal-Structure-Guided Enantioselective Binding of Kynurenine by a Chiral Cd(II)−IMP−Phen Coordination Polymer](https://doi.org/10.1021/acs.cgd.6c01179)**
-   `手性晶体` · *Crystal Growth & Design* · 2026-11-28
-   <sub>命中：chiral molecular、enantiomeric、chirality、chiral</sub>
-   > A chiral cadmium−inosine monophosphate−phen coordination polymer, CP-1, was designed as a crystal-structure-guided host for enantioselective recognition of kynurenine (KYN). CP-1 forms a 1D phosphate-bridged chain. Two chains assemble into a 2D supramolecular network through π−π stacking between phen units.
-
-3. **[Generating proteins with computationally predicted functions and multiple states via multimodal diffusion](https://doi.org/10.1038/s42256-026-01329-2)**
-   `生成模型` · *Nature Machine Intelligence* · 2026-11-27
-   <sub>命中：diffusion transformer、generative models、diffusion model</sub>
-   > Generating proteins with the full diversity and complexity of functions found in nature is a grand challenge in protein design. Here we present protein diffusion transformer (ProDiT), a multimodal diffusion model that unifies sequence and structure modelling paradigms to enable the generation of proteins with computati…
-
-4. **[In silico design and prediction of M-sandwiched MCP (M = Cu, Ag, Au) compounds featuring buckled phosphidocarbide sheets](https://doi.org/10.1039/d6cp02532c)**
-   `CSP` · *Physical Chemistry Chemical Physics* · 2026-11-24
-   <sub>命中：crystal structure prediction、crystal structure、space group</sub>
-   > A new family of ternary MCP phosphidocarbide compounds (M = Cu, Ag, Au) is predicted by combining evolutionary crystal structure prediction with density functional theory calculations.
-
-5. **[Self-Organized Defect Clustering and Concentration-Dependent Vacancy Diffusion in MoS2](https://doi.org/10.1021/acsmaterialslett.6c00965)**
-   `MLIP` · *ACS Materials Letters* · 2026-11-27
-   <sub>命中：machine learning interatomic potential、interatomic potential</sub>
-   > Defect migration is crucial for the functional behavior of transition-metal dichalcogenide-based devices, such as MoS2 memristors and memtransistors. Sulfur-vacancy migration has been shown to govern the memristive behavior of MoS2.
-
-6. **[Quasichemical short-range order in high-entropy reciprocal melts: Li, Na, K‖F, Cl](https://doi.org/10.1039/d6cp03168d)**
-   `MLIP` · *Physical Chemistry Chemical Physics* · 2026-11-25
-   <sub>命中：machine learning interatomic potential、interatomic potential</sub>
-   > We present a combined molecular dynamics and analytical study of quasichemical short-range order and entropy decomposition in the high-entropy reciprocal quaternary melt LiF-NaF-KF-LiCl-NaCl-KCl (equimolar composition Li1/6Na1/6K1/6F1/4Cl1/4) at 900 K.
+1. **[AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting](https://doi.org/10.1002/adma.75804)**
+   `生成设计` · *Advanced Materials* · 2026-11-27
+   <sub>命中：crystal generation、generative models</sub>
+   > Altermagnets combine zero net magnetization with momentum-dependent spin splitting, yet materials exhibiting sizable spin splitting remain scarce. Herein, a high-throughput discovery workflow is presented that integrates diffusion-based crystal generation with targeted screening and first-principles validation to ident…
 
 ## 按主题展开
 
-### 机器学习势与通用势函数（MLIP / UMA） · 持平
-
-- **[Simulating Silicon Surface Passivation in Water using ReaxFF Force Field and Fine-Tuned Machine Learning Models](https://doi.org/10.26434/chemrxiv.15012877/v1)**
-  `MLIP` · *ChemRxiv* · 2026-11-26
-  <sub>命中：fine-tuning、mlip</sub>
-  > The passivation of silicon surfaces is important in several industrial settings, such as for semiconductor device fabrication and photovoltaic applications.
+_（今日无）_
 
 ## 工具与模型发布
 
@@ -60,21 +30,21 @@ _（窗口内没有命中关注主题的新闻）_
 
 ## 会议与活动（未来 120 天，日期以官网为准）
 
-- **12-01**（2 天后）[MRS Fall Meeting](https://www.mrs.org/fall-meeting) — 材料计算与 AI 相关 session
-- **12-08**（9 天后）[NeurIPS + ML4PS / AI4Science workshops](https://neurips.cc/) — 机器学习与物理科学交叉方法的最新动向
-- **03-10**（101 天后）[APS March Meeting](https://www.aps.org/meetings/march) — 凝聚态/材料模拟大本营，MLIP 与晶体方法学分会场集中
-- **03-20**（111 天后）[ACS Spring National Meeting](https://www.acs.org/meetings.html) — COMP 分会（计算化学）与晶体学相关 symposium
+- **12-01**（1 天后）[MRS Fall Meeting](https://www.mrs.org/fall-meeting) — 材料计算与 AI 相关 session
+- **12-08**（8 天后）[NeurIPS + ML4PS / AI4Science workshops](https://neurips.cc/) — 机器学习与物理科学交叉方法的最新动向
+- **03-10**（100 天后）[APS March Meeting](https://www.aps.org/meetings/march) — 凝聚态/材料模拟大本营，MLIP 与晶体方法学分会场集中
+- **03-20**（110 天后）[ACS Spring National Meeting](https://www.acs.org/meetings.html) — COMP 分会（计算化学）与晶体学相关 symposium
 
 ## 运行健康
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 645 | ok |
-| crossref | 32 | ok |
-| openalex | 121 | ok |
-| rss | 108 | ok |
+| arxiv | 608 | ok |
+| crossref | 38 | ok |
+| openalex | 117 | ok |
+| rss | 91 | ok |
 | github | 0 | ok |
 
-> 原始 906 → 去重 780 → 剔除标题噪声 29 → 低相关度 694 → 入库 57。
+> 原始 854 → 去重 732 → 剔除标题噪声 29 → 低相关度 648 → 入库 55。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
