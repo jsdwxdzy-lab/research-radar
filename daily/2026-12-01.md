@@ -1,7 +1,7 @@
 # 科研雷达 · 2026-12-01（周二）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 08:08 · 抓取窗口 11-29 16:08 → 现在 · 候选 756 → 本轮入库 49 → 今日累计 **3**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 09:08 · 抓取窗口 11-29 17:08 → 现在 · 候选 719 → 本轮入库 39 → 今日累计 **3**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
@@ -50,11 +50,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 661 | ok |
-| crossref | 72 | ok |
-| openalex | 95 | ok |
+| crossref | 73 | ok |
+| openalex | 53 | ok |
 | rss | 50 | ok |
 | github | 1 | ok |
 
-> 原始 879 → 去重 756 → 剔除标题噪声 31 → 低相关度 676 → 入库 49。
+> 原始 838 → 去重 719 → 剔除标题噪声 17 → 低相关度 663 → 入库 39。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
