@@ -1,43 +1,53 @@
 # 科研雷达 · 2026-12-01（周二）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 10:08 · 抓取窗口 11-29 18:08 → 现在 · 候选 789 → 本轮入库 52 → 今日累计 **5**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 11:08 · 抓取窗口 11-29 19:08 → 现在 · 候选 810 → 本轮入库 61 → 今日累计 **7**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：Synthesis-constrained molecular design with direct optimization of reaction conditions（4.5）
+- **最高相关度**：Mult-Domain Discrete Graph Generation（7.3）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（24 篇）
-- **构成**：分子晶体结构预测（CSP）与能量图景 2 · 机器学习势与通用势函数（MLIP / UMA） 2 · 化学相关生成模型（分子、材料与反应） 1
+- **构成**：化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 2 · 机器学习势与通用势函数（MLIP / UMA） 2
 
 ## 今日最值得看
 
-1. **[Synthesis-constrained molecular design with direct optimization of reaction conditions](https://doi.org/10.1039/d6dd00391e)**
+1. **[Mult-Domain Discrete Graph Generation](https://arxiv.org/abs/2611.38253)**
+   `生成模型` · *arXiv* · 2026-11-27 · [PDF](https://arxiv.org/pdf/2611.38253)
+   <sub>命中：molecule generation、generative models、flow matching</sub>
+   > Current graph generative models are overwhelmingly trained on a single input distribution and then sampled to reproduce it. In this work, we propose extending graph generation into multiple structural domains.
+
+2. **[Synthesis-constrained molecular design with direct optimization of reaction conditions](https://doi.org/10.1039/d6dd00391e)**
    `生成模型` · *Digital Discovery* · 2026-11-30
    <sub>命中：molecular design</sub>
    > Generative molecular design promises to accelerate drug and materials discovery through the proposal of optimized candidates for given molecular properties. However, current models still struggle to incorporate key synthetic constraints...
 
-2. **[Oxygen Atom Engineering of Crystal Packing and Mechanochromic Luminescence in Phenothiazine-Based Organic Crystals](https://doi.org/10.1021/acs.cgd.6c01083)**
+3. **[Oxygen Atom Engineering of Crystal Packing and Mechanochromic Luminescence in Phenothiazine-Based Organic Crystals](https://doi.org/10.1021/acs.cgd.6c01083)**
    `CSP` · *Crystal Growth & Design* · 2026-11-30
    <sub>命中：crystal packing</sub>
    > Mechanochromic luminescent materials that undergo reversible emission switching upon mechanical stimulation hold great promise for sensing, anti-counterfeiting, and optical data storage.
 
-3. **[Coupled minima hopping and Monte Carlo active learning for catalytic potential energy surfaces](https://doi.org/10.1038/s41524-026-02393-3)**
+4. **[Coupled minima hopping and Monte Carlo active learning for catalytic potential energy surfaces](https://doi.org/10.1038/s41524-026-02393-3)**
    `MLIP` · *npj Computational Materials* · 2026-12-01
    <sub>命中：active learning</sub>
 
-4. **[Learning to SHINE: Semiempirical Hamiltonians Informed by Machine-Learned Neighborhood Environments for Excited States](https://arxiv.org/abs/2611.38322)**
+5. **[Prefix-Conditioned Boltzmann Generators](https://arxiv.org/abs/2611.38317)**
+   `生成模型` · *arXiv* · 2026-11-27 · [PDF](https://arxiv.org/pdf/2611.38317)
+   <sub>命中：generative models、autoregressive</sub>
+   > Reliable estimation of equilibrium molecular properties requires sampling the Boltzmann distribution, a central bottleneck in molecular simulation. Boltzmann Generators (BGs) use generative models with tractable likelihoods to enable importance reweighting to the Boltzmann distribution.
+
+6. **[Learning to SHINE: Semiempirical Hamiltonians Informed by Machine-Learned Neighborhood Environments for Excited States](https://arxiv.org/abs/2611.38322)**
    `MLIP` · *arXiv* · 2026-11-27 · [PDF](https://arxiv.org/pdf/2611.38322)
    <sub>命中：density functional theory、mace</sub>
    > Despite advances in machine learning for molecular spectroscopy, predicting excitation energies and transition moments across unseen molecular scaffolds remains challenging. We introduce SHINE (Semiempirical Hamiltonians Informed by Machine-Learned Neighborhood Environments for Excited States), a machine learning model…
 
-5. **[Efficient Circularly Polarized Luminescence and Chiral‐Induced Spin Selectivity in Antimony Halides Assembled From Achiral Building Blocks](https://doi.org/10.1002/anie.8321737)**
-   `CSP` · *Angewandte Chemie International Edition* · 2026-11-28
-   <sub>命中：space group</sub>
-   > Achiral building blocks are now known to access chiral metal halides, but the structural features that favor spontaneous symmetry breaking remain poorly defined. Here, we report a zero‐dimensional antimony(III) halide, P / M ‐(Me‐PIP‐Me) 2 [SbCl 6]Cl·2.5H 2 O, assembled entirely from achiral precursors.
-
 ## 按主题展开
 
-_（今日无）_
+### 分子晶体结构预测（CSP）与能量图景 · 回落 ↓0.6×
+
+- **[Efficient Circularly Polarized Luminescence and Chiral‐Induced Spin Selectivity in Antimony Halides Assembled From Achiral Building Blocks](https://doi.org/10.1002/anie.8321737)**
+  `CSP` · *Angewandte Chemie International Edition* · 2026-11-28
+  <sub>命中：space group</sub>
+  > Achiral building blocks are now known to access chiral metal halides, but the structural features that favor spontaneous symmetry breaking remain poorly defined.
 
 ## 工具与模型发布
 
@@ -58,12 +68,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 690 | ok |
-| crossref | 76 | ok |
-| openalex | 102 | ok |
+| arxiv | 698 | ok |
+| crossref | 77 | ok |
+| openalex | 122 | ok |
 | rss | 50 | ok |
 | github | 1 | ok |
 
-> 原始 919 → 去重 789 → 剔除标题噪声 27 → 低相关度 710 → 入库 52。
+> 原始 948 → 去重 810 → 剔除标题噪声 36 → 低相关度 713 → 入库 61。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
