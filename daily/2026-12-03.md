@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-03（周四）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 10:08 · 抓取窗口 12-01 18:08 → 现在 · 候选 844 → 本轮入库 20 → 今日累计 **16**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 11:08 · 抓取窗口 12-01 19:08 → 现在 · 候选 960 → 本轮入库 53 → 今日累计 **18**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：A Chemist’s Perspective on Structural Transformations and Bonding in Molecular Solids at H…（11.6）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（21 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 化学相关生成模型（分子、材料与反应） 5 · 分子晶体结构预测（CSP）与能量图景 3 · 生成模型相关数学 2 · 晶体生成模型与逆向设计 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（22 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 6 · 化学相关生成模型（分子、材料与反应） 5 · 分子晶体结构预测（CSP）与能量图景 4 · 生成模型相关数学 2 · 晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
@@ -43,7 +43,12 @@
 
 ## 按主题展开
 
-### 分子晶体结构预测（CSP）与能量图景 · 回落 ↓0.4×
+### 分子晶体结构预测（CSP）与能量图景 · 回落 ↓0.5×
+
+- **[LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material](https://arxiv.org/abs/2612.03485)**
+  `CSP` · *arXiv* · 2026-12-02 · [PDF](https://arxiv.org/pdf/2612.03485)
+  <sub>命中：crystal structure prediction、crystal structure、space group</sub>
+  > We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-an…
 
 - **[Chemically Motivated Machine Learning of Noncovalent Interactions Using QTAIM: Interpretability and Transferability](https://doi.org/10.26434/chemrxiv.15013087/v1)**
   `CSP` · *ChemRxiv* · 2026-11-30
@@ -98,6 +103,11 @@
   <sub>命中：machine learning interatomic potential、interatomic potential</sub>
   > Understanding how surface atom arrangements influence the activity of the hydrogen evolution reaction (HER) is essential for the design of heterogeneous electrocatalysts.
 
+- **[Chromium reshapes deformation and damage in tungsten carbide-cobalt composites](https://arxiv.org/abs/2612.03303)**
+  `MLIP` · *arXiv* · 2026-12-02 · [PDF](https://arxiv.org/pdf/2612.03303)
+  <sub>命中：machine learning interatomic potential、interatomic potential</sub>
+  > Alloying modifies the chemistry of interfaces and metallic phases in metal-ceramic composites, influencing how these materials deform and fail.
+
 - **[Equivariant Neural Network-Augmented Polarizable Force Fields for Solvent Simulations: Water as an Example](https://arxiv.org/abs/2612.00567)**
   `MLIP` · *arXiv* · 2026-11-30 · [PDF](https://arxiv.org/pdf/2612.00567) · 多源×2
   <sub>命中：density functional theory、equivariant、mace</sub>
@@ -121,12 +131,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 739 | ok |
+| arxiv | 760 | ok |
 | crossref | 139 | ok |
-| openalex | 0 | ok |
+| openalex | 120 | ok |
 | rss | 94 | ok |
 | github | 0 | ok |
 
-> 原始 972 → 去重 844 → 剔除标题噪声 10 → 低相关度 814 → 入库 20。
+> 原始 1113 → 去重 960 → 剔除标题噪声 42 → 低相关度 865 → 入库 53。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
