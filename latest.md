@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-04（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:07 · 抓取窗口 12-02 19:07 → 现在 · 候选 977 → 本轮入库 56 → 今日累计 **11**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:08 · 抓取窗口 12-02 20:08 → 现在 · 候选 991 → 本轮入库 59 → 今日累计 **14**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Machine-learning interatomic potential-based enhanced sampling simulations reveal dynamic…（10.6）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（21 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 3 · 生成模型相关数学 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 分子晶体结构预测（CSP）与能量图景 4 · 化学相关生成模型（分子、材料与反应） 3 · 生成模型相关数学 3
 
 ## 今日最值得看
 
@@ -50,6 +50,11 @@
   <sub>命中：crystal structure prediction、crystal structure、space group</sub>
   > A metallic tetragonal carbon allotrope is predicted by combining crystal structure prediction with first-principles calculations.
 
+- **[Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials](https://arxiv.org/abs/2612.05888)**
+  `CSP` `生成模型` · *arXiv* · 2026-12-03 · [PDF](https://arxiv.org/pdf/2612.05888)
+  <sub>命中：molecular crystals、molecular crystal、normalizing flows、normalizing flow</sub>
+  > Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anha…
+
 - **[ElastOC: Accurate and Interpretable Machine Learning Prediction of Mechanical Properties of Organic Crystals](https://doi.org/10.26434/chemrxiv.15013204/v1)**
   `CSP` · *ChemRxiv* · 2026-12-02
   <sub>命中：molecular crystals</sub>
@@ -74,6 +79,16 @@
   <sub>命中：optimal transport、wasserstein</sub>
   > Reward fine-tuning of one-step generators remains challenging, since existing alignment methods typically rely on tractable likelihoods or multi-step sampling trajectories, neither of which is availab…
 
+- **[Move and Reweight: Robust Accuracy under Joint Distribution Shifts Reduces to Margins](https://arxiv.org/abs/2612.05369)**
+  `生成数学` · *arXiv* · 2026-12-03 · [PDF](https://arxiv.org/pdf/2612.05369)
+  <sub>命中：optimal transport、wasserstein</sub>
+  > Distribution shifts in vision often perturb every image a little and also change how often each kind of image occurs.
+
+- **[TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference](https://arxiv.org/abs/2612.06154)**
+  `生成数学` · *arXiv* · 2026-12-03 · [PDF](https://arxiv.org/pdf/2612.06154)
+  <sub>命中：optimal transport、wasserstein</sub>
+  > When two populations of persistence diagrams differ, where do they differ? In cosmological halo catalogs much of the difference lies in the collective behavior of thousands of short-lived features.
+
 ## 工具与模型发布
 
 _（窗口内没有关注工具的版本发布）_
@@ -92,12 +107,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 758 | ok |
+| arxiv | 778 | ok |
 | crossref | 134 | ok |
 | openalex | 119 | ok |
 | rss | 100 | ok |
 | github | 0 | ok |
 
-> 原始 1111 → 去重 977 → 剔除标题噪声 43 → 低相关度 878 → 入库 56。
+> 原始 1131 → 去重 991 → 剔除标题噪声 43 → 低相关度 889 → 入库 59。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
