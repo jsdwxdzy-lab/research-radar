@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-04（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 09:30 · 抓取窗口 12-02 17:30 → 现在 · 候选 931 → 本轮入库 56 → 今日累计 **10**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:28 · 抓取窗口 12-02 18:28 → 现在 · 候选 966 → 本轮入库 56 → 今日累计 **11**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Machine-learning interatomic potential-based enhanced sampling simulations reveal dynamic…（10.6）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（21 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 2 · 生成模型相关数学 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 3 · 生成模型相关数学 1
 
 ## 今日最值得看
 
@@ -55,6 +55,11 @@
   <sub>命中：molecular crystals</sub>
   > Predicting the mechanical properties of organic molecular crystals remains challenging due to their structural complexity, pronounced anisotropy, and the high computational cost of conventional simula…
 
+- **[A reaction-rate criterion for the retention of metastable inorganic polymorphs](https://arxiv.org/abs/2612.04795)**
+  `CSP` · *arXiv* · 2026-12-03 · [PDF](https://arxiv.org/pdf/2612.04795)
+  <sub>命中：polymorph</sub>
+  > The energy above the ambient phase alone predicts whether a metastable polymorph survives with only about 65% accuracy, a systematic limitation arising from neglecting transition kinetics.
+
 ### 化学相关生成模型（分子、材料与反应） · 持平
 
 - **[Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry](https://arxiv.org/abs/2612.03943)**
@@ -87,12 +92,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 737 | ok |
+| arxiv | 745 | ok |
 | crossref | 134 | ok |
 | openalex | 119 | ok |
 | rss | 100 | ok |
 | github | 0 | ok |
 
-> 原始 1090 → 去重 931 → 剔除标题噪声 40 → 低相关度 835 → 入库 56。
+> 原始 1098 → 去重 966 → 剔除标题噪声 43 → 低相关度 867 → 入库 56。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
