@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-05（周六）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:08 · 抓取窗口 12-03 19:08 → 现在 · 候选 947 → 本轮入库 58 → 今日累计 **3**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:08 · 抓取窗口 12-03 20:08 → 现在 · 候选 950 → 本轮入库 59 → 今日累计 **4**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Scalable Prediction of Complex Surface Reconstructions under Reaction Conditions via Varia…（6.2）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（25 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 2 · 化学相关生成模型（分子、材料与反应） 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 2 · 化学相关生成模型（分子、材料与反应） 2
 
 ## 今日最值得看
 
@@ -16,12 +16,17 @@
    <sub>命中：density functional theory、fine-tuning、mlip</sub>
    > Determining operando surface structures by global optimization with machine learning interatomic potentials (MLIPs) remains challenging because of vast search spaces and inaccuracies in predicted potential energy surfaces (PES).
 
-2. **[Conservation-Resolved Error Decomposition: A Benchmark Axis for Electronic-Structure Methods and Machine-Learned Interatomic Potentials](https://doi.org/10.1021/acs.jctc.6c01914)**
+2. **[Reconstructing Electronic Property Distributions from the Coarse-Grained Resolution with Conditional Flow Matching](https://doi.org/10.1021/acs.jctc.6c02205)**
+   `生成模型` · *Journal of Chemical Theory and Computation* · 2026-12-05
+   <sub>命中：flow matching</sub>
+   > Coarse-grained (CG) simulations efficiently sample the mesoscale morphologies that govern charge, ion, and exciton transport in soft electronic materials, but they integrate out the atomistic degrees of freedom needed to evaluate electronic properties.
+
+3. **[Conservation-Resolved Error Decomposition: A Benchmark Axis for Electronic-Structure Methods and Machine-Learned Interatomic Potentials](https://doi.org/10.1021/acs.jctc.6c01914)**
    `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-04
    <sub>命中：omol25</sub>
    > Molecular benchmarks rank methods by how closely they reproduce the energies of single molecules. Thermochemical predictions are made with reaction energies, in which part of each molecule’s error cancels and the rest survives, so the two kinds of benchmark can rank methods in opposite orders.
 
-3. **[Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design](https://doi.org/10.1039/d6dd00590j)**
+4. **[Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design](https://doi.org/10.1039/d6dd00590j)**
    `生成模型` · *Digital Discovery* · 2026-12-04
    <sub>命中：foundation model</sub>
    > Closed-loop materials discovery iterates between proposing candidate structures and evaluating their properties, and property evaluation dominates the cost. In the generative variant, a learned prior proposes candidate crystals and a...
@@ -49,11 +54,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 740 | ok |
-| crossref | 124 | ok |
+| crossref | 127 | ok |
 | openalex | 117 | ok |
 | rss | 106 | ok |
 | github | 1 | ok |
 
-> 原始 1088 → 去重 947 → 剔除标题噪声 33 → 低相关度 856 → 入库 58。
+> 原始 1091 → 去重 950 → 剔除标题噪声 34 → 低相关度 857 → 入库 59。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
