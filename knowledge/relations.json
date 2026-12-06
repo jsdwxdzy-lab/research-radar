@@ -37,8 +37,44 @@
       "type": "computes",
       "explanation": "两种方法都是计算力常数、玻恩有效电荷、内应变等二阶导数的数值途径。",
       "condition": "线性响应范围内，且两者各自的数值参数（有限差分步长、微扰自洽阈值）已收敛",
-      "sources": ["baroni-2001-dfpt"],
+      "sources": [
+        "baroni-2001-dfpt"
+      ],
       "status": "candidate"
+    },
+    {
+      "id": "shell-approximates-dielectric",
+      "from": "shell-model-polarization",
+      "to": "dielectric-born",
+      "type": "approximates",
+      "explanation": "壳模型用经典核–壳位移近似离子的电子极化，从而在同一经典势能面上导出介电（以及耦合的压电）响应；它不取代量子力学的 Born 有效电荷定义。",
+      "condition": "近平衡、谐近似、且壳电荷与弹簧参数已针对目标化学环境拟合或检验过迁移性",
+      "sources": [
+        "dick-overhauser-1958"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "shell-contrasts-mlip-electrostatics",
+      "from": "shell-model-polarization",
+      "to": "mlip-electrostatics",
+      "type": "contrasts",
+      "explanation": "壳模型显式给出可极化的经典自由度；多数局域 MLIP 只有能量–力–应力，要电场响应必须另加电荷/极化头或静电项。",
+      "condition": "比较的是“有没有显式极化/电场通道”，而不是某一次具体拟合的精度高低",
+      "sources": [],
+      "status": "draft"
+    },
+    {
+      "id": "error-sources-uses-piezo-tensor",
+      "from": "piezoelectric-tensor",
+      "to": "error-sources",
+      "type": "foundation",
+      "explanation": "判断实验“d33”能否与计算对比，先要知道计算张量与方向投影是什么；实验模态分类建立在这一对象定义之上。",
+      "condition": "讨论的是压电系数的实验–计算对应，而不是一般总能误差",
+      "sources": [
+        "ieee-176-piezo"
+      ],
+      "status": "draft"
     }
   ]
 }
