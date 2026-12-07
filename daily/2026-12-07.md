@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-07（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 16:59 · 抓取窗口 12-06 00:59 → 现在 · 候选 856 → 本轮入库 59 → 今日累计 **14**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 19:28 · 抓取窗口 12-06 03:28 → 现在 · 候选 876 → 本轮入库 58 → 今日累计 **15**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Anion Tilting Driven Ferroelectricity in Fe(III)−Isothiocyanate Complexes with Sterically…（13.4）
 - **本周条目最多**：化学相关生成模型（分子、材料与反应）（22 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 化学相关生成模型（分子、材料与反应） 4 · 分子晶体结构预测（CSP）与能量图景 2 · 铁电计算（有机与分子材料） 1 · 晶体生成模型与逆向设计 1 · 新闻 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 化学相关生成模型（分子、材料与反应） 4 · 分子晶体结构预测（CSP）与能量图景 3 · 铁电计算（有机与分子材料） 1 · 晶体生成模型与逆向设计 1 · 新闻 1
 
 ## 今日最值得看
 
@@ -50,6 +50,11 @@
   <sub>命中：crystal structure prediction、crystal structure</sub>
   > Beryllium (Be) are essential materials in advanced technologies due to their low density, high specific stiffness, and excellent thermal properties.
 
+- **[Polymorphic topological retrocycloaddition enables controllable solid-state self-healing](https://doi.org/10.1038/s41467-026-80339-5)**
+  `CSP` · *Nature Communications* · 2026-12-07 · 多源×2
+  <sub>命中：polymorph</sub>
+  > Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80339-5 Controllable reversible and irreversible self-healing in a single crystalline system remains a major challenge…
+
 - **[NGS and Structure-Based Inhibitor Discovery Against EGFR Exon 20 Insertions in Non-Small Cell Lung Cancer](https://doi.org/10.36948/ijfmr.2026.v08i06.93543)**
   `CSP` · *International Journal For Multidisciplinary Re…* · 2026-12-04
   <sub>命中：crystal structure、co-crystal</sub>
@@ -58,7 +63,7 @@
 ### 晶体生成模型与逆向设计 · 持平
 
 - **[SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design](https://arxiv.org/abs/2612.07165)**
-  `生成设计` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.07165)
+  `生成设计` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.07165) · 多源×2
   <sub>命中：crystal generation、generative models</sub>
   > Generative models expand the structural space accessible to materials discovery, while exploration of unfamiliar configurations requires energy evaluation models to improve as new data become availabl…
 
@@ -105,11 +110,11 @@ _（窗口内没有关注工具的版本发布）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 744 | ok |
-| crossref | 34 | ok |
+| crossref | 44 | ok |
 | openalex | 127 | ok |
-| rss | 95 | ok |
+| rss | 105 | ok |
 | github | 0 | ok |
 
-> 原始 1000 → 去重 856 → 剔除标题噪声 34 → 低相关度 763 → 入库 59。
+> 原始 1020 → 去重 876 → 剔除标题噪声 36 → 低相关度 782 → 入库 58。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
