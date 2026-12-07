@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-07（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 12:23 · 抓取窗口 12-05 20:23 → 现在 · 候选 878 → 本轮入库 59 → 今日累计 **12**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 16:59 · 抓取窗口 12-06 00:59 → 现在 · 候选 856 → 本轮入库 59 → 今日累计 **14**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Anion Tilting Driven Ferroelectricity in Fe(III)−Isothiocyanate Complexes with Sterically…（13.4）
-- **本周条目最多**：化学相关生成模型（分子、材料与反应）（21 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 2 · 铁电计算（有机与分子材料） 1 · 晶体生成模型与逆向设计 1
+- **本周条目最多**：化学相关生成模型（分子、材料与反应）（22 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 化学相关生成模型（分子、材料与反应） 4 · 分子晶体结构预测（CSP）与能量图景 2 · 铁电计算（有机与分子材料） 1 · 晶体生成模型与逆向设计 1 · 新闻 1
 
 ## 今日最值得看
 
@@ -21,25 +21,25 @@
    <sub>命中：machine learning interatomic potential、machine-learned interatomic potential、density functional theory、interatomic potential</sub>
    > Replication data and reproducibility package for the paper A Machine-Learning Interatomic-Potential to Activation-Transport Pipeline for Low-Activation Fusion Alloy Discovery: CHGNet Screening, DFT Confirmation, and OpenMC/FISPACT Down-Selection (Kronos Fusion Energy, paper 2.51, December 2026 Edition), published at do…
 
-3. **[InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](https://arxiv.org/abs/2612.07421)**
+3. **[Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows](https://arxiv.org/abs/2612.07744)**
+   `生成模型` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.07744)
+   <sub>命中：molecular generation、generative models、molecular design</sub>
+   > Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery.
+
+4. **[InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](https://arxiv.org/abs/2612.07421)**
    `生成模型` `生成设计` `CSP` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.07421)
    <sub>命中：inverse design、CrystalFlow、de novo、crystal structure prediction、crystal structure</sub>
    > Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model.
 
-4. **[Replication Data for: A Radiation-Tolerant Refractory High-Entropy Alloy for Fusion Plasma-Facing Components: Microstructural Stability and a Scalable Processing Route](https://doi.org/10.7910/dvn/xbvglb)**
+5. **[Replication Data for: A Radiation-Tolerant Refractory High-Entropy Alloy for Fusion Plasma-Facing Components: Microstructural Stability and a Scalable Processing Route](https://doi.org/10.7910/dvn/xbvglb)**
    `MLIP` · *Harvard Dataverse* · 2026-12-05
    <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential</sub>
    > Replication data and reproducibility package for the paper A Radiation-Tolerant Refractory High-Entropy Alloy for Fusion Plasma-Facing Components: Microstructural Stability and a Scalable Processing Route (Kronos Fusion Energy, paper 2.47, December 2026 Edition), published at doi:10.5281/zenodo.24546865.
 
-5. **[Registry-selective reconstruction and localized moire states in twisted bilayer PtSe2](https://arxiv.org/abs/2612.06869)**
+6. **[Registry-selective reconstruction and localized moire states in twisted bilayer PtSe2](https://arxiv.org/abs/2612.06869)**
    `MLIP` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.06869)
    <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
    > Atomic reconstruction in moire superlattices reshapes interlayer coupling and electronic states, yet how inequivalent stacking registries govern structural relaxation remains unclear.
-
-6. **[From droplets to capsules: a dimensionless number to characterize diffusion across particle-coated interfaces](https://arxiv.org/abs/2612.07613)**
-   `生成模型` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.07613)
-   <sub>命中：diffusion models、diffusion model</sub>
-   > Diffusion in Pickering emulsions underpins applications ranging from encapsulation to chemical conversion. Existing diffusion models are either too detailed for the relevant time and length scales or too narrowly tailored to the applications for which they were developed.
 
 ## 按主题展开
 
@@ -64,6 +64,11 @@
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
 
+- **[From droplets to capsules: a dimensionless number to characterize diffusion across particle-coated interfaces](https://arxiv.org/abs/2612.07613)**
+  `生成模型` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.07613)
+  <sub>命中：diffusion models、diffusion model</sub>
+  > Diffusion in Pickering emulsions underpins applications ranging from encapsulation to chemical conversion. Existing diffusion models are either too detailed for the relevant time and length scales or…
+
 - **[SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials](https://arxiv.org/abs/2612.06801)**
   `生成模型` `生成设计` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.06801)
   <sub>命中：generative models、generative model</sub>
@@ -87,7 +92,7 @@ _（窗口内没有关注工具的版本发布）_
 
 ## 领域新闻
 
-_（窗口内没有命中关注主题的新闻）_
+- [Polymorphic topological retrocycloaddition enables controllable solid-state self-healing](https://www.nature.com/articles/s41467-026-80339-5) — *Nature Communications* · 2026-12-07
 
 ## 会议与活动（未来 120 天，日期以官网为准）
 
@@ -100,11 +105,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 744 | ok |
-| crossref | 47 | ok |
+| crossref | 34 | ok |
 | openalex | 127 | ok |
 | rss | 95 | ok |
 | github | 0 | ok |
 
-> 原始 1013 → 去重 878 → 剔除标题噪声 38 → 低相关度 781 → 入库 59。
+> 原始 1000 → 去重 856 → 剔除标题噪声 34 → 低相关度 763 → 入库 59。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
