@@ -1,45 +1,35 @@
-# 科研雷达 · 2026-12-06（周日）
+# 科研雷达 · 2026-12-07（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 18:17 · 抓取窗口 12-05 02:17 → 现在 · 候选 858 → 本轮入库 54 → 今日累计 **6**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 08:08 · 抓取窗口 12-05 16:08 → 现在 · 候选 828 → 本轮入库 54 → 今日累计 **4**（本次 +4） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：Fine-tuning-free diffusion model with adaptive constraint guidance for inorganic crystal s…（9.2）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（25 篇）
-- **构成**：晶体生成模型与逆向设计 2 · 分子晶体结构预测（CSP）与能量图景 1 · 机器学习势与通用势函数（MLIP / UMA） 1 · 化学相关生成模型（分子、材料与反应） 1 · 手性分子与分子晶体 1
+- **最高相关度**：Anion Tilting Driven Ferroelectricity in Fe(III)−Isothiocyanate Complexes with Sterically…（13.4）
+- **本周条目最多**：化学相关生成模型（分子、材料与反应）（18 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 2 · 铁电计算（有机与分子材料） 1 · 分子晶体结构预测（CSP）与能量图景 1
 
 ## 今日最值得看
 
-1. **[Fine-tuning-free diffusion model with adaptive constraint guidance for inorganic crystal structure generation](https://doi.org/10.1007/s44207-026-00021-y)**
-   `生成设计` `生成模型` · *Computational Science and Engineering* · 2026-12-04
-   <sub>命中：structure generation、generative models、diffusion models、diffusion model</sub>
-   > Generative diffusion models have emerged as powerful tools for the discovery of inorganic crystal structures, yet steering their sampling process toward user-defined physical and chemical objectives remains challenging.
+1. **[Anion Tilting Driven Ferroelectricity in Fe(III)−Isothiocyanate Complexes with Sterically Constrained Phosphonium Cations](https://doi.org/10.1021/jacsau.6c01553)**
+   `铁电计算` · *JACS Au* · 2026-12-05
+   <sub>命中：density functional、ferroelectricity、ferroelectrics、ferroelectric</sub>
+   > Molecular ferroelectrics offer a versatile platform for functional materials, yet achieving robust polar order with low switching barriers remains challenging. Here, we report a steric- and electronically-guided approach to induce non-centrosymmetry in an Fe(III)-thiocyanate complex.
 
-2. **[Cryogenically Flexible and Thermosalient Adaptive Molecular Crystalline Material for Piezoelectric Energy Harvesting and Nonlinear Optical Applications](https://doi.org/10.26434/chemrxiv.15013313/v1)**
-   `CSP` · *ChemRxiv* · 2026-12-03
-   <sub>命中：molecular crystals、molecular crystal、crystal structure、organic crystal</sub>
-   > Adaptive molecular crystals that simultaneously exhibit large reversible deformation, thermally driven actuation, electromechanical energy conversion, and nonlinear optical functionality remain uncommon.
+2. **[Replication Data for: A Machine-Learning Interatomic-Potential to Activation-Transport Pipeline for Low-Activation Fusion Alloy Discovery: CHGNet Screening, DFT Confirmation, and OpenMC/FISPACT Down-Selection](https://doi.org/10.7910/dvn/xf7qsx)**
+   `MLIP` · *Harvard Dataverse* · 2026-12-05
+   <sub>命中：machine learning interatomic potential、machine-learned interatomic potential、density functional theory、interatomic potential</sub>
+   > Replication data and reproducibility package for the paper A Machine-Learning Interatomic-Potential to Activation-Transport Pipeline for Low-Activation Fusion Alloy Discovery: CHGNet Screening, DFT Confirmation, and OpenMC/FISPACT Down-Selection (Kronos Fusion Energy, paper 2.51, December 2026 Edition), published at do…
 
-3. **[Machine Learning Interatomic Potentials for Molecular Simulations: Methods, Applications, Accuracy and Transferability](https://doi.org/10.82471/td713-ey333)**
-   `MLIP` · *mVedra* · 2026-12-04
-   <sub>命中：uncertainty quantification、active learning、equivariant、mlip</sub>
-   > The combination of the accuracy of quantum mechanical methods with the speed of classical force fields has made machine learning interatomic potentials (MLIPs) a transformative method in molecular and materials simulations.
+3. **[Replication Data for: A Radiation-Tolerant Refractory High-Entropy Alloy for Fusion Plasma-Facing Components: Microstructural Stability and a Scalable Processing Route](https://doi.org/10.7910/dvn/xbvglb)**
+   `MLIP` · *Harvard Dataverse* · 2026-12-05
+   <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential</sub>
+   > Replication data and reproducibility package for the paper A Radiation-Tolerant Refractory High-Entropy Alloy for Fusion Plasma-Facing Components: Microstructural Stability and a Scalable Processing Route (Kronos Fusion Energy, paper 2.47, December 2026 Edition), published at doi:10.5281/zenodo.24546865.
 
-4. **[Archive-Based Active Learning for Constrained Molecular Generation with DiffSBDD](https://doi.org/10.26434/chemrxiv.15013293/v1)**
-   `生成模型` · *ChemRxiv* · 2026-12-03
-   <sub>命中：molecular generation、diffusion models</sub>
-   > Pocket-conditioned diffusion models can generate structurally diverse molecules, but their outputs do not consistently satisfy desired physicochemical properties or binding-site interaction requirements.
-
-5. **[Generative Discovery of 3D Lieb‐Lattice Fluorides and Highly Birefringent Crystals](https://doi.org/10.1002/adma.75951)**
-   `生成设计` `生成模型` · *Advanced Materials* · 2026-12-04
-   <sub>命中：structure generation、generative models</sub>
-   > Generative models can now produce large numbers of potentially stable crystal structures, but the central challenge is shifting from unconstrained structure generation to targeted discovery of candidates with rare functional properties and experimental accessibility.
-
-6. **[Solvent-regulated weaving of two-dimensional honeycomb hydrogen-bonded organic frameworks](https://doi.org/10.1038/s41467-026-80217-0)**
-   `手性晶体` · *Nature Communications* · 2026-12-04
-   <sub>命中：chiral</sub>
-   > Interpenetrating architectures represent a fascinating topological frontier bridging microscale crystal engineering and macroscale structural design. However, the rational realization of precisely interlocked two-dimensional (2D) networks remains a formidable challenge in supramolecular synthesis.
+4. **[NGS and Structure-Based Inhibitor Discovery Against EGFR Exon 20 Insertions in Non-Small Cell Lung Cancer](https://doi.org/10.36948/ijfmr.2026.v08i06.93543)**
+   `CSP` · *International Journal For Multidisciplinary Re…* · 2026-12-04
+   <sub>命中：crystal structure、co-crystal</sub>
+   > Epidermal growth factor receptor (EGFR) mutations drive a large share of non-small cell lung cancer (NSCLC), and exon 20 insertions form a subgroup that responds poorly to early-generation tyrosine kinase inhibitors.
 
 ## 按主题展开
 
@@ -55,20 +45,20 @@ _（窗口内没有命中关注主题的新闻）_
 
 ## 会议与活动（未来 120 天，日期以官网为准）
 
-- **12-08**（2 天后）[NeurIPS + ML4PS / AI4Science workshops](https://neurips.cc/) — 机器学习与物理科学交叉方法的最新动向
-- **03-10**（94 天后）[APS March Meeting](https://www.aps.org/meetings/march) — 凝聚态/材料模拟大本营，MLIP 与晶体方法学分会场集中
-- **03-20**（104 天后）[ACS Spring National Meeting](https://www.acs.org/meetings.html) — COMP 分会（计算化学）与晶体学相关 symposium
+- **12-08**（1 天后）[NeurIPS + ML4PS / AI4Science workshops](https://neurips.cc/) — 机器学习与物理科学交叉方法的最新动向
+- **03-10**（93 天后）[APS March Meeting](https://www.aps.org/meetings/march) — 凝聚态/材料模拟大本营，MLIP 与晶体方法学分会场集中
+- **03-20**（103 天后）[ACS Spring National Meeting](https://www.acs.org/meetings.html) — COMP 分会（计算化学）与晶体学相关 symposium
 
 ## 运行健康
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 724 | ok |
-| crossref | 45 | ok |
+| arxiv | 697 | ok |
+| crossref | 47 | ok |
 | openalex | 127 | ok |
-| rss | 104 | ok |
+| rss | 95 | ok |
 | github | 0 | ok |
 
-> 原始 1000 → 去重 858 → 剔除标题噪声 34 → 低相关度 770 → 入库 54。
+> 原始 966 → 去重 828 → 剔除标题噪声 35 → 低相关度 739 → 入库 54。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
