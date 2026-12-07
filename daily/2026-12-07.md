@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-07（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:08 · 抓取窗口 12-05 19:08 → 现在 · 候选 856 → 本轮入库 60 → 今日累计 **10**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:08 · 抓取窗口 12-05 20:08 → 现在 · 候选 878 → 本轮入库 59 → 今日累计 **12**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Anion Tilting Driven Ferroelectricity in Fe(III)−Isothiocyanate Complexes with Sterically…（13.4）
-- **本周条目最多**：化学相关生成模型（分子、材料与反应）（20 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 2 · 分子晶体结构预测（CSP）与能量图景 2 · 铁电计算（有机与分子材料） 1 · 晶体生成模型与逆向设计 1
+- **本周条目最多**：化学相关生成模型（分子、材料与反应）（21 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 2 · 铁电计算（有机与分子材料） 1 · 晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
@@ -36,10 +36,10 @@
    <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
    > Atomic reconstruction in moire superlattices reshapes interlayer coupling and electronic states, yet how inequivalent stacking registries govern structural relaxation remains unclear.
 
-6. **[Training data for machine-learned potentials of tungsten borides at extreme conditions](https://arxiv.org/abs/2612.06520)**
-   `MLIP` · *arXiv* · 2026-12-03 · [PDF](https://arxiv.org/pdf/2612.06520)
-   <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
-   > Tungsten borides are among the most effective neutron shields for compact spherical tokamaks, but neutron capture on $^{10}$B fills them with helium. We present 1,836 density-functional labels for a machine-learned interatomic potential of tungsten, boron, and helium.
+6. **[From droplets to capsules: a dimensionless number to characterize diffusion across particle-coated interfaces](https://arxiv.org/abs/2612.07613)**
+   `生成模型` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.07613)
+   <sub>命中：diffusion models、diffusion model</sub>
+   > Diffusion in Pickering emulsions underpins applications ranging from encapsulation to chemical conversion. Existing diffusion models are either too detailed for the relevant time and length scales or too narrowly tailored to the applications for which they were developed.
 
 ## 按主题展开
 
@@ -69,6 +69,18 @@
   <sub>命中：generative models、generative model</sub>
   > Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells.
 
+### 机器学习势与通用势函数（MLIP / UMA） · 回落 ↓0.5×
+
+- **[Training data for machine-learned potentials of tungsten borides at extreme conditions](https://arxiv.org/abs/2612.06520)**
+  `MLIP` · *arXiv* · 2026-12-03 · [PDF](https://arxiv.org/pdf/2612.06520)
+  <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
+  > Tungsten borides are among the most effective neutron shields for compact spherical tokamaks, but neutron capture on $^{10}$B fills them with helium.
+
+- **[Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite](https://arxiv.org/abs/2612.07846)**
+  `MLIP` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.07846)
+  <sub>命中：density functional theory、mace</sub>
+  > Graphite is the standard anode of Li-ion batteries, and its potential against Li metal helps determine the energy that a cell delivers per unit charge.
+
 ## 工具与模型发布
 
 _（窗口内没有关注工具的版本发布）_
@@ -87,12 +99,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 732 | ok |
+| arxiv | 744 | ok |
 | crossref | 47 | ok |
 | openalex | 127 | ok |
 | rss | 95 | ok |
 | github | 0 | ok |
 
-> 原始 1001 → 去重 856 → 剔除标题噪声 36 → 低相关度 760 → 入库 60。
+> 原始 1013 → 去重 878 → 剔除标题噪声 38 → 低相关度 781 → 入库 59。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
