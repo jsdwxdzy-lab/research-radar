@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-07（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 09:08 · 抓取窗口 12-05 17:08 → 现在 · 候选 828 → 本轮入库 54 → 今日累计 **4**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:08 · 抓取窗口 12-05 18:08 → 现在 · 候选 840 → 本轮入库 57 → 今日累计 **7**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Anion Tilting Driven Ferroelectricity in Fe(III)−Isothiocyanate Complexes with Sterically…（13.4）
-- **本周条目最多**：化学相关生成模型（分子、材料与反应）（18 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 2 · 铁电计算（有机与分子材料） 1 · 分子晶体结构预测（CSP）与能量图景 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（20 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 铁电计算（有机与分子材料） 1 · 化学相关生成模型（分子、材料与反应） 1 · 分子晶体结构预测（CSP）与能量图景 1
 
 ## 今日最值得看
 
@@ -26,14 +26,29 @@
    <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential</sub>
    > Replication data and reproducibility package for the paper A Radiation-Tolerant Refractory High-Entropy Alloy for Fusion Plasma-Facing Components: Microstructural Stability and a Scalable Processing Route (Kronos Fusion Energy, paper 2.47, December 2026 Edition), published at doi:10.5281/zenodo.24546865.
 
-4. **[NGS and Structure-Based Inhibitor Discovery Against EGFR Exon 20 Insertions in Non-Small Cell Lung Cancer](https://doi.org/10.36948/ijfmr.2026.v08i06.93543)**
-   `CSP` · *International Journal For Multidisciplinary Re…* · 2026-12-04
-   <sub>命中：crystal structure、co-crystal</sub>
-   > Epidermal growth factor receptor (EGFR) mutations drive a large share of non-small cell lung cancer (NSCLC), and exon 20 insertions form a subgroup that responds poorly to early-generation tyrosine kinase inhibitors.
+4. **[Registry-selective reconstruction and localized moire states in twisted bilayer PtSe2](https://arxiv.org/abs/2612.06869)**
+   `MLIP` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.06869)
+   <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
+   > Atomic reconstruction in moire superlattices reshapes interlayer coupling and electronic states, yet how inequivalent stacking registries govern structural relaxation remains unclear.
+
+5. **[Training data for machine-learned potentials of tungsten borides at extreme conditions](https://arxiv.org/abs/2612.06520)**
+   `MLIP` · *arXiv* · 2026-12-03 · [PDF](https://arxiv.org/pdf/2612.06520)
+   <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
+   > Tungsten borides are among the most effective neutron shields for compact spherical tokamaks, but neutron capture on $^{10}$B fills them with helium. We present 1,836 density-functional labels for a machine-learned interatomic potential of tungsten, boron, and helium.
+
+6. **[SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials](https://arxiv.org/abs/2612.06801)**
+   `生成模型` `生成设计` · *arXiv* · 2026-12-04 · [PDF](https://arxiv.org/pdf/2612.06801)
+   <sub>命中：generative models、generative model</sub>
+   > Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells. In contrast, amorphous materials lack such periodicity and must be represented by explicit large-scale atomic realizations, making size extrapolation, the ab…
 
 ## 按主题展开
 
-_（今日无）_
+### 分子晶体结构预测（CSP）与能量图景 · 持平
+
+- **[NGS and Structure-Based Inhibitor Discovery Against EGFR Exon 20 Insertions in Non-Small Cell Lung Cancer](https://doi.org/10.36948/ijfmr.2026.v08i06.93543)**
+  `CSP` · *International Journal For Multidisciplinary Re…* · 2026-12-04
+  <sub>命中：crystal structure、co-crystal</sub>
+  > Epidermal growth factor receptor (EGFR) mutations drive a large share of non-small cell lung cancer (NSCLC), and exon 20 insertions form a subgroup that responds poorly to early-generation tyrosine ki…
 
 ## 工具与模型发布
 
@@ -53,12 +68,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 697 | ok |
+| arxiv | 712 | ok |
 | crossref | 47 | ok |
 | openalex | 127 | ok |
 | rss | 95 | ok |
 | github | 0 | ok |
 
-> 原始 966 → 去重 828 → 剔除标题噪声 35 → 低相关度 739 → 入库 54。
+> 原始 981 → 去重 840 → 剔除标题噪声 35 → 低相关度 748 → 入库 57。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
