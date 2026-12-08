@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-08（周二）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 16:22 · 抓取窗口 12-07 00:22 → 现在 · 候选 928 → 本轮入库 64 → 今日累计 **17**（本次 +10） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 19:18 · 抓取窗口 12-07 03:18 → 现在 · 候选 910 → 本轮入库 64 → 今日累计 **19**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Frozen foundation interatomic potentials enable fast and data-efficient electron density p…（8.9）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（23 篇）
-- **构成**：化学相关生成模型（分子、材料与反应） 5 · 机器学习势与通用势函数（MLIP / UMA） 4 · 生成模型相关数学 4 · 晶体生成模型与逆向设计 2 · 分子晶体结构预测（CSP）与能量图景 1 · AI for Science 方法与自动化 1
+- **构成**：化学相关生成模型（分子、材料与反应） 6 · 机器学习势与通用势函数（MLIP / UMA） 4 · 生成模型相关数学 4 · 晶体生成模型与逆向设计 2 · AI for Science 方法与自动化 2 · 分子晶体结构预测（CSP）与能量图景 1
 
 ## 今日最值得看
 
@@ -67,6 +67,11 @@
   <sub>命中：inverse design</sub>
   > Membrane design has traditionally focused on tailoring local pore properties to improve selectivity, whereas the role of their spatial arrangement along transport pathways remains less understood.
 
+- **[Density speciation events in Diffusion Models: Hessian critical directions and modal leverage](https://arxiv.org/abs/2612.11618)**
+  `生成模型` · *arXiv* · 2026-12-07 · [PDF](https://arxiv.org/pdf/2612.11618)
+  <sub>命中：diffusion models</sub>
+  > We investigate the local mechanisms underlying speciation events in generative diffusion models. We consider data distributions composed by a mixture of class components and focus on the atomistic spe…
+
 ### 生成模型相关数学 · 持平
 
 - **[Sinkhorn Distributionally Robust Optimization via Schrödinger bridge matching](https://arxiv.org/abs/2612.09308)**
@@ -101,12 +106,17 @@
   <sub>命中：density functional theory、mlip</sub>
   > We have carried out density functional theory (DFT) and density functional tight-binding (DFTB) calculations to study the Raman-active modes of boron nitride nanotubes (BNNTs).
 
-### AI for Science 方法与自动化 · 回落 ↓0.6×
+### AI for Science 方法与自动化 · 持平
 
 - **[When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization](https://arxiv.org/abs/2612.08735)**
   `AI4S` · *arXiv* · 2026-12-05 · [PDF](https://arxiv.org/pdf/2612.08735)
   <sub>命中：bayesian optimization、agent、llm</sub>
   > AI "co-scientists" can accelerate scientific discovery by proposing experimental candidates using knowledge distilled from scientific literature and other pretraining data.
+
+- **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://arxiv.org/abs/2612.11702)**
+  `AI4S` · *arXiv* · 2026-12-07 · [PDF](https://arxiv.org/pdf/2612.11702)
+  <sub>命中：benchmark、dataset、agent、llm</sub>
+  > Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world mode…
 
 ## 工具与模型发布
 
@@ -127,11 +137,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 771 | ok |
-| crossref | 85 | ok |
+| crossref | 62 | ok |
 | openalex | 123 | ok |
-| rss | 80 | ok |
+| rss | 85 | ok |
 | github | 0 | ok |
 
-> 原始 1059 → 去重 928 → 剔除标题噪声 38 → 低相关度 826 → 入库 64。
+> 原始 1041 → 去重 910 → 剔除标题噪声 37 → 低相关度 809 → 入库 64。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
