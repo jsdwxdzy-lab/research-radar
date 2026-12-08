@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-08（周二）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 19:18 · 抓取窗口 12-07 03:18 → 现在 · 候选 910 → 本轮入库 64 → 今日累计 **19**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 21:08 · 抓取窗口 12-07 05:08 → 现在 · 候选 887 → 本轮入库 47 → 今日累计 **21**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Frozen foundation interatomic potentials enable fast and data-efficient electron density p…（8.9）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（23 篇）
-- **构成**：化学相关生成模型（分子、材料与反应） 6 · 机器学习势与通用势函数（MLIP / UMA） 4 · 生成模型相关数学 4 · 晶体生成模型与逆向设计 2 · AI for Science 方法与自动化 2 · 分子晶体结构预测（CSP）与能量图景 1
+- **构成**：化学相关生成模型（分子、材料与反应） 6 · 机器学习势与通用势函数（MLIP / UMA） 4 · 生成模型相关数学 4 · 分子晶体结构预测（CSP）与能量图景 2 · 晶体生成模型与逆向设计 2 · AI for Science 方法与自动化 2 · 手性分子与分子晶体 1
 
 ## 今日最值得看
 
@@ -21,27 +21,34 @@
    <sub>命中：molecular generation、generative models、flow matching</sub>
    > Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket.
 
-3. **[TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design](https://arxiv.org/abs/2612.08840)**
+3. **[Pharmaceutical Development across Modalities in Drug Discovery](https://doi.org/10.1017/9781009300483.019)**
+   `CSP` · *Cambridge University Press eBooks* · 2026-12-07
+   <sub>命中：crystal structure prediction、crystal structure、polymorphism</sub>
+   > This chapter provides a comprehensive overview of pharmaceutical development strategies across small and large molecule modalities, guiding the reader through key phases of the drug-discovery and development continuum.
+
+4. **[TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design](https://arxiv.org/abs/2612.08840)**
    `生成模型` · *arXiv* · 2026-12-05 · [PDF](https://arxiv.org/pdf/2612.08840)
    <sub>命中：generative model、inverse design、flow matching</sub>
    > Electrolytes critically determine ionic transport, electrochemical performance, and battery safety, making their rational design a key challenge for next-generation batteries. Although recent AI approaches have enabled inverse electrolyte design, existing liquid-electrolyte generators typically fix temperature and salt…
 
-4. **[Discovering Reaction Mechanisms with Transition Path Sampling-Based Active Learning of Machine-Learned Potentials](https://doi.org/10.1021/acs.jctc.6c01618)**
+5. **[Discovering Reaction Mechanisms with Transition Path Sampling-Based Active Learning of Machine-Learned Potentials](https://doi.org/10.1021/acs.jctc.6c01618)**
    `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-08
    <sub>命中：density functional theory、potential energy surface、active learning</sub>
    > Machine-learned interatomic potentials (MLPs) provide near density functional theory (DFT) accuracy at reduced computational cost, but their reliability depends on representative training data and often deteriorates in transition-state regions governing rare events.
 
-5. **[Crystallographic disorder as a learning resource for molecular crystals](https://arxiv.org/abs/2612.10403)**
-   `CSP` · *arXiv* · 2026-12-07 · [PDF](https://arxiv.org/pdf/2612.10403)
-   <sub>命中：molecular crystals、polymorphism</sub>
-   > Crystallographic disorder is a common feature in crystalline materials. Of the 1,413,222 entries in CSD version 2025.3, 394,800 (27.9%) are reported to exhibit disorder. However, disordered structures are often excluded from structure-based machine-learning datasets because many standard representations require a singl…
-
-6. **[Mathematically Guaranteed Multi-Property Inverse Molecular Design via Shared Representation and Mixed-Integer Linear Programming](https://arxiv.org/abs/2612.08984)**
-   `生成模型` · *arXiv* · 2026-12-05 · [PDF](https://arxiv.org/pdf/2612.08984)
-   <sub>命中：molecular design、inverse design</sub>
-   > Computational molecular design often requires candidate compounds to satisfy multiple molecular properties simultaneously, making multi-property inverse design an important but still under-explored problem.
+6. **[Chiral Conjugated Polymers Consisting of Laterally π-Extended Helicenes](https://doi.org/10.1021/jacs.6c10353)**
+   `手性晶体` · *Journal of the American Chemical Society* · 2026-12-08
+   <sub>命中：enantiomer、chiral</sub>
+   > Chiral conjugated polymers (CCPs) have attracted significant attention in view of their unique chiroptical and magneto-optical properties. However, the integration of chiral units into the backbones of CCPs has remained underexplored, leaving it a challenge to develop conductive CCPs.
 
 ## 按主题展开
+
+### 分子晶体结构预测（CSP）与能量图景 · 持平
+
+- **[Crystallographic disorder as a learning resource for molecular crystals](https://arxiv.org/abs/2612.10403)**
+  `CSP` · *arXiv* · 2026-12-07 · [PDF](https://arxiv.org/pdf/2612.10403)
+  <sub>命中：molecular crystals、polymorphism</sub>
+  > Crystallographic disorder is a common feature in crystalline materials. Of the 1,413,222 entries in CSD version 2025.3, 394,800 (27.9%) are reported to exhibit disorder.
 
 ### 晶体生成模型与逆向设计 · 持平
 
@@ -56,6 +63,11 @@
   > Determining three-dimensional crystal structures from powder X-ray diffraction (PXRD) is a longstanding inverse problem in chemistry and materials science, because one-dimensional projection erases re…
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
+
+- **[Mathematically Guaranteed Multi-Property Inverse Molecular Design via Shared Representation and Mixed-Integer Linear Programming](https://arxiv.org/abs/2612.08984)**
+  `生成模型` · *arXiv* · 2026-12-05 · [PDF](https://arxiv.org/pdf/2612.08984)
+  <sub>命中：molecular design、inverse design</sub>
+  > Computational molecular design often requires candidate compounds to satisfy multiple molecular properties simultaneously, making multi-property inverse design an important but still under-explored pr…
 
 - **[SimpleFold2: Efficient Biomolecular Co-folding with Transformers](https://arxiv.org/abs/2612.08478)**
   `生成模型` · *arXiv* · 2026-12-05 · [PDF](https://arxiv.org/pdf/2612.08478)
@@ -137,11 +149,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 771 | ok |
-| crossref | 62 | ok |
-| openalex | 123 | ok |
-| rss | 85 | ok |
+| crossref | 88 | ok |
+| openalex | 64 | ok |
+| rss | 90 | ok |
 | github | 0 | ok |
 
-> 原始 1041 → 去重 910 → 剔除标题噪声 37 → 低相关度 809 → 入库 64。
+> 原始 1013 → 去重 887 → 剔除标题噪声 29 → 低相关度 811 → 入库 47。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
