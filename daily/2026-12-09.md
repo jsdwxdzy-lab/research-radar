@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-09（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 10:08 · 抓取窗口 12-07 18:08 → 现在 · 候选 930 → 本轮入库 67 → 今日累计 **9**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 11:08 · 抓取窗口 12-07 19:08 → 现在 · 候选 933 → 本轮入库 65 → 今日累计 **10**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：An inverse design model for functional organic crystal synthesis（17.2）
 - **本周条目最多**：化学相关生成模型（分子、材料与反应）（21 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 7 · 分子晶体结构预测（CSP）与能量图景 1 · 化学相关生成模型（分子、材料与反应） 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 1 · 化学相关生成模型（分子、材料与反应） 1
 
 ## 今日最值得看
 
@@ -31,19 +31,24 @@
    <sub>命中：de novo</sub>
    > Ancient DNA (aDNA) offers direct insights into past ecosystems, but its potential as a chronological tool has remained limited by uncertain damage rates and depositional influences.
 
-5. **[Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning](https://doi.org/10.1063/5.0361467)**
+5. **[GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties](https://arxiv.org/abs/2612.12825)**
+   `MLIP` · *arXiv* · 2026-12-08 · [PDF](https://arxiv.org/pdf/2612.12825)
+   <sub>命中：machine learning interatomic potential、interatomic potential</sub>
+   > Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24).
+
+6. **[Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning](https://doi.org/10.1063/5.0361467)**
    `MLIP` · *The Journal of Chemical Physics* · 2026-12-08
    <sub>命中：fine-tuning、mlip</sub>
    > Machine-learned interatomic potentials (MLIPs) can accelerate discovery of catalytic materials, but deployment is limited by transfer errors, anomalous relaxations, and uncertainty about a given MLIP’s accuracy for a target task.
 
-6. **[Benchmarking Universal Machine Learning Interatomic Potentials for Ion Transport and Lattice Response](https://doi.org/10.26434/chemrxiv.15013442/v1)**
-   `MLIP` · *ChemRxiv* · 2026-12-06
-   <sub>命中：density functional theory、mattersim、mace</sub>
-   > Reliable atomistic simulations of solid-state electrolytes must simultaneously capture lithium-ion transport and lattice response, yet how universal machine learning interatomic potentials (uMLIPs) perform across these distinct regimes remains unclear.
-
 ## 按主题展开
 
 ### 机器学习势与通用势函数（MLIP / UMA） · 回落 ↓0.5×
+
+- **[Benchmarking Universal Machine Learning Interatomic Potentials for Ion Transport and Lattice Response](https://doi.org/10.26434/chemrxiv.15013442/v1)**
+  `MLIP` · *ChemRxiv* · 2026-12-06
+  <sub>命中：density functional theory、mattersim、mace</sub>
+  > Reliable atomistic simulations of solid-state electrolytes must simultaneously capture lithium-ion transport and lattice response, yet how universal machine learning interatomic potentials (uMLIPs) pe…
 
 - **[A review of efficient strategies for reusing and adapting machine learned interatomic potentials across diverse applications and accuracy requirements](https://doi.org/10.1007/s44371-026-01127-0)**
   `MLIP` · *Discover Chemistry.* · 2026-12-07
@@ -82,12 +87,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 732 | ok |
+| arxiv | 742 | ok |
 | crossref | 113 | ok |
-| openalex | 114 | ok |
+| openalex | 115 | ok |
 | rss | 91 | ok |
 | github | 0 | ok |
 
-> 原始 1050 → 去重 930 → 剔除标题噪声 38 → 低相关度 825 → 入库 67。
+> 原始 1061 → 去重 933 → 剔除标题噪声 41 → 低相关度 827 → 入库 65。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
