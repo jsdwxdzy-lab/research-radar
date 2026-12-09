@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-09（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 15:46 · 抓取窗口 12-07 23:46 → 现在 · 候选 984 → 本轮入库 64 → 今日累计 **13**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 20:00 · 抓取窗口 12-08 04:00 → 现在 · 候选 969 → 本轮入库 67 → 今日累计 **15**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：An inverse design model for functional organic crystal synthesis（17.2）
-- **本周条目最多**：化学相关生成模型（分子、材料与反应）（21 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 2 · 化学相关生成模型（分子、材料与反应） 1 · 生成模型相关数学 1 · AI for Science 方法与自动化 1
+- **本周条目最多**：化学相关生成模型（分子、材料与反应）（22 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 3 · 化学相关生成模型（分子、材料与反应） 2 · 生成模型相关数学 1 · AI for Science 方法与自动化 1
 
 ## 今日最值得看
 
@@ -43,6 +43,20 @@
 
 ## 按主题展开
 
+### 分子晶体结构预测（CSP）与能量图景 · 持平
+
+- **[Artificial intelligence in pharmaceutical co-crystal prediction](https://doi.org/10.1080/0889311x.2026.2771882)**
+  `CSP` · *Crystallography Reviews* · 2026-12-08
+  <sub>命中：co-crystal</sub>
+  > The discovery and design of pharmaceutical co-crystals is one of the most active frontiers in solid-state materials science and has great potential to improve drug physicochemical properties, such as…
+
+### 化学相关生成模型（分子、材料与反应） · 持平
+
+- **[When Artificial Intelligence Meets Molecular Simulation: A New Paradigm for Therapeutic Protein and Peptide Design](https://doi.org/10.26434/chemrxiv.15013541/v1)**
+  `生成模型` · *ChemRxiv* · 2026-12-08
+  <sub>命中：flow matching、de novo</sub>
+  > Therapeutic proteins and peptides represent one of the fastest-growing classes of pharmaceuticals, yet their design is constrained by conformational flexibility, dynamic binding behavior, and the comp…
+
 ### 生成模型相关数学 · 持平
 
 - **[Advances in Neural Optimal Transport](https://arxiv.org/abs/2612.12713)**
@@ -68,7 +82,7 @@
   > Machine-learned interatomic potentials (MLIPs) now model complex atomistic systems routinely, yet universal and foundation models trained on broad chemical and materials data remain general-purpose st…
 
 - **[AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation](https://doi.org/10.1063/5.0355483)**
-  `MLIP` · *The Journal of Chemical Physics* · 2026-12-08
+  `MLIP` · *The Journal of Chemical Physics* · 2026-12-08 · 多源×2
   <sub>命中：mlip</sub>
   > Advanced quantum mechanics/molecular mechanics (QM/MM), machine-learned interatomic potentials (MLIPs), and hybrid methods provide powerful engines for modeling solution-phase chemistry.
 
@@ -107,11 +121,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 771 | ok |
-| crossref | 116 | ok |
-| openalex | 115 | ok |
-| rss | 92 | ok |
-| github | 0 | ok |
+| crossref | 89 | ok |
+| openalex | 131 | ok |
+| rss | 95 | ok |
+| github | 1 | ok |
 
-> 原始 1094 → 去重 984 → 剔除标题噪声 37 → 低相关度 883 → 入库 64。
+> 原始 1087 → 去重 969 → 剔除标题噪声 37 → 低相关度 865 → 入库 67。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
