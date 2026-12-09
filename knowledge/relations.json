@@ -39,6 +39,36 @@
       "condition": "线性响应范围内，且两者各自的数值参数（有限差分步长、微扰自洽阈值）已收敛",
       "sources": ["baroni-2001-dfpt"],
       "status": "candidate"
+    },
+    {
+      "id": "dftu-corrects-xc",
+      "from": "dft-plus-u",
+      "to": "xc-functionals",
+      "type": "special-case",
+      "explanation": "DFT+U 是在选定局域轨道子空间上对半局域交换关联的经验修正，用来抑制 d/f 电子的自相互作用误差，而不是另一条完整的泛函阶梯。",
+      "condition": "仅当误差主要来自该子空间的局域相关；对色散主导或非局域交换主导的问题不成立",
+      "sources": ["dudarev-1998-lsda-u"],
+      "status": "draft"
+    },
+    {
+      "id": "ce-samples-landscape",
+      "from": "cluster-expansion",
+      "to": "energy-landscape",
+      "type": "computes",
+      "explanation": "团簇展开把固定骨架上的离散占据能量参数化，格点蒙特卡洛在这个离散景观上采样有序、短程有序与构型熵。",
+      "condition": "晶格骨架可视为固定，且展开截断与训练集覆盖了目标有序/分相模式",
+      "sources": ["sanchez-1984-cluster"],
+      "status": "draft"
+    },
+    {
+      "id": "mlip-labels-ce",
+      "from": "mlip-basics",
+      "to": "cluster-expansion",
+      "type": "computes",
+      "explanation": "机器学习势（或 DFT）为代表性超胞提供弛豫后的标注能量，供拟合团簇展开系数；展开本身不替代连续坐标上的最终确认。",
+      "condition": "标注能量与团簇展开定义在同一组成与骨架约定下，且训练组态覆盖后续蒙特卡洛会访问的占据模式",
+      "sources": [],
+      "status": "draft"
     }
   ]
 }

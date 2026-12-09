@@ -779,6 +779,24 @@
       "doi": "10.1103/PhysRevB.71.205214",
       "locator": "各向异性准简谐计算的实例",
       "consulted": []
+    },
+    {
+      "id": "dudarev-1998-lsda-u",
+      "short": "Dudarev 1998",
+      "kind": "paper",
+      "citation": "S. L. Dudarev, G. A. Botton, S. Y. Savrasov, C. J. Humphreys, A. P. Sutton, Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U study, Phys. Rev. B 57, 1505 (1998)",
+      "doi": "10.1103/PhysRevB.57.1505",
+      "locator": "旋转不变 DFT+U 形式与有效 U−J",
+      "consulted": []
+    },
+    {
+      "id": "sanchez-1984-cluster",
+      "short": "Sanchez 1984",
+      "kind": "paper",
+      "citation": "J. M. Sanchez, F. Ducastelle, D. Gratias, Generalized cluster description of multicomponent systems, Physica A 128, 334 (1984)",
+      "doi": "10.1016/0378-4371(84)90096-7",
+      "locator": "多组元体系团簇展开的一般形式",
+      "consulted": []
     }
   ]
 }
