@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-09（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 12:08 · 抓取窗口 12-07 20:08 → 现在 · 候选 973 → 本轮入库 64 → 今日累计 **12**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 15:46 · 抓取窗口 12-07 23:46 → 现在 · 候选 984 → 本轮入库 64 → 今日累计 **13**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：An inverse design model for functional organic crystal synthesis（17.2）
 - **本周条目最多**：化学相关生成模型（分子、材料与反应）（21 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 2 · 化学相关生成模型（分子、材料与反应） 1 · 生成模型相关数学 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 2 · 化学相关生成模型（分子、材料与反应） 1 · 生成模型相关数学 1 · AI for Science 方法与自动化 1
 
 ## 今日最值得看
 
@@ -77,6 +77,13 @@
   <sub>命中：equivariant</sub>
   > An end-to-end machine learning workflow for the development of potential energy surfaces at the DLPNO–CCSD(T)/aug-cc-pVTZ level is described and applied to hydroxide-water complexes with two to five w…
 
+### AI for Science 方法与自动化 · 持平
+
+- **[Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](https://arxiv.org/abs/2612.12957)**
+  `AI4S` · *arXiv* · 2026-12-08 · [PDF](https://arxiv.org/pdf/2612.12957)
+  <sub>命中：autonomous、agent、llm</sub>
+  > Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent.
+
 ## 工具与模型发布
 
 _（窗口内没有关注工具的版本发布）_
@@ -99,12 +106,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 769 | ok |
-| crossref | 114 | ok |
+| arxiv | 771 | ok |
+| crossref | 116 | ok |
 | openalex | 115 | ok |
-| rss | 91 | ok |
+| rss | 92 | ok |
 | github | 0 | ok |
 
-> 原始 1089 → 去重 973 → 剔除标题噪声 40 → 低相关度 869 → 入库 64。
+> 原始 1094 → 去重 984 → 剔除标题噪声 37 → 低相关度 883 → 入库 64。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
