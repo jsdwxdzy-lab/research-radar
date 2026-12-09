@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-09（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 20:00 · 抓取窗口 12-08 04:00 → 现在 · 候选 969 → 本轮入库 67 → 今日累计 **15**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 22:45 · 抓取窗口 12-08 06:45 → 现在 · 候选 997 → 本轮入库 68 → 今日累计 **17**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：An inverse design model for functional organic crystal synthesis（17.2）
 - **本周条目最多**：化学相关生成模型（分子、材料与反应）（22 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 3 · 化学相关生成模型（分子、材料与反应） 2 · 生成模型相关数学 1 · AI for Science 方法与自动化 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 9 · 分子晶体结构预测（CSP）与能量图景 4 · 化学相关生成模型（分子、材料与反应） 2 · 生成模型相关数学 1 · AI for Science 方法与自动化 1
 
 ## 今日最值得看
 
@@ -45,6 +45,11 @@
 
 ### 分子晶体结构预测（CSP）与能量图景 · 持平
 
+- **[General applicability of optical crystallography to time-resolved serial x-ray crystallography](https://doi.org/10.1063/5.0353308)**
+  `CSP` · *The Journal of Chemical Physics* · 2026-12-09
+  <sub>命中：molecular crystals</sub>
+  > Femtosecond laser excitation of molecular crystals results in heterogeneous populations under all conditions of laser power, laser polarization, and crystal symmetry.
+
 - **[Artificial intelligence in pharmaceutical co-crystal prediction](https://doi.org/10.1080/0889311x.2026.2771882)**
   `CSP` · *Crystallography Reviews* · 2026-12-08
   <sub>命中：co-crystal</sub>
@@ -64,7 +69,7 @@
   <sub>命中：optimal transport、flow matching、wasserstein</sub>
   > This thesis develops neural methods for learning optimal transport maps and couplings from samples. Four contributions structure the manuscript.
 
-### 机器学习势与通用势函数（MLIP / UMA） · 回落 ↓0.5×
+### 机器学习势与通用势函数（MLIP / UMA） · 回落 ↓0.6×
 
 - **[Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning](https://doi.org/10.1063/5.0361467)**
   `MLIP` · *The Journal of Chemical Physics* · 2026-12-08
@@ -85,6 +90,11 @@
   `MLIP` · *The Journal of Chemical Physics* · 2026-12-08 · 多源×2
   <sub>命中：mlip</sub>
   > Advanced quantum mechanics/molecular mechanics (QM/MM), machine-learned interatomic potentials (MLIPs), and hybrid methods provide powerful engines for modeling solution-phase chemistry.
+
+- **[QTAIM-guided equivariant graph neural network for multi-property prediction and screening of energetic molecules](https://doi.org/10.1063/5.0360981)**
+  `MLIP` · *The Journal of Chemical Physics* · 2026-12-09
+  <sub>命中：equivariant</sub>
+  > Screening energetic molecules often prioritizes detonation performance and overlooks chemical-stability risks indicated by local weak bonds.
 
 - **[Machine-Learned Potentials for Accelerated CCSD(T)-Level Evaluations: Applications to OH–(H2O) n ( n = 2–5) Complexes](https://doi.org/10.1021/acs.jctc.6c01907)**
   `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-08
@@ -121,11 +131,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 771 | ok |
-| crossref | 89 | ok |
+| crossref | 111 | ok |
 | openalex | 131 | ok |
-| rss | 95 | ok |
+| rss | 100 | ok |
 | github | 1 | ok |
 
-> 原始 1087 → 去重 969 → 剔除标题噪声 37 → 低相关度 865 → 入库 67。
+> 原始 1114 → 去重 997 → 剔除标题噪声 40 → 低相关度 889 → 入库 68。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
