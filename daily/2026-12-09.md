@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-09（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:08 · 抓取窗口 12-07 19:08 → 现在 · 候选 933 → 本轮入库 65 → 今日累计 **10**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:08 · 抓取窗口 12-07 20:08 → 现在 · 候选 973 → 本轮入库 64 → 今日累计 **12**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：An inverse design model for functional organic crystal synthesis（17.2）
 - **本周条目最多**：化学相关生成模型（分子、材料与反应）（21 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 1 · 化学相关生成模型（分子、材料与反应） 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 2 · 化学相关生成模型（分子、材料与反应） 1 · 生成模型相关数学 1
 
 ## 今日最值得看
 
@@ -21,29 +21,41 @@
    <sub>命中：machine learning interatomic potential、machine-learned interatomic potential、density functional theory、interatomic potential</sub>
    > Selecting a plasma-facing structural alloy for a fusion power plant is a search through a combinatorial composition space against two filters a human cannot apply by hand: thermodynamic stability and neutron activation.
 
-3. **[Data and code for: A Radiation-Tolerant Refractory High-Entropy Alloy for Fusion Plasma-Facing Components: Microstructural Stability and a Scalable Processing Route](https://doi.org/10.17632/kwym9c88df)**
+3. **[Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties](https://arxiv.org/abs/2612.13390)**
+   `CSP` · *arXiv* · 2026-12-08 · [PDF](https://arxiv.org/pdf/2612.13390)
+   <sub>命中：crystal structure prediction (csp)、crystal structure prediction、crystal structure、polymorph</sub>
+   > Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments e…
+
+4. **[Data and code for: A Radiation-Tolerant Refractory High-Entropy Alloy for Fusion Plasma-Facing Components: Microstructural Stability and a Scalable Processing Route](https://doi.org/10.17632/kwym9c88df)**
    `MLIP` · *Mendeley Data* · 2026-12-07
    <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential</sub>
    > The plasma-facing surfaces of a compact spherical-tokamak breeder must keep their strength at high temperature, absorb 14 MeV neutron damage without swelling or embrittling, and decay to a clearable waste class, a combination no legacy plasma-facing alloy meets at once.
 
-4. **[Microbial DNA decay within stalagmites preserves a molecular record of time](https://doi.org/10.1038/s41467-026-79804-y)**
+5. **[Microbial DNA decay within stalagmites preserves a molecular record of time](https://doi.org/10.1038/s41467-026-79804-y)**
    `生成模型` · *Nature Communications* · 2026-12-08 · 👤Erin R. Johnson
    <sub>命中：de novo</sub>
    > Ancient DNA (aDNA) offers direct insights into past ecosystems, but its potential as a chronological tool has remained limited by uncertain damage rates and depositional influences.
 
-5. **[GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties](https://arxiv.org/abs/2612.12825)**
+6. **[GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties](https://arxiv.org/abs/2612.12825)**
    `MLIP` · *arXiv* · 2026-12-08 · [PDF](https://arxiv.org/pdf/2612.12825)
    <sub>命中：machine learning interatomic potential、interatomic potential</sub>
    > Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24).
 
-6. **[Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning](https://doi.org/10.1063/5.0361467)**
-   `MLIP` · *The Journal of Chemical Physics* · 2026-12-08
-   <sub>命中：fine-tuning、mlip</sub>
-   > Machine-learned interatomic potentials (MLIPs) can accelerate discovery of catalytic materials, but deployment is limited by transfer errors, anomalous relaxations, and uncertainty about a given MLIP’s accuracy for a target task.
-
 ## 按主题展开
 
+### 生成模型相关数学 · 持平
+
+- **[Advances in Neural Optimal Transport](https://arxiv.org/abs/2612.12713)**
+  `生成数学` · *arXiv* · 2026-12-08 · [PDF](https://arxiv.org/pdf/2612.12713)
+  <sub>命中：optimal transport、flow matching、wasserstein</sub>
+  > This thesis develops neural methods for learning optimal transport maps and couplings from samples. Four contributions structure the manuscript.
+
 ### 机器学习势与通用势函数（MLIP / UMA） · 回落 ↓0.5×
+
+- **[Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning](https://doi.org/10.1063/5.0361467)**
+  `MLIP` · *The Journal of Chemical Physics* · 2026-12-08
+  <sub>命中：fine-tuning、mlip</sub>
+  > Machine-learned interatomic potentials (MLIPs) can accelerate discovery of catalytic materials, but deployment is limited by transfer errors, anomalous relaxations, and uncertainty about a given MLIP’…
 
 - **[Benchmarking Universal Machine Learning Interatomic Potentials for Ion Transport and Lattice Response](https://doi.org/10.26434/chemrxiv.15013442/v1)**
   `MLIP` · *ChemRxiv* · 2026-12-06
@@ -87,12 +99,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 742 | ok |
-| crossref | 113 | ok |
+| arxiv | 769 | ok |
+| crossref | 114 | ok |
 | openalex | 115 | ok |
 | rss | 91 | ok |
 | github | 0 | ok |
 
-> 原始 1061 → 去重 933 → 剔除标题噪声 41 → 低相关度 827 → 入库 65。
+> 原始 1089 → 去重 973 → 剔除标题噪声 40 → 低相关度 869 → 入库 64。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
