@@ -1,14 +1,14 @@
 # 科研雷达 · 2026-12-10（周四）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 19:23 · 抓取窗口 12-09 03:23 → 现在 · 候选 997 → 本轮入库 71 → 今日累计 **21**（本次 +9） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 22:52 · 抓取窗口 12-09 06:52 → 现在 · 候选 1024 → 本轮入库 74 → 今日累计 **24**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Bayesian Active Crystal Hopping: Machine-Learned Potentials and Surrogate-Guided Sampling…（15.9）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（26 篇）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
 - **升温主题**：AI for Science 方法与自动化、手性分子与分子晶体
-- **构成**：分子晶体结构预测（CSP）与能量图景 8 · 机器学习势与通用势函数（MLIP / UMA） 6 · 化学相关生成模型（分子、材料与反应） 3 · 手性分子与分子晶体 2 · 生成模型相关数学 1 · AI for Science 方法与自动化 1
+- **构成**：分子晶体结构预测（CSP）与能量图景 9 · 机器学习势与通用势函数（MLIP / UMA） 8 · 化学相关生成模型（分子、材料与反应） 3 · 手性分子与分子晶体 2 · 生成模型相关数学 1 · AI for Science 方法与自动化 1
 
 ## 今日最值得看
 
@@ -27,24 +27,29 @@
    <sub>命中：spontaneous resolution、conglomerate、chirality、racemic、chiral</sub>
    > Spontaneous resolution, in which the two handedness of a chiral system resolve into a conglomerate without any chiral bias, has been demonstrated in bulk crystallization but remains largely unexplored in thin films.
 
-4. **[Theoretical Evaluation of Shell Ordering, Electrochemical Stability, and Oxygen Reduction Activity of Pt-Based Alloy Nanoparticles](https://doi.org/10.26434/chemrxiv.15013603/v1)**
+4. **[Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enhanced Sampling Simulations](https://doi.org/10.1021/acs.jpclett.6c03194)**
+   `MLIP` · *The Journal of Physical Chemistry Letters* · 2026-12-10
+   <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential、mlip</sub>
+   > Metal–organic frameworks (MOFs) with open metal sites are promising heterogeneous catalysts, but the atomistic and dynamic details that govern their reactivity are difficult to access experimentally due to spatiotemporal resolution limits.
+
+5. **[Theoretical Evaluation of Shell Ordering, Electrochemical Stability, and Oxygen Reduction Activity of Pt-Based Alloy Nanoparticles](https://doi.org/10.26434/chemrxiv.15013603/v1)**
    `MLIP` · *ChemRxiv* · 2026-12-08
    <sub>命中：machine learning interatomic potential、potential energy surface、interatomic potential、mlip</sub>
    > Pt-based alloy nanoparticles are promising catalysts for the oxygen reduction reaction (ORR), but balancing their stability at operating potentials is difficult to evaluate atomistically at sizes of hundreds of atoms.
 
-5. **[Unlocking a ternary sulfide superionic conductor with liquid-like dynamics via machine learning interatomic potential enabled structure search and phase diagram construction](https://doi.org/10.1039/d6sc07094a)**
+6. **[Unlocking a ternary sulfide superionic conductor with liquid-like dynamics via machine learning interatomic potential enabled structure search and phase diagram construction](https://doi.org/10.1039/d6sc07094a)**
    `MLIP` · *Chemical Science* · 2026-12-10
    <sub>命中：machine learning interatomic potential、interatomic potential</sub>
    > Accelerating the exploration of crystal structure phase space by combined machine learning interatomic potential and swarm-intelligence algorithms.
 
-6. **[Molecular Crystal Structure Functions for Dark Matter Detectors](https://arxiv.org/abs/2612.13829)**
-   `CSP` · *arXiv* · 2026-12-08 · [PDF](https://arxiv.org/pdf/2612.13829)
-   <sub>命中：molecular crystals、molecular crystal、crystal structure</sub>
-   > Organic molecular crystals are leading candidates for directional dark matter detection, owing to their intrinsic anisotropy and low excitation thresholds. However, the response of a molecular crystal is not simply that of its constituent molecules, as it depends on how they are arranged and interact.
-
 ## 按主题展开
 
 ### 分子晶体结构预测（CSP）与能量图景 · 持平
+
+- **[Molecular Crystal Structure Functions for Dark Matter Detectors](https://arxiv.org/abs/2612.13829)**
+  `CSP` · *arXiv* · 2026-12-08 · [PDF](https://arxiv.org/pdf/2612.13829)
+  <sub>命中：molecular crystals、molecular crystal、crystal structure</sub>
+  > Organic molecular crystals are leading candidates for directional dark matter detection, owing to their intrinsic anisotropy and low excitation thresholds.
 
 - **[Evaluating Local-Field Models for the Electric Dipole Transitions of a Eu(III) Molecular Crystal via Thermal Expansion](https://doi.org/10.1021/acs.jpcc.6c05935)**
   `CSP` · *The Journal of Physical Chemistry C* · 2026-12-09
@@ -102,6 +107,11 @@
 
 ### 机器学习势与通用势函数（MLIP / UMA） · 持平
 
+- **[Magnetic-Moment-Conditioned Machine Learning Potentials for Electronic-State-Dependent Surfaces in Catalytic Systems](https://doi.org/10.1021/acs.jctc.6c01679)**
+  `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-10
+  <sub>命中：interatomic potential、equivariant、mace</sub>
+  > Geometry-only machine learning potentials do not provide an explicit label for distinguishing multiple self-consistent electronic solutions associated with identical or closely related atomic structur…
+
 - **[Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials](https://arxiv.org/abs/2612.15193)**
   `MLIP` · *arXiv* · 2026-12-09 · [PDF](https://arxiv.org/pdf/2612.15193)
   <sub>命中：mlip、mace</sub>
@@ -150,11 +160,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 765 | ok |
-| crossref | 129 | ok |
+| crossref | 158 | ok |
 | openalex | 127 | ok |
-| rss | 108 | ok |
+| rss | 109 | ok |
 | github | 2 | ok |
 
-> 原始 1131 → 去重 997 → 剔除标题噪声 39 → 低相关度 887 → 入库 71。
+> 原始 1161 → 去重 1024 → 剔除标题噪声 41 → 低相关度 909 → 入库 74。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
