@@ -1,26 +1,36 @@
 # 科研雷达 · 2026-12-11（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 09:08 · 抓取窗口 12-09 17:08 → 现在 · 候选 997 → 本轮入库 73 → 今日累计 **2**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:08 · 抓取窗口 12-09 18:08 → 现在 · 候选 997 → 本轮入库 70 → 今日累计 **4**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction（4.5）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（24 篇）
+- **最高相关度**：CodeSpec: Interpretable Spectrum-to-Molecular-Graph Translation via Dual Codebooks（5.1）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（25 篇）
 - **升温主题**：AI for Science 方法与自动化
-- **构成**：化学相关生成模型（分子、材料与反应） 2
+- **构成**：化学相关生成模型（分子、材料与反应） 3 · 机器学习势与通用势函数（MLIP / UMA） 1
 
 ## 今日最值得看
 
-1. **[PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](https://doi.org/10.1038/s41467-026-80211-6)**
+1. **[CodeSpec: Interpretable Spectrum-to-Molecular-Graph Translation via Dual Codebooks](https://arxiv.org/abs/2612.15597)**
+   `生成模型` · *arXiv* · 2026-12-08 · [PDF](https://arxiv.org/pdf/2612.15597)
+   <sub>命中：molecular generation、de novo</sub>
+   > Structure elucidation from vibrational spectra is a fundamental inverse problem in chemistry, requiring both accurate molecular prediction and interpretable spectrum-structure associations.
+
+2. **[PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](https://doi.org/10.1038/s41467-026-80211-6)**
    `生成模型` · *Nature Communications* · 2026-12-10
    <sub>命中：diffusion model</sub>
    > Accurate prediction of protein-ligand complexes remains a central challenge in structural biology. Traditional methods are often computationally inefficient and prone to local minima, while deep learning approaches struggle to capture structural flexibility and physical plausibility.
 
-2. **[Generative-predictive models enable the discovery of topological materials](https://doi.org/10.1038/s41524-026-02407-0)**
+3. **[Generative-predictive models enable the discovery of topological materials](https://doi.org/10.1038/s41524-026-02407-0)**
    `生成模型` `生成设计` `MLIP` · *npj Computational Materials* · 2026-12-10 · 多源×2
    <sub>命中：diffusion model、density functional theory、fine-tuning</sub>
    > We present a unified generative-predictive framework for the discovery of topological materials, in which the same pretrained generative representation is reused for both topology-conditioned sampling and transfer-learned predictive filtering.
+
+4. **[TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials](https://arxiv.org/abs/2612.15932)**
+   `MLIP` · *arXiv* · 2026-12-10 · [PDF](https://arxiv.org/pdf/2612.15932)
+   <sub>命中：density functional theory、mace</sub>
+   > Machine-learned interatomic potentials can approach the accuracy of density functional theory at length and time scales beyond standard methods. With suitable training data, they can describe systems ranging from solvated proteins to interfaces and crystalline or disordered solids.
 
 ## 按主题展开
 
@@ -43,12 +53,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 716 | ok |
-| crossref | 179 | ok |
-| openalex | 121 | ok |
+| arxiv | 725 | ok |
+| crossref | 180 | ok |
+| openalex | 103 | ok |
 | rss | 109 | ok |
 | github | 2 | ok |
 
-> 原始 1127 → 去重 997 → 剔除标题噪声 38 → 低相关度 886 → 入库 73。
+> 原始 1119 → 去重 997 → 剔除标题噪声 36 → 低相关度 891 → 入库 70。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
