@@ -1,14 +1,14 @@
 # 科研雷达 · 2026-12-11（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 00:46 · 抓取窗口 12-09 08:46 → 现在 · 候选 977 → 本轮入库 72 → 今日累计 **1**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 08:08 · 抓取窗口 12-09 16:08 → 现在 · 候选 958 → 本轮入库 58 → 今日累计 **2**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction（4.5）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（23 篇）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（24 篇）
 - **升温主题**：AI for Science 方法与自动化
-- **构成**：化学相关生成模型（分子、材料与反应） 1
+- **构成**：化学相关生成模型（分子、材料与反应） 2
 
 ## 今日最值得看
 
@@ -16,6 +16,11 @@
    `生成模型` · *Nature Communications* · 2026-12-10
    <sub>命中：diffusion model</sub>
    > Accurate prediction of protein-ligand complexes remains a central challenge in structural biology. Traditional methods are often computationally inefficient and prone to local minima, while deep learning approaches struggle to capture structural flexibility and physical plausibility.
+
+2. **[Generative-predictive models enable the discovery of topological materials](https://doi.org/10.1038/s41524-026-02407-0)**
+   `生成模型` `生成设计` `MLIP` · *npj Computational Materials* · 2026-12-10 · 多源×2
+   <sub>命中：diffusion model、density functional theory、fine-tuning</sub>
+   > We present a unified generative-predictive framework for the discovery of topological materials, in which the same pretrained generative representation is reused for both topology-conditioned sampling and transfer-learned predictive filtering.
 
 ## 按主题展开
 
@@ -39,11 +44,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 716 | ok |
-| crossref | 163 | ok |
-| openalex | 121 | ok |
+| crossref | 178 | ok |
+| openalex | 78 | ok |
 | rss | 109 | ok |
 | github | 2 | ok |
 
-> 原始 1111 → 去重 977 → 剔除标题噪声 39 → 低相关度 866 → 入库 72。
+> 原始 1083 → 去重 958 → 剔除标题噪声 28 → 低相关度 872 → 入库 58。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
