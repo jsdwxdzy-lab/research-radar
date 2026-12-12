@@ -1,15 +1,20 @@
 # 科研雷达 · 2026-12-12（周六）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 10:08 · 抓取窗口 12-10 18:08 → 现在 · 候选 964 → 本轮入库 68 → 今日累计 **0**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 11:08 · 抓取窗口 12-10 19:08 → 现在 · 候选 933 → 本轮入库 56 → 今日累计 **1**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- 窗口内没有达到相关度阈值的新条目。可以考虑提高 `lookback_hours`，或补充主题关键词。
+- **最高相关度**：Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and I…（3.5）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（26 篇）
+- **构成**：化学相关生成模型（分子、材料与反应） 1
 
 ## 今日最值得看
 
-_（今日无）_
+1. **[Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and Its Shunt Metabolites](https://doi.org/10.1021/jacs.6c16710)**
+   `生成模型` · *Journal of the American Chemical Society* · 2026-12-12
+   <sub>命中：de novo</sub>
+   > Late-stage functionalization provides a direct route to diversify natural products and tune the properties of lead structures without resorting to lengthy de novo synthesis. Biocatalysis is particularly powerful in this setting, as enzymes install functional groups directly onto intricate scaffolds under mild aqueous c…
 
 ## 按主题展开
 
@@ -33,11 +38,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 716 | ok |
-| crossref | 143 | ok |
-| openalex | 124 | ok |
+| crossref | 144 | ok |
+| openalex | 84 | ok |
 | rss | 111 | ok |
 | github | 0 | ok |
 
-> 原始 1094 → 去重 964 → 剔除标题噪声 30 → 低相关度 866 → 入库 68。
+> 原始 1055 → 去重 933 → 剔除标题噪声 22 → 低相关度 855 → 入库 56。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
