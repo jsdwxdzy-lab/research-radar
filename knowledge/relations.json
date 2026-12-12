@@ -39,6 +39,16 @@
       "condition": "线性响应范围内，且两者各自的数值参数（有限差分步长、微扰自洽阈值）已收敛",
       "sources": ["baroni-2001-dfpt"],
       "status": "candidate"
+    },
+    {
+      "id": "mc-md-contrast",
+      "from": "metropolis-monte-carlo",
+      "to": "molecular-dynamics",
+      "type": "contrasts",
+      "explanation": "两者都可以用来在给定温度下对构型求热平均：MC 靠人为设计的提议和接受准则，只需要能量差，步与步之间没有物理时间；MD 靠牛顿方程，需要力，同时给出动力学量。",
+      "condition": "取平均的量只依赖平衡分布，且两种方法的链或轨迹都已平衡、遍历；涉及扩散、弛豫时间等动力学量时只能用 MD",
+      "sources": ["frenkel-2002-sim"],
+      "status": "candidate"
     }
   ]
 }

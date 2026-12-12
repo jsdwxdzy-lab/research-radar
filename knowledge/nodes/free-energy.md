@@ -24,8 +24,8 @@
     ]
   },
   "status": "draft",
-  "version": "0.2",
-  "updated": "2026-11-10",
+  "version": "0.3",
+  "updated": "2026-12-12",
   "sources": [
     "frenkel-2002-sim",
     "nyman-2015-vib",
@@ -34,6 +34,11 @@
     "zwanzig-1954"
   ],
   "changelog": [
+    {
+      "version": "0.3",
+      "date": "2026-12-12",
+      "note": "补充：构型熵的一般式，以及构型数无法枚举时用蒙特卡洛抽样（只给平均、不直接给熵）"
+    },
     {
       "version": "0.2",
       "date": "2026-11-10",
@@ -83,6 +88,12 @@ $$F_{\mathrm{vib}}(T) = \sum_{\mathbf{q}j}\left[\frac{\hbar\omega_{\mathbf{q}j}}
 ### 构型熵
 
 如果晶体中存在无序（分子取向无序、质子位置无序、部分占据），不同排列方式也贡献熵。$W$ 种等能排列给出 $S_{\mathrm{conf}} = k_B\ln W$。CSP 通常只考虑有序结构，会漏掉这一项（见 [[proton-position]]）。
+
+排列方式的概率不相等时，用吉布斯熵的一般式：
+
+$$S_{\mathrm{conf}} = -k_B\sum_{i} p_i \ln p_i$$
+
+其中 $p_i$ 是第 $i$ 种排列出现的概率；各排列等概率（$p_i = 1/W$）时回到 $k_B\ln W$。排列数太大、无法逐个枚举时，通常用蒙特卡洛抽样得到热平均（见 [[metropolis-monte-carlo]]）。要注意抽样给出的是平均值，而不是熵本身：熵或自由能还需要热力学积分、自由能微扰这类额外方法。
 
 ### 超出谐振近似
 

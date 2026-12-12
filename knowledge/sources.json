@@ -779,6 +779,42 @@
       "doi": "10.1103/PhysRevB.71.205214",
       "locator": "各向异性准简谐计算的实例",
       "consulted": []
+    },
+    {
+      "id": "metropolis-1953",
+      "short": "Metropolis et al. 1953",
+      "kind": "paper",
+      "citation": "N. Metropolis, A. W. Rosenbluth, M. N. Rosenbluth, A. H. Teller, E. Teller, Equation of State Calculations by Fast Computing Machines, J. Chem. Phys. 21, 1087 (1953)",
+      "doi": "10.1063/1.1699114",
+      "locator": "Metropolis 抽样算法的原始论文",
+      "consulted": []
+    },
+    {
+      "id": "hastings-1970",
+      "short": "Hastings 1970",
+      "kind": "paper",
+      "citation": "W. K. Hastings, Monte Carlo sampling methods using Markov chains and their applications, Biometrika 57, 97 (1970)",
+      "doi": "10.1093/biomet/57.1.97",
+      "locator": "把 Metropolis 准则推广到不对称提议分布",
+      "consulted": []
+    },
+    {
+      "id": "spearman-1904",
+      "short": "Spearman 1904",
+      "kind": "paper",
+      "citation": "C. Spearman, The Proof and Measurement of Association between Two Things, Am. J. Psychol. 15, 72 (1904)",
+      "doi": "10.2307/1412159",
+      "locator": "秩相关系数；测量误差对相关系数的衰减",
+      "consulted": []
+    },
+    {
+      "id": "truchon-2007-screening-metrics",
+      "short": "Truchon & Bayly 2007",
+      "kind": "paper",
+      "citation": "J.-F. Truchon, C. I. Bayly, Evaluating Virtual Screening Methods: Good and Bad Metrics for the \"Early Recognition\" Problem, J. Chem. Inf. Model. 47, 488 (2007)",
+      "doi": "10.1021/ci600426e",
+      "locator": "富集因子等筛选指标的缺陷与早期识别指标",
+      "consulted": []
     }
   ]
 }
