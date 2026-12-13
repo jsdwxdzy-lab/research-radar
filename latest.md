@@ -1,15 +1,31 @@
 # 科研雷达 · 2026-12-13（周日）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 12:08 · 抓取窗口 12-11 20:08 → 现在 · 候选 881 → 本轮入库 59 → 今日累计 **0**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 18:06 · 抓取窗口 12-12 02:06 → 现在 · 候选 774 → 本轮入库 38 → 今日累计 **3**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- 窗口内没有达到相关度阈值的新条目。可以考虑提高 `lookback_hours`，或补充主题关键词。
+- **最高相关度**：Modeling and Simulation（11.2）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（25 篇）
+- **升温主题**：手性分子与分子晶体
+- **构成**：分子晶体结构预测（CSP）与能量图景 1 · 化学相关生成模型（分子、材料与反应） 1 · 手性分子与分子晶体 1
 
 ## 今日最值得看
 
-_（今日无）_
+1. **[Modeling and Simulation](https://doi.org/10.1002/9781394281640.ch12)**
+   `CSP` · *Wiley eBooks* · 2026-12-11
+   <sub>命中：crystal structure prediction (csp)、crystal structure prediction、crystal structure、polymorphism</sub>
+   > Crystallization is the fundamental process that defines the physical properties o fan active pharmaceutical ingredient, shaping key quality attributes such as particle size, morphology, purity, and polymorphic form.
+
+2. **[Feynman–Kac-flow: inference steering of conditional flow matching to an energy-tilted posterior](https://doi.org/10.1039/d6dd00258g)**
+   `生成模型` · *Digital Discovery* · 2027-01-01
+   <sub>命中：transition state generation、diffusion models、flow matching</sub>
+   > Conditional Flow Matching (CFM) represents a fast and high-quality approach to generative modelling, but methods for steering CFM during inference toward energy- or reward-tilted distributions remain underdeveloped.
+
+3. **[The Molecular and Crystal Structure of Shibasaki’s (R)-ALB Chiral Catalyst](https://doi.org/10.1007/s10870-026-01140-2)**
+   `手性晶体` · *Journal of Chemical Crystallography* · 2026-12-12
+   <sub>命中：enantiomer、chiral</sub>
+   > Shibasaki’s heterobimetallic compound [LiAl{()-BINOL}] and its enantiomer, often referred to as ()- and ()-ALB, respectively, are used as catalysts in asymmetric synthesis (BINOLH = 1,1′-bi(2-naphthol)). Crystalline ()- and ()-ALB are conveniently prepared by reacting LiAlH with 2 equiv.
 
 ## 按主题展开
 
@@ -33,11 +49,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 694 | ok |
-| crossref | 89 | ok |
-| openalex | 117 | ok |
+| crossref | 38 | ok |
+| openalex | 50 | ok |
 | rss | 106 | ok |
 | github | 0 | ok |
 
-> 原始 1006 → 去重 881 → 剔除标题噪声 28 → 低相关度 794 → 入库 59。
+> 原始 888 → 去重 774 → 剔除标题噪声 15 → 低相关度 721 → 入库 38。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
