@@ -1,14 +1,14 @@
 # 科研雷达 · 2026-12-13（周日）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 18:06 · 抓取窗口 12-12 02:06 → 现在 · 候选 774 → 本轮入库 38 → 今日累计 **3**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 21:54 · 抓取窗口 12-12 05:54 → 现在 · 候选 840 → 本轮入库 60 → 今日累计 **4**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Modeling and Simulation（11.2）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（25 篇）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（26 篇）
 - **升温主题**：手性分子与分子晶体
-- **构成**：分子晶体结构预测（CSP）与能量图景 1 · 化学相关生成模型（分子、材料与反应） 1 · 手性分子与分子晶体 1
+- **构成**：分子晶体结构预测（CSP）与能量图景 1 · 化学相关生成模型（分子、材料与反应） 1 · 机器学习势与通用势函数（MLIP / UMA） 1 · 手性分子与分子晶体 1
 
 ## 今日最值得看
 
@@ -22,7 +22,12 @@
    <sub>命中：transition state generation、diffusion models、flow matching</sub>
    > Conditional Flow Matching (CFM) represents a fast and high-quality approach to generative modelling, but methods for steering CFM during inference toward energy- or reward-tilted distributions remain underdeveloped.
 
-3. **[The Molecular and Crystal Structure of Shibasaki’s (R)-ALB Chiral Catalyst](https://doi.org/10.1007/s10870-026-01140-2)**
+3. **[Corrosion resistance of native and anodized titanium oxides: Effect of argon-ion-induced lattice defects](https://doi.org/10.1016/j.corsci.2026.114484)**
+   `MLIP` · *Corrosion Science* · 2026-12-11
+   <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential、mace</sub>
+   > The native or anodized titanium oxide layer provides excellent protection to titanium in highly corrosive environments, but its corrosion stability can be compromised by damaged lattice originating from argon ion sputter etching (ISE).
+
+4. **[The Molecular and Crystal Structure of Shibasaki’s (R)-ALB Chiral Catalyst](https://doi.org/10.1007/s10870-026-01140-2)**
    `手性晶体` · *Journal of Chemical Crystallography* · 2026-12-12
    <sub>命中：enantiomer、chiral</sub>
    > Shibasaki’s heterobimetallic compound [LiAl{()-BINOL}] and its enantiomer, often referred to as ()- and ()-ALB, respectively, are used as catalysts in asymmetric synthesis (BINOLH = 1,1′-bi(2-naphthol)). Crystalline ()- and ()-ALB are conveniently prepared by reacting LiAlH with 2 equiv.
@@ -50,10 +55,10 @@ _（窗口内没有命中关注主题的新闻）_
 | --- | --- | --- |
 | arxiv | 694 | ok |
 | crossref | 38 | ok |
-| openalex | 50 | ok |
-| rss | 106 | ok |
+| openalex | 125 | ok |
+| rss | 107 | ok |
 | github | 0 | ok |
 
-> 原始 888 → 去重 774 → 剔除标题噪声 15 → 低相关度 721 → 入库 38。
+> 原始 964 → 去重 840 → 剔除标题噪声 33 → 低相关度 747 → 入库 60。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
