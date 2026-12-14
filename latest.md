@@ -1,15 +1,21 @@
 # 科研雷达 · 2026-12-14（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 09:08 · 抓取窗口 12-12 17:08 → 现在 · 候选 578 → 本轮入库 20 → 今日累计 **0**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:08 · 抓取窗口 12-12 18:08 → 现在 · 候选 783 → 本轮入库 48 → 今日累计 **1**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- 窗口内没有达到相关度阈值的新条目。可以考虑提高 `lookback_hours`，或补充主题关键词。
+- **最高相关度**：Lattice Energy Reservoirs in Halide Perovskites: A Nonequilibrium Paradigm for Emerging Fu…（2.8）
+- **本周条目最多**：分子晶体结构预测（CSP）与能量图景（21 篇）
+- **升温主题**：手性分子与分子晶体
+- **构成**：分子晶体结构预测（CSP）与能量图景 1
 
 ## 今日最值得看
 
-_（今日无）_
+1. **[Lattice Energy Reservoirs in Halide Perovskites: A Nonequilibrium Paradigm for Emerging Functionalities](https://arxiv.org/abs/2612.17941)**
+   `CSP` · *arXiv* · 2026-12-11 · [PDF](https://arxiv.org/pdf/2612.17941)
+   <sub>命中：lattice energy</sub>
+   > Metal halide perovskites exhibit an extraordinary range of nonequilibrium phenomena that distinguish them from conventional semiconductors, including slowed hot-carrier cooling, efficient anti-Stokes photoluminescence, dynamic defect tolerance, variable long carrier lifetimes, light-soaking effects, persistent structur…
 
 ## 按主题展开
 
@@ -32,12 +38,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 516 | ok |
+| arxiv | 683 | ok |
 | crossref | 43 | ok |
-| openalex | 6 | ok |
+| openalex | 85 | ok |
 | rss | 96 | ok |
 | github | 0 | ok |
 
-> 原始 661 → 去重 578 → 剔除标题噪声 10 → 低相关度 548 → 入库 20。
+> 原始 907 → 去重 783 → 剔除标题噪声 22 → 低相关度 713 → 入库 48。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
