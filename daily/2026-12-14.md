@@ -1,14 +1,14 @@
 # 科研雷达 · 2026-12-14（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:08 · 抓取窗口 12-12 19:08 → 现在 · 候选 683 → 本轮入库 56 → 今日累计 **5**（本次 +4） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:08 · 抓取窗口 12-12 20:08 → 现在 · 候选 715 → 本轮入库 54 → 今日累计 **8**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures（13.6）
-- **本周条目最多**：分子晶体结构预测（CSP）与能量图景（22 篇）
+- **本周条目最多**：分子晶体结构预测（CSP）与能量图景（23 篇）
 - **升温主题**：手性分子与分子晶体
-- **构成**：化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 2
+- **构成**：化学相关生成模型（分子、材料与反应） 4 · 分子晶体结构预测（CSP）与能量图景 3 · 生成模型相关数学 1
 
 ## 今日最值得看
 
@@ -27,19 +27,36 @@
    <sub>命中：polymorphism、polymorph</sub>
    > The structural response of $β$-Cu$_2$V$_2$O$_7$ to compression was investigated by synchrotron single-crystal X-ray diffraction up to 12.6 GPa using helium as a highly hydrostatic pressure-transmitting medium and complemented by density-functional theory calculations.
 
-4. **[FragBART: fragment-masked denoising for molecular generation with SAFE](https://arxiv.org/abs/2612.17958)**
+4. **[Kernel Dispersing Diffusion Sampling](https://arxiv.org/abs/2612.18414)**
+   `生成数学` · *arXiv* · 2026-12-11 · [PDF](https://arxiv.org/pdf/2612.18414)
+   <sub>命中：probability flow、wasserstein</sub>
+   > Deep generative models have achieved significant success in sample generation. In particular, diffusion models learn the Stein score of the perturbed data distribution at each noise level through denoising score matching and use the learned scores to generate high-quality samples.
+
+5. **[FragBART: fragment-masked denoising for molecular generation with SAFE](https://arxiv.org/abs/2612.17958)**
    `生成模型` · *arXiv* · 2026-12-11 · [PDF](https://arxiv.org/pdf/2612.17958)
    <sub>命中：molecular generation</sub>
    > Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limited. Here we introduce FragBART, to our knowledge the first encoder-decoder molecular generator pretrained on Sequential Attachment-based Fragment Embedding (S…
 
-5. **[Lattice Energy Reservoirs in Halide Perovskites: A Nonequilibrium Paradigm for Emerging Functionalities](https://arxiv.org/abs/2612.17941)**
+6. **[Lattice Energy Reservoirs in Halide Perovskites: A Nonequilibrium Paradigm for Emerging Functionalities](https://arxiv.org/abs/2612.17941)**
    `CSP` · *arXiv* · 2026-12-11 · [PDF](https://arxiv.org/pdf/2612.17941)
    <sub>命中：lattice energy</sub>
    > Metal halide perovskites exhibit an extraordinary range of nonequilibrium phenomena that distinguish them from conventional semiconductors, including slowed hot-carrier cooling, efficient anti-Stokes photoluminescence, dynamic defect tolerance, variable long carrier lifetimes, light-soaking effects, persistent structur…
 
 ## 按主题展开
 
-_（今日无）_
+### 分子晶体结构预测（CSP）与能量图景 · 持平
+
+- **[Robust kagome superlattice self-assembly via geometric selection](https://arxiv.org/abs/2612.18520)**
+  `CSP` · *arXiv* · 2026-12-11 · [PDF](https://arxiv.org/pdf/2612.18520)
+  <sub>命中：molecular crystals</sub>
+  > The kagome superlattice is an important open architecture in condensed-matter physics and materials science, supporting unusual electronic, optical and mechanical properties across diverse systems.
+
+### 化学相关生成模型（分子、材料与反应） · 持平
+
+- **[ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics](https://arxiv.org/abs/2612.18259)**
+  `生成模型` · *arXiv* · 2026-12-11 · [PDF](https://arxiv.org/pdf/2612.18259)
+  <sub>命中：flow matching</sub>
+  > Protein function often relies on transitions between long-lived conformations, known as metastable states, which are costly to capture with molecular dynamics (MD) simulations that advance in femtosec…
 
 ## 工具与模型发布
 
@@ -58,12 +75,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 538 | ok |
-| crossref | 43 | ok |
+| arxiv | 546 | ok |
+| crossref | 44 | ok |
 | openalex | 119 | ok |
 | rss | 96 | ok |
 | github | 0 | ok |
 
-> 原始 796 → 去重 683 → 剔除标题噪声 32 → 低相关度 595 → 入库 56。
+> 原始 805 → 去重 715 → 剔除标题噪声 31 → 低相关度 630 → 入库 54。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
