@@ -779,6 +779,51 @@
       "doi": "10.1103/PhysRevB.71.205214",
       "locator": "各向异性准简谐计算的实例",
       "consulted": []
+    },
+    {
+      "id": "ising-1925",
+      "short": "Ising 1925",
+      "kind": "paper",
+      "citation": "E. Ising, Beitrag zur Theorie des Ferromagnetismus, Z. Phys. 31, 253–258 (1925)",
+      "doi": "10.1007/BF02980577",
+      "locator": "一维伊辛模型的原始表述",
+      "consulted": []
+    },
+    {
+      "id": "onsager-1944",
+      "short": "Onsager 1944",
+      "kind": "paper",
+      "citation": "L. Onsager, Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition, Phys. Rev. 65, 117–149 (1944)",
+      "doi": "10.1103/PhysRev.65.117",
+      "locator": "二维伊辛模型的精确临界点",
+      "consulted": []
+    },
+    {
+      "id": "tanabe-1954-spectra",
+      "short": "Tanabe & Sugano 1954",
+      "kind": "paper",
+      "citation": "Y. Tanabe, S. Sugano, On the Absorption Spectra of Complex Ions. I, J. Phys. Soc. Jpn. 9, 753–766 (1954)",
+      "doi": "10.1143/JPSJ.9.753",
+      "locator": "配位场下 d^n 光谱项随劈裂的演化",
+      "consulted": []
+    },
+    {
+      "id": "gutlich-2000-sc",
+      "short": "Gütlich et al. 2000",
+      "kind": "paper",
+      "citation": "P. Gütlich, Y. Garcia, H. A. Goodwin, Spin crossover phenomena in Fe(II) complexes, Chem. Soc. Rev. 29, 419–427 (2000)",
+      "doi": "10.1039/b003504l",
+      "locator": "高低自旋与自旋交叉的综述性讨论",
+      "consulted": []
+    },
+    {
+      "id": "dinnebier-2008-powder",
+      "short": "Dinnebier & Billinge 2008",
+      "kind": "textbook",
+      "citation": "R. E. Dinnebier, S. J. L. Billinge (eds.), Powder Diffraction: Theory and Practice, Royal Society of Chemistry (2008)",
+      "doi": "10.1039/9781847558237",
+      "locator": "粉末衍射强度、峰形与结构精修",
+      "consulted": []
     }
   ]
 }
