@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-16（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 00:54 · 抓取窗口 12-14 08:54 → 现在 · 候选 951 → 本轮入库 61 → 今日累计 **20**（本次 +20） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 03:52 · 抓取窗口 12-14 11:52 → 现在 · 候选 958 → 本轮入库 62 → 今日累计 **21**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Free Energy Barriers for the Oxygen Evolution Reaction at the Explicitly Solvated IrO2 (11…（10.5）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（25 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 7 · 化学相关生成模型（分子、材料与反应） 6 · 分子晶体结构预测（CSP）与能量图景 5 · 手性分子与分子晶体 1 · 生成模型相关数学 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（26 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 化学相关生成模型（分子、材料与反应） 6 · 分子晶体结构预测（CSP）与能量图景 5 · 手性分子与分子晶体 1 · 生成模型相关数学 1
 
 ## 今日最值得看
 
@@ -121,6 +121,11 @@
   <sub>命中：density functional theory</sub>
   > In plane-wave density functional theory (PW-DFT), iterative diagonalization can be a major computational cost because it requires repeated applications of the Hamiltonian to wave functions and dense s…
 
+- **[A Synergistic Framework Combining Global-Switching Surface Hopping and Quasiparticle Energy Density Functional Theory for Efficient Nonadiabatic Molecular Dynamics](https://doi.org/10.1021/acs.jpclett.6c03347)**
+  `MLIP` · *The Journal of Physical Chemistry Letters* · 2026-12-15
+  <sub>命中：density functional theory</sub>
+  > Nonadiabatic molecular dynamics (NAMD) simulations, such as trajectory surface hopping (TSH), are computationally demanding due to the large number of trajectories and electronic structure evaluations…
+
 ## 工具与模型发布
 
 _（窗口内没有关注工具的版本发布）_
@@ -140,11 +145,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 738 | ok |
-| crossref | 151 | ok |
+| crossref | 158 | ok |
 | openalex | 122 | ok |
-| rss | 64 | ok |
+| rss | 65 | ok |
 | github | 0 | ok |
 
-> 原始 1075 → 去重 951 → 剔除标题噪声 33 → 低相关度 857 → 入库 61。
+> 原始 1083 → 去重 958 → 剔除标题噪声 33 → 低相关度 863 → 入库 62。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
