@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-15（周二）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:08 · 抓取窗口 12-13 19:08 → 现在 · 候选 897 → 本轮入库 59 → 今日累计 **6**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:08 · 抓取窗口 12-13 20:08 → 现在 · 候选 919 → 本轮入库 58 → 今日累计 **7**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：SAFE: Structure-Assisted Feature Enhancement for End-to-End Adsorption-Energy Prediction（6.7）
 - **本周条目最多**：分子晶体结构预测（CSP）与能量图景（22 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · AI for Science 方法与自动化 1 · 生成模型相关数学 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 生成模型相关数学 2 · AI for Science 方法与自动化 1
 
 ## 今日最值得看
 
@@ -22,7 +22,7 @@
    > The Grotthuss mechanism transports excess protons by reorganizing hydrogen-bond networks, but its response to local solvation changes and ion association in water-ethanol electrolytes remains incompletely resolved.
 
 3. **[FRAME: finite element reasoning and AI-agent model engine for generative physics understanding benchmark and fine-tuning](https://doi.org/10.1038/s41524-026-02387-1)**
-   `AI4S` · *npj Computational Materials* · 2026-12-15
+   `AI4S` · *npj Computational Materials* · 2026-12-15 · 多源×2
    <sub>命中：multimodal、benchmark、agent、llm</sub>
    > Finite element analysis (FEA) is central to computational materials and engineering design, yet interpreting simulation fields remains a manual, expert-intensive bottleneck. Existing AI-for-science benchmarks rarely test post-processing that links contour plots, boundary conditions, material response, and design object…
 
@@ -36,14 +36,19 @@
    <sub>命中：flow matching、wasserstein</sub>
    > Flow matching has proven to be a highly efficient technique for generative modeling of complex data. It learns the velocity field of a continuous normalizing flow by least-squares regression on simple displacement labels.
 
-6. **[MLIP Embeddings Predict Extraordinary Material Properties](https://arxiv.org/abs/2612.19415)**
-   `MLIP` · *arXiv* · 2026-12-11 · [PDF](https://arxiv.org/pdf/2612.19415)
-   <sub>命中：mlip</sub>
-   > Extraordinary materials have properties beyond the range of typical training datasets, so discovering them requires predictors that can extrapolate past the labels they were trained on.
+6. **[Soft Order-Preserving Imitation Learning from Observations](https://arxiv.org/abs/2612.19790)**
+   `生成数学` · *arXiv* · 2026-12-12 · [PDF](https://arxiv.org/pdf/2612.19790)
+   <sub>命中：optimal transport、wasserstein</sub>
+   > In this paper, we study how to appropriately preserve expert temporal information in Imitation Learning from Observa?tion (IfO). Existing methods either overlook temporal struc?ture or impose brittle constraints based on absolute timestep synchronization or monotonic progress, potentially excluding valid correspondence…
 
 ## 按主题展开
 
-_（今日无）_
+### 机器学习势与通用势函数（MLIP / UMA） · 回落 ↓0.6×
+
+- **[MLIP Embeddings Predict Extraordinary Material Properties](https://arxiv.org/abs/2612.19415)**
+  `MLIP` · *arXiv* · 2026-12-11 · [PDF](https://arxiv.org/pdf/2612.19415)
+  <sub>命中：mlip</sub>
+  > Extraordinary materials have properties beyond the range of typical training datasets, so discovering them requires predictors that can extrapolate past the labels they were trained on.
 
 ## 工具与模型发布
 
@@ -62,12 +67,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 734 | ok |
-| crossref | 114 | ok |
+| arxiv | 754 | ok |
+| crossref | 117 | ok |
 | openalex | 123 | ok |
-| rss | 59 | ok |
+| rss | 60 | ok |
 | github | 0 | ok |
 
-> 原始 1030 → 去重 897 → 剔除标题噪声 32 → 低相关度 806 → 入库 59。
+> 原始 1054 → 去重 919 → 剔除标题噪声 35 → 低相关度 826 → 入库 58。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
