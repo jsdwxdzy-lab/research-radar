@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-16（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:08 · 抓取窗口 12-14 19:08 → 现在 · 候选 962 → 本轮入库 63 → 今日累计 **24**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:08 · 抓取窗口 12-14 20:08 → 现在 · 候选 997 → 本轮入库 63 → 今日累计 **26**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Free Energy Barriers for the Oxygen Evolution Reaction at the Explicitly Solvated IrO2 (11…（10.5）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（29 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 11 · 化学相关生成模型（分子、材料与反应） 6 · 分子晶体结构预测（CSP）与能量图景 5 · 手性分子与分子晶体 1 · 生成模型相关数学 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 11 · 化学相关生成模型（分子、材料与反应） 7 · 分子晶体结构预测（CSP）与能量图景 5 · 生成模型相关数学 2 · 手性分子与分子晶体 1
 
 ## 今日最值得看
 
@@ -67,6 +67,11 @@
   <sub>命中：foundation model、de novo</sub>
   > RNA molecules are central to gene regulation, catalysis, and molecular recognition, and offer broad opportunities for therapeutic applications.
 
+- **[On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models](https://arxiv.org/abs/2612.24153)**
+  `生成模型` `生成数学` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.24153)
+  <sub>命中：diffusion models、diffusion model、schrödinger bridge、optimal transport</sub>
+  > We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote…
+
 - **[An Interpretable and Invertible Structure-Chemistry Distance for Crystals](https://arxiv.org/abs/2612.22052)**
   `生成模型` `生成设计` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22052)
   <sub>命中：generative models、flow matching</sub>
@@ -93,6 +98,11 @@
   > Molecular dynamics (MD) provides atomistic insight into molecular and materials processes, but its small integration steps limit its ability to model slow processes occurring at long time scales.
 
 ### 生成模型相关数学 · 持平
+
+- **[Optimal Rates for Distribution Learning with Flow Matching on Compact Domains](https://arxiv.org/abs/2612.24225)**
+  `生成数学` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.24225)
+  <sub>命中：flow matching、wasserstein</sub>
+  > We study flow matching with linear Gaussian interpolation for target densities on $[0,1]^d$, $d\ge3$, that are bounded away from zero and Hölder smooth of order $s\ge1$ up to the boundary.
 
 - **[Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery](https://arxiv.org/abs/2612.22091)**
   `生成数学` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22091)
@@ -154,12 +164,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 753 | ok |
-| crossref | 160 | ok |
+| arxiv | 766 | ok |
+| crossref | 162 | ok |
 | openalex | 122 | ok |
 | rss | 65 | ok |
 | github | 0 | ok |
 
-> 原始 1100 → 去重 962 → 剔除标题噪声 37 → 低相关度 862 → 入库 63。
+> 原始 1115 → 去重 997 → 剔除标题噪声 33 → 低相关度 901 → 入库 63。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
