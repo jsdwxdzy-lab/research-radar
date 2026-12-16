@@ -1,45 +1,45 @@
 # 科研雷达 · 2026-12-16（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 12:08 · 抓取窗口 12-14 20:08 → 现在 · 候选 997 → 本轮入库 63 → 今日累计 **26**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 18:14 · 抓取窗口 12-15 02:14 → 现在 · 候选 942 → 本轮入库 69 → 今日累计 **37**（本次 +11） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：Free Energy Barriers for the Oxygen Evolution Reaction at the Explicitly Solvated IrO2 (11…（10.5）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（29 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 11 · 化学相关生成模型（分子、材料与反应） 7 · 分子晶体结构预测（CSP）与能量图景 5 · 生成模型相关数学 2 · 手性分子与分子晶体 1
+- **最高相关度**：Pressure-enabled access to an unusual molecular conformation in hydrochlorothiazide : brid…（18.4）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（31 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 13 · 化学相关生成模型（分子、材料与反应） 12 · 分子晶体结构预测（CSP）与能量图景 7 · 生成模型相关数学 3 · 手性分子与分子晶体 2
 
 ## 今日最值得看
 
-1. **[Free Energy Barriers for the Oxygen Evolution Reaction at the Explicitly Solvated IrO2 (110) Interface via a Meta-GGA-Trained MLIP](https://doi.org/10.1021/acs.jpcc.6c05309)**
+1. **[Pressure-enabled access to an unusual molecular conformation in hydrochlorothiazide : bridging experiment and crystal structure prediction](https://strathprints.strath.ac.uk/98096/1/Bebiano-etal-CGD-2026-Pressure-enabled-access-to-an-unusual-molecular-conformation-in-hydrochlorothiazide.docx)**
+   `CSP` · *Strathprints: The University of Strathclyde in…* · 2026-12-11
+   <sub>命中：crystal structure prediction (csp)、crystal structure prediction、pharmaceutical crystal、crystal structure、crystal packing 等 7 个</sub>
+   > Hydrochlorothiazide (HCTZ) is a widely used antihypertensive drug whose solid-state landscape has been investigated extensively, yet its pressure-induced polymorphism remains poorly understood.
+
+2. **[Free Energy Barriers for the Oxygen Evolution Reaction at the Explicitly Solvated IrO2 (110) Interface via a Meta-GGA-Trained MLIP](https://doi.org/10.1021/acs.jpcc.6c05309)**
    `MLIP` · *The Journal of Physical Chemistry C* · 2026-12-15
    <sub>命中：interatomic potential、equivariant、mlip、mace</sub>
    > Free energy barriers for electrochemical reactions at solvated interfaces remain challenging to compute because they require extensive sampling of dynamic solvent and proton configurations beyond the reach of conventional ab initio molecular dynamics.
 
-2. **[Racemic and Quasi‐Racemic Crystallization for Structural Elucidation and Ligand Flexibility Analysis in Chiral Complexes](https://doi.org/10.1002/anie.1312836)**
+3. **[Racemic and Quasi‐Racemic Crystallization for Structural Elucidation and Ligand Flexibility Analysis in Chiral Complexes](https://doi.org/10.1002/anie.1312836)**
    `手性晶体` · *Angewandte Chemie International Edition* · 2026-12-14
    <sub>命中：enantiopure、racemic、chiral</sub>
    > Despite the central role of molecular structure in coordination chemistry and asymmetric catalysis, many chiral complexes lack crystallographic characterization due to the poor packing of enantiopure crystals.
 
-3. **[Pathway-dependent thermal transformations of glycine-derived BTA solvates: insights from NMR crystallography and crystal structure prediction](https://doi.org/10.26434/chemrxiv.15013884/v1)**
+4. **[Pathway-dependent thermal transformations of glycine-derived BTA solvates: insights from NMR crystallography and crystal structure prediction](https://doi.org/10.26434/chemrxiv.15013884/v1)**
    `CSP` · *ChemRxiv* · 2026-12-09
    <sub>命中：crystal structure prediction (csp)、crystal structure prediction、crystal structure、space group</sub>
    > Supporting research data for “Pathway-dependent thermal transformations of glycine-derived BTA solvates: insights from NMR crystallography and crystal structure prediction” Repository description This repository provides experimental and computational supporting data associated with the research article “Pathway-depend…
 
-4. **[Multitechnique Structure Solution of an Organic Electrode Material](https://doi.org/10.26434/chemrxiv.15013859/v1)**
+5. **[Multitechnique Structure Solution of an Organic Electrode Material](https://doi.org/10.26434/chemrxiv.15013859/v1)**
    `CSP` `MLIP` · *ChemRxiv* · 2026-12-13
    <sub>命中：crystal structure prediction、crystal structure、organic crystal、polymorph、machine learning interatomic potential 等 7 个</sub>
    > Understanding crystal structure–property relationships in organic electrode materials (OEMs) is often hindered by the lack of reliable structural information. Here, we determine the crystal structure of the β polymorph of dilithium (2,3-dilithium-oxy)-terephthalate (β-Li4-o-DHT), an organic positive electrode material,…
 
-5. **[Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements](https://arxiv.org/abs/2612.24245)**
-   `MLIP` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.24245)
-   <sub>命中：allegro、nequip、mlip、mace</sub>
-   > Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain scarce.
-
-6. **[Data-Efficient Construction of Material-Specific Machine-Learning Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories](https://doi.org/10.1021/acs.jcim.6c02807)**
-   `MLIP` · *Journal of Chemical Information and Modeling* · 2026-12-14
-   <sub>命中：fine-tuning、mattersim、mlip、mace</sub>
-   > Large-scale pretrained machine-learning interatomic potentials, so-called universal or foundation models, provide an appealing starting point for atomistic simulations, but their accuracy for material-specific observables often remains limited without additional reference data (fine-tuning).
+6. **[Synthesizability-Guided Discrete Diffusion Model for Molecular Generation](https://arxiv.org/abs/2612.20626)**
+   `生成模型` · *arXiv* · 2026-12-13
+   <sub>命中：molecular generation、generative models、diffusion model</sub>
+   > Molecular generative models can propose candidates with favorable predicted properties, but are not guaranteed to generate synthesizable molecules. Candidates that are hard to synthesize cannot readily enter wet-lab experiments.
 
 ## 按主题展开
 
@@ -55,12 +55,22 @@
   <sub>命中：crystal structure、cocrystal</sub>
   > Salmeterol Xinafoate (SX) is a giBCS (Biopharmaceutics Classification System for orally administered drugs) class II β-adrenergic agonist whose limited aqueous solubility (practically insoluble in wat…
 
+- **[Crystallographic Visualization of Cooperative Molecular Motion Underlying the Photomechanical Response of a Diarylethene Crystal](https://doi.org/10.1021/jacs.6c21592)**
+  `CSP` · *Journal of the American Chemical Society* · 2026-12-16
+  <sub>命中：molecular crystals</sub>
+  > Photomechanical molecular crystals convert molecular-scale photochemical reactions into macroscopic mechanical motion, yet how local structural changes develop into collective crystal deformation rema…
+
 - **[Influence of the Solid-State Assembly on the Photoluminescent Behavior of Five Pyridine and Quinoline Boronic Acids in Combination with 4-Methylbenzene Sulfonic Acid](https://doi.org/10.1021/acs.cgd.6c01438)**
   `CSP` · *Crystal Growth & Design* · 2026-12-15
   <sub>命中：crystal packing</sub>
   > A series of five crystalline organic salts based on N-heterocyclic boronic acids and 4-methylbenzenesulfonic acid was synthesized and structurally characterized.
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
+
+- **[El Agente Estructural: An Artificially Intelligent Molecular Editor](https://doi.org/10.1002/ange.8919170)**
+  `生成模型` · *Angewandte Chemie* · 2026-12-15
+  <sub>命中：molecular generation、generative models</sub>
+  > We present El Agente Estructural, a multimodal, natural-language-driven geometry-generation and manipulation agent for autonomous chemistry and molecular modeling.
 
 - **[RNAGenesis: a generative foundation model for functional RNA therapeutics](https://doi.org/10.1038/s41467-026-80093-8)**
   `生成模型` · *Nature Communications* · 2026-12-14
@@ -72,30 +82,24 @@
   <sub>命中：diffusion models、diffusion model、schrödinger bridge、optimal transport</sub>
   > We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote…
 
+- **[Scalable low-energy molecular conformer generation with quantum mechanical accuracy](https://doi.org/10.1038/s43588-026-01072-z)**
+  `生成模型` · *Nature Computational Science* · 2026-12-15
+  <sub>命中：conformer generation</sub>
+
 - **[An Interpretable and Invertible Structure-Chemistry Distance for Crystals](https://arxiv.org/abs/2612.22052)**
   `生成模型` `生成设计` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22052)
   <sub>命中：generative models、flow matching</sub>
   > Evaluating generative models of crystals relies on a distance between structures, but the learned featurisers give distances that cannot be decomposed and representations that cannot be inverted.
 
+- **[Chemo-Cellular Synthesis of the Prenylated Flavonoid Icaritin](https://doi.org/10.1021/jacs.6c19195)**
+  `生成模型` · *Journal of the American Chemical Society* · 2026-12-16
+  <sub>命中：de novo</sub>
+  > Prenylated flavonoids, represented by the anti-hepatocellular carcinoma agent icaritin (ICT), are natural products with prominent clinical value.
+
 - **[It takes two to make a thing go right: Boosting current in coupled motors](https://doi.org/10.1063/5.0356330)**
   `生成模型` · *The Journal of Chemical Physics* · 2026-12-15
   <sub>命中：diffusion models</sub>
   > Catalysis-driven synthetic molecular motors operate in a loose mechanochemical coupling regime, one in which a decomposition of a fuel molecule does not reliably produce a forward step.
-
-- **[Inverse Folding with Assignment Flow Matching](https://arxiv.org/abs/2612.22708)**
-  `生成模型` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22708)
-  <sub>命中：flow matching</sub>
-  > Inverse folding is the task of designing protein sequences compatible with a given backbone and molecular environment.
-
-- **[CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery](https://arxiv.org/abs/2612.22296)**
-  `生成模型` `生成设计` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22296)
-  <sub>命中：generative models</sub>
-  > Crystal generative models hold the potential to expand materials space, yet their overall capacity to translate plausible sampling into effective materials discovery remains unclear.
-
-- **[Generative Molecular Dynamics for Liquids, Interfaces, and Non-Isothermal Processes](https://doi.org/10.26434/chemrxiv.15013895/v1)**
-  `生成模型` `MLIP` · *ChemRxiv* · 2026-12-14
-  <sub>命中：flow matching、equivariant</sub>
-  > Molecular dynamics (MD) provides atomistic insight into molecular and materials processes, but its small integration steps limit its ability to model slow processes occurring at long time scales.
 
 ### 生成模型相关数学 · 持平
 
@@ -104,6 +108,11 @@
   <sub>命中：flow matching、wasserstein</sub>
   > We study flow matching with linear Gaussian interpolation for target densities on $[0,1]^d$, $d\ge3$, that are bounded away from zero and Hölder smooth of order $s\ge1$ up to the boundary.
 
+- **[Disentangling What and Where: Distributional Hyperbolic Alignment for Language-Guided Medical Image Segmentation](https://arxiv.org/abs/2612.24295)**
+  `生成数学` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.24295)
+  <sub>命中：optimal transport、wasserstein</sub>
+  > Language-Guided Medical Image Segmentation (LMIS) aims to delineate specific lesions or anatomical structures guided by clinical reports.
+
 - **[Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery](https://arxiv.org/abs/2612.22091)**
   `生成数学` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22091)
   <sub>命中：flow matching、wasserstein</sub>
@@ -111,13 +120,23 @@
 
 ### 机器学习势与通用势函数（MLIP / UMA） · 持平
 
+- **[Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements](https://arxiv.org/abs/2612.24245)**
+  `MLIP` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.24245)
+  <sub>命中：allegro、nequip、mlip、mace</sub>
+  > Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain s…
+
+- **[Data-Efficient Construction of Material-Specific Machine-Learning Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories](https://doi.org/10.1021/acs.jcim.6c02807)**
+  `MLIP` · *Journal of Chemical Information and Modeling* · 2026-12-14
+  <sub>命中：fine-tuning、mattersim、mlip、mace</sub>
+  > Large-scale pretrained machine-learning interatomic potentials, so-called universal or foundation models, provide an appealing starting point for atomistic simulations, but their accuracy for material…
+
 - **[CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis](https://arxiv.org/abs/2612.21401)**
-  `MLIP` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.21401)
+  `MLIP` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.21401) · 多源×2
   <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential、equivariant</sub>
   > We present CatHamIP, a single equivariant graph neural network for heterogeneous catalysis that predicts energy, forces, stress, and spin-polarized Kohn--Sham Hamiltonian matrices of multielement peri…
 
 - **[FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces](https://arxiv.org/abs/2612.23832)**
-  `MLIP` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.23832)
+  `MLIP` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.23832) · 多源×2
   <sub>命中：machine learning interatomic potential、interatomic potential、equivariant</sub>
   > Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) re…
 
@@ -131,20 +150,17 @@
   <sub>命中：machine learning interatomic potential、interatomic potential</sub>
   > Empirical force fields remain the primary tool for large-scale molecular simulation, yet their limited flexibility and transferability often hinder predictive modeling in chemically complex condensed-…
 
-- **[Specialized machine learning force fields for materials dynamics](https://doi.org/10.1088/3050-287x/aece26)**
-  `MLIP` · *AI for Science* · 2026-12-14
-  <sub>命中：equivariant、mlip</sub>
-  > Machine learning interatomic potentials (MLIPs) are transforming atomistic simulations by accessing unprecedented length and time scales.
+- **[Fluctuation-Driven Multistep Charge Density Wave Melting in Monolayer TiSe2](https://doi.org/10.1021/acs.nanolett.6c05073)**
+  `MLIP` · *Nano Letters* · 2026-12-15
+  <sub>命中：machine learning interatomic potential、interatomic potential</sub>
+  > The exact microscopic origin, symmetry, and thermal melting mechanism of the charge density wave (CDW) phase in TiSe2 remain intensely debated, particularly regarding chiral structural order and multi…
 
-- **[Revisiting delta-learning for reliable adaptation of universal interatomic potentials](https://arxiv.org/abs/2612.23782)**
-  `MLIP` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.23782)
-  <sub>命中：delta learning、fine-tuning、mace</sub>
-  > Adapting universal machine-learned interatomic potentials requires both accurate predictions and reliable behavior in atomistic simulations.
+### 手性分子与分子晶体 · 持平
 
-- **[Symmetrized Plane Waves for Accelerating Iterative Diagonalization in Density Functional Theory](https://doi.org/10.1021/acs.jctc.6c02331)**
-  `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-15
-  <sub>命中：density functional theory</sub>
-  > In plane-wave density functional theory (PW-DFT), iterative diagonalization can be a major computational cost because it requires repeated applications of the Hamiltonian to wave functions and dense s…
+- **[Selected Topics in Electronic Correlations and Chiral Phonons: From Fermi Surface Reconstruction to Molecular Rotation](https://hdl.handle.net/20.500.11767/154811)**
+  `手性晶体` · *SDL* · 2026-12-16
+  <sub>命中：chiral</sub>
+  > This thesis investigates different phenomena arising from the interplay of electronic, magnetic, and vibrational degrees of freedom.
 
 ## 工具与模型发布
 
@@ -164,12 +180,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 766 | ok |
-| crossref | 162 | ok |
-| openalex | 122 | ok |
+| arxiv | 768 | ok |
+| crossref | 120 | ok |
+| openalex | 141 | ok |
 | rss | 65 | ok |
-| github | 0 | ok |
+| github | 1 | ok |
 
-> 原始 1115 → 去重 997 → 剔除标题噪声 33 → 低相关度 901 → 入库 63。
+> 原始 1095 → 去重 942 → 剔除标题噪声 32 → 低相关度 841 → 入库 69。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
