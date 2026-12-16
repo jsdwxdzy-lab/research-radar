@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-16（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 10:09 · 抓取窗口 12-14 18:09 → 现在 · 候选 966 → 本轮入库 60 → 今日累计 **21**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 11:08 · 抓取窗口 12-14 19:08 → 现在 · 候选 962 → 本轮入库 63 → 今日累计 **24**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Free Energy Barriers for the Oxygen Evolution Reaction at the Explicitly Solvated IrO2 (11…（10.5）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（26 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 化学相关生成模型（分子、材料与反应） 6 · 分子晶体结构预测（CSP）与能量图景 5 · 手性分子与分子晶体 1 · 生成模型相关数学 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（29 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 11 · 化学相关生成模型（分子、材料与反应） 6 · 分子晶体结构预测（CSP）与能量图景 5 · 手性分子与分子晶体 1 · 生成模型相关数学 1
 
 ## 今日最值得看
 
@@ -31,15 +31,15 @@
    <sub>命中：crystal structure prediction、crystal structure、organic crystal、polymorph、machine learning interatomic potential 等 7 个</sub>
    > Understanding crystal structure–property relationships in organic electrode materials (OEMs) is often hindered by the lack of reliable structural information. Here, we determine the crystal structure of the β polymorph of dilithium (2,3-dilithium-oxy)-terephthalate (β-Li4-o-DHT), an organic positive electrode material,…
 
-5. **[Data-Efficient Construction of Material-Specific Machine-Learning Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories](https://doi.org/10.1021/acs.jcim.6c02807)**
+5. **[Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements](https://arxiv.org/abs/2612.24245)**
+   `MLIP` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.24245)
+   <sub>命中：allegro、nequip、mlip、mace</sub>
+   > Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain scarce.
+
+6. **[Data-Efficient Construction of Material-Specific Machine-Learning Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories](https://doi.org/10.1021/acs.jcim.6c02807)**
    `MLIP` · *Journal of Chemical Information and Modeling* · 2026-12-14
    <sub>命中：fine-tuning、mattersim、mlip、mace</sub>
    > Large-scale pretrained machine-learning interatomic potentials, so-called universal or foundation models, provide an appealing starting point for atomistic simulations, but their accuracy for material-specific observables often remains limited without additional reference data (fine-tuning).
-
-6. **[CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis](https://arxiv.org/abs/2612.21401)**
-   `MLIP` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.21401)
-   <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential、equivariant</sub>
-   > We present CatHamIP, a single equivariant graph neural network for heterogeneous catalysis that predicts energy, forces, stress, and spin-polarized Kohn--Sham Hamiltonian matrices of multielement periodic systems in an atomic orbital basis.
 
 ## 按主题展开
 
@@ -101,6 +101,16 @@
 
 ### 机器学习势与通用势函数（MLIP / UMA） · 持平
 
+- **[CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis](https://arxiv.org/abs/2612.21401)**
+  `MLIP` · *arXiv* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.21401)
+  <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential、equivariant</sub>
+  > We present CatHamIP, a single equivariant graph neural network for heterogeneous catalysis that predicts energy, forces, stress, and spin-polarized Kohn--Sham Hamiltonian matrices of multielement peri…
+
+- **[FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces](https://arxiv.org/abs/2612.23832)**
+  `MLIP` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.23832)
+  <sub>命中：machine learning interatomic potential、interatomic potential、equivariant</sub>
+  > Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) re…
+
 - **[Machine Learning-Accelerated Search for Half-Heusler Compounds with Low Lattice Thermal Conductivity](https://arxiv.org/abs/2612.20982)**
   `MLIP` · *arXiv* · 2026-12-13 · [PDF](https://arxiv.org/pdf/2612.20982)
   <sub>命中：machine-learned interatomic potential、interatomic potential、mattersim</sub>
@@ -116,15 +126,15 @@
   <sub>命中：equivariant、mlip</sub>
   > Machine learning interatomic potentials (MLIPs) are transforming atomistic simulations by accessing unprecedented length and time scales.
 
+- **[Revisiting delta-learning for reliable adaptation of universal interatomic potentials](https://arxiv.org/abs/2612.23782)**
+  `MLIP` · *arXiv* · 2026-12-15 · [PDF](https://arxiv.org/pdf/2612.23782)
+  <sub>命中：delta learning、fine-tuning、mace</sub>
+  > Adapting universal machine-learned interatomic potentials requires both accurate predictions and reliable behavior in atomistic simulations.
+
 - **[Symmetrized Plane Waves for Accelerating Iterative Diagonalization in Density Functional Theory](https://doi.org/10.1021/acs.jctc.6c02331)**
   `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-15
   <sub>命中：density functional theory</sub>
   > In plane-wave density functional theory (PW-DFT), iterative diagonalization can be a major computational cost because it requires repeated applications of the Hamiltonian to wave functions and dense s…
-
-- **[A Synergistic Framework Combining Global-Switching Surface Hopping and Quasiparticle Energy Density Functional Theory for Efficient Nonadiabatic Molecular Dynamics](https://doi.org/10.1021/acs.jpclett.6c03347)**
-  `MLIP` · *The Journal of Physical Chemistry Letters* · 2026-12-15
-  <sub>命中：density functional theory</sub>
-  > Nonadiabatic molecular dynamics (NAMD) simulations, such as trajectory surface hopping (TSH), are computationally demanding due to the large number of trajectories and electronic structure evaluations…
 
 ## 工具与模型发布
 
@@ -144,12 +154,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 747 | ok |
-| crossref | 159 | ok |
+| arxiv | 753 | ok |
+| crossref | 160 | ok |
 | openalex | 122 | ok |
 | rss | 65 | ok |
 | github | 0 | ok |
 
-> 原始 1093 → 去重 966 → 剔除标题噪声 33 → 低相关度 873 → 入库 60。
+> 原始 1100 → 去重 962 → 剔除标题噪声 37 → 低相关度 862 → 入库 63。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
