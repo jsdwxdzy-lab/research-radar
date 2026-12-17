@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-17（周四）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:23 · 抓取窗口 12-15 19:23 → 现在 · 候选 1022 → 本轮入库 67 → 今日累计 **7**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:08 · 抓取窗口 12-15 20:08 → 现在 · 候选 1016 → 本轮入库 69 → 今日累计 **10**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditio…（8.3）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（26 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 3 · 化学相关生成模型（分子、材料与反应） 2 · 分子晶体结构预测（CSP）与能量图景 2
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（27 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 2 · 晶体生成模型与逆向设计 2 · 分子晶体结构预测（CSP）与能量图景 2
 
 ## 今日最值得看
 
@@ -26,20 +26,20 @@
    <sub>命中：machine learning interatomic potential、interatomic potential、active learning</sub>
    > Tandem organic light-emitting diodes (OLEDs) achieve higher luminance at a given current density by stacking emitting units in series and linking them via charge generation junctions.
 
-4. **[Investigating Isomorphism and Elucidating the Influence of Heavier Halogens and Trifluoromethyl Substitutions on Fluorine-Based Noncovalent Interactions in N -Aryl Benzamides](https://doi.org/10.1021/acs.cgd.6c01045)**
+4. **[FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation](https://arxiv.org/abs/2612.26436)**
+   `生成设计` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.26436)
+   <sub>命中：crystal generation、flow matching</sub>
+   > Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single cry…
+
+5. **[Investigating Isomorphism and Elucidating the Influence of Heavier Halogens and Trifluoromethyl Substitutions on Fluorine-Based Noncovalent Interactions in N -Aryl Benzamides](https://doi.org/10.1021/acs.cgd.6c01045)**
    `CSP` · *Crystal Growth & Design* · 2026-12-16
    <sub>命中：crystal packing、space group</sub>
    > A systematic investigation of the role of noncovalent interactions in directing supramolecular assembly was carried out on a series of halogen- and trifluoromethyl-substituted N-aryl benzamide derivatives.
 
-5. **[Universal machine-learning potentials for solvation chemistry with r$^2$SCAN accuracy](https://arxiv.org/abs/2612.26332)**
+6. **[Universal machine-learning potentials for solvation chemistry with r$^2$SCAN accuracy](https://arxiv.org/abs/2612.26332)**
    `MLIP` · *arXiv* · 2026-12-16 · 👤Michele Ceriotti · [PDF](https://arxiv.org/pdf/2612.26332)
    <sub>命中：fine-tuning</sub>
    > Solvation determines the thermodynamics, reactivity and transport of essentially every liquid-phase process. Conformational sampling, the balance of ionic and dispersion interactions and bond-breaking events challenge both ``universal'' machine-learning potentials and the electronic-structure methods they are trained o…
-
-6. **[Machine-Learned Prediction of NMR and IR Signals of Ice Crystals: Can Withholding Structural Information Improve Predictions?](https://doi.org/10.1021/acs.jpcc.6c04271)**
-   `MLIP` · *The Journal of Physical Chemistry C* · 2026-12-16
-   <sub>命中：mace</sub>
-   > Atomistic machine-learning models for prediction of spectroscopic properties in the literature almost invariably employ descriptors based on the complete local atomic geometry surrounding the target atom or molecule.
 
 ## 按主题展开
 
@@ -49,6 +49,25 @@
   `CSP` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.25708)
   <sub>命中：molecular crystals</sub>
   > Predictive modeling of lattice thermal conductivity is important for advancing energy-conversion technologies, electronics cooling, and thermal insulation.
+
+### 晶体生成模型与逆向设计 · 回落 ↓0.6×
+
+- **[2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design](https://arxiv.org/abs/2612.26931)**
+  `生成设计` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.26931)
+  <sub>命中：crystal generation</sub>
+  > Structural motifs and crystalline symmetry play a central role in determining electronic properties of quantum materials, yet systematically realizing prescribed motifs with compatible symmetries in e…
+
+### 机器学习势与通用势函数（MLIP / UMA） · 持平
+
+- **[Chemistry and System Size Determine the Deployment of Fine-Tuned NEP89 and MatterSim Potentials](https://arxiv.org/abs/2612.26398)**
+  `MLIP` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.26398)
+  <sub>命中：fine-tuning、mattersim</sub>
+  > Fine-tuned universal interatomic potentials are routinely validated by fixed-configuration errors, yet how native fine-tuning affects relaxed structures, starting-point consistency, localized chemical…
+
+- **[Machine-Learned Prediction of NMR and IR Signals of Ice Crystals: Can Withholding Structural Information Improve Predictions?](https://doi.org/10.1021/acs.jpcc.6c04271)**
+  `MLIP` · *The Journal of Physical Chemistry C* · 2026-12-16
+  <sub>命中：mace</sub>
+  > Atomistic machine-learning models for prediction of spectroscopic properties in the literature almost invariably employ descriptors based on the complete local atomic geometry surrounding the target a…
 
 ## 工具与模型发布
 
@@ -72,12 +91,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 761 | ok |
-| crossref | 151 | ok |
+| arxiv | 768 | ok |
+| crossref | 152 | ok |
 | openalex | 129 | ok |
 | rss | 110 | ok |
 | github | 1 | ok |
 
-> 原始 1152 → 去重 1022 → 剔除标题噪声 34 → 低相关度 921 → 入库 67。
+> 原始 1160 → 去重 1016 → 剔除标题噪声 33 → 低相关度 914 → 入库 69。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
