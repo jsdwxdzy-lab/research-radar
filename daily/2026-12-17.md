@@ -1,25 +1,45 @@
 # 科研雷达 · 2026-12-17（周四）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 09:08 · 抓取窗口 12-15 17:08 → 现在 · 候选 989 → 本轮入库 65 → 今日累计 **2**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:08 · 抓取窗口 12-15 18:08 → 现在 · 候选 1010 → 本轮入库 67 → 今日累计 **6**（本次 +4） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：Investigating Isomorphism and Elucidating the Influence of Heavier Halogens and Trifluorom…（4.4）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（24 篇）
-- **构成**：分子晶体结构预测（CSP）与能量图景 1 · 机器学习势与通用势函数（MLIP / UMA） 1
+- **最高相关度**：Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditio…（8.3）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（25 篇）
+- **构成**：化学相关生成模型（分子、材料与反应） 2 · 机器学习势与通用势函数（MLIP / UMA） 2 · 分子晶体结构预测（CSP）与能量图景 2
 
 ## 今日最值得看
 
-1. **[Investigating Isomorphism and Elucidating the Influence of Heavier Halogens and Trifluoromethyl Substitutions on Fluorine-Based Noncovalent Interactions in N -Aryl Benzamides](https://doi.org/10.1021/acs.cgd.6c01045)**
+1. **[Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs](https://arxiv.org/abs/2612.25694)**
+   `生成模型` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.25694)
+   <sub>命中：molecular generation、generative models、molecular design</sub>
+   > Inverse molecular design using molecular generative models aims to generate molecular structures with desired molecular properties. Although existing molecular generative models through latent representation incorporate target property information into conditional generation, the effectiveness of incorporating the targ…
+
+2. **[Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761)**
+   `生成模型` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.25761)
+   <sub>命中：generative models、molecular design、inverse design</sub>
+   > We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal.
+
+3. **[Molecule-to-film discovery of hosts for n-type charge-generation layers in tandem OLEDs](https://arxiv.org/abs/2612.25754)**
+   `MLIP` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.25754)
+   <sub>命中：machine learning interatomic potential、interatomic potential、active learning</sub>
+   > Tandem organic light-emitting diodes (OLEDs) achieve higher luminance at a given current density by stacking emitting units in series and linking them via charge generation junctions.
+
+4. **[Investigating Isomorphism and Elucidating the Influence of Heavier Halogens and Trifluoromethyl Substitutions on Fluorine-Based Noncovalent Interactions in N -Aryl Benzamides](https://doi.org/10.1021/acs.cgd.6c01045)**
    `CSP` · *Crystal Growth & Design* · 2026-12-16
    <sub>命中：crystal packing、space group</sub>
    > A systematic investigation of the role of noncovalent interactions in directing supramolecular assembly was carried out on a series of halogen- and trifluoromethyl-substituted N-aryl benzamide derivatives.
 
-2. **[Machine-Learned Prediction of NMR and IR Signals of Ice Crystals: Can Withholding Structural Information Improve Predictions?](https://doi.org/10.1021/acs.jpcc.6c04271)**
+5. **[Machine-Learned Prediction of NMR and IR Signals of Ice Crystals: Can Withholding Structural Information Improve Predictions?](https://doi.org/10.1021/acs.jpcc.6c04271)**
    `MLIP` · *The Journal of Physical Chemistry C* · 2026-12-16
    <sub>命中：mace</sub>
    > Atomistic machine-learning models for prediction of spectroscopic properties in the literature almost invariably employ descriptors based on the complete local atomic geometry surrounding the target atom or molecule.
+
+6. **[phono3py-gpu: GPU-accelerated phonon thermal transport for materials screening and complex crystals](https://arxiv.org/abs/2612.25708)**
+   `CSP` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.25708)
+   <sub>命中：molecular crystals</sub>
+   > Predictive modeling of lattice thermal conductivity is important for advancing energy-conversion technologies, electronics cooling, and thermal insulation. As machine-learning interatomic potentials have drastically accelerated the evaluation of interatomic force constants, the primary computational bottleneck has shif…
 
 ## 按主题展开
 
@@ -43,12 +63,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 743 | ok |
+| arxiv | 754 | ok |
 | crossref | 150 | ok |
 | openalex | 129 | ok |
 | rss | 110 | ok |
 | github | 1 | ok |
 
-> 原始 1133 → 去重 989 → 剔除标题噪声 32 → 低相关度 892 → 入库 65。
+> 原始 1144 → 去重 1010 → 剔除标题噪声 33 → 低相关度 910 → 入库 67。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
