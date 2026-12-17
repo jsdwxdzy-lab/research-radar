@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-17（周四）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 12:08 · 抓取窗口 12-15 20:08 → 现在 · 候选 1016 → 本轮入库 69 → 今日累计 **10**（本次 +3） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 14:39 · 抓取窗口 12-15 22:39 → 现在 · 候选 1024 → 本轮入库 70 → 今日累计 **11**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditio…（8.3）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（27 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 2 · 晶体生成模型与逆向设计 2 · 分子晶体结构预测（CSP）与能量图景 2
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 2 · 晶体生成模型与逆向设计 2 · 分子晶体结构预测（CSP）与能量图景 2 · 生成模型相关数学 1
 
 ## 今日最值得看
 
@@ -57,6 +57,13 @@
   <sub>命中：crystal generation</sub>
   > Structural motifs and crystalline symmetry play a central role in determining electronic properties of quantum materials, yet systematically realizing prescribed motifs with compatible symmetries in e…
 
+### 生成模型相关数学 · 持平
+
+- **[Gauge Freedom as a Numerical Design Variable](https://arxiv.org/abs/2612.26990)**
+  `生成数学` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.26990)
+  <sub>命中：flow matching、wasserstein</sub>
+  > Many generative models produce samples by numerically transporting noise towards a target distribution. Two velocity fields can produce the same distribution at every instant yet give very different r…
+
 ### 机器学习势与通用势函数（MLIP / UMA） · 持平
 
 - **[Chemistry and System Size Determine the Deployment of Fine-Tuned NEP89 and MatterSim Potentials](https://arxiv.org/abs/2612.26398)**
@@ -91,12 +98,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 768 | ok |
+| arxiv | 771 | ok |
 | crossref | 152 | ok |
 | openalex | 129 | ok |
 | rss | 110 | ok |
 | github | 1 | ok |
 
-> 原始 1160 → 去重 1016 → 剔除标题噪声 33 → 低相关度 914 → 入库 69。
+> 原始 1163 → 去重 1024 → 剔除标题噪声 30 → 低相关度 924 → 入库 70。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
