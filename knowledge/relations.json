@@ -39,6 +39,36 @@
       "condition": "线性响应范围内，且两者各自的数值参数（有限差分步长、微扰自洽阈值）已收敛",
       "sources": ["baroni-2001-dfpt"],
       "status": "candidate"
+    },
+    {
+      "id": "reciprocal-before-multiphase-pxrd",
+      "from": "reciprocal-space",
+      "to": "multiphase-powder-diffraction",
+      "type": "prerequisite",
+      "explanation": "多相分析把各相的 Bragg 角写成各自倒易度规的函数；不先分清峰位由晶胞决定，就无法理解为何每相要有一套晶胞、却共用仪器零点。",
+      "condition": "讨论粉末峰位与指标时；强度标度与相分数部分另需结构因子概念",
+      "sources": ["pawley-1981"],
+      "status": "draft"
+    },
+    {
+      "id": "symmetry-foundation-near-centro",
+      "from": "crystal-symmetry",
+      "to": "near-centrosymmetry",
+      "type": "foundation",
+      "explanation": "近中心对称是在 Neumann 原理与反演禁戒之上，讨论结构偏离精确反演时奇数阶张量如何被连续压小。",
+      "condition": "已接受“含反演 ⇒ 压电张量为零”的推论",
+      "sources": ["ieee-176-piezo"],
+      "status": "draft"
+    },
+    {
+      "id": "near-centro-explains-piezo-small",
+      "from": "near-centrosymmetry",
+      "to": "piezoelectric-tensor",
+      "type": "explains",
+      "explanation": "在空间群允许压电的前提下，结构接近反演极限会从对称性连续极限上压低压电幅度，用来解释“非中心对称但响应仍很小”。",
+      "condition": "谐近似与线性响应；且结构可用一个偏离反演的连续参数描述",
+      "sources": ["ieee-176-piezo"],
+      "status": "draft"
     }
   ]
 }

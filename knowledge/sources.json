@@ -779,6 +779,33 @@
       "doi": "10.1103/PhysRevB.71.205214",
       "locator": "各向异性准简谐计算的实例",
       "consulted": []
+    },
+    {
+      "id": "pawley-1981",
+      "short": "Pawley 1981",
+      "kind": "paper",
+      "citation": "G. S. Pawley, Unit-cell refinement from powder diffraction scans, J. Appl. Cryst. 14, 357 (1981)",
+      "doi": "10.1107/S0021889881009618",
+      "locator": "粉末图上晶胞精修与自由峰强（Pawley 法）",
+      "consulted": []
+    },
+    {
+      "id": "rietveld-1969",
+      "short": "Rietveld 1969",
+      "kind": "paper",
+      "citation": "H. M. Rietveld, A profile refinement method for nuclear and magnetic structures, J. Appl. Cryst. 2, 65 (1969)",
+      "doi": "10.1107/S0021889869006558",
+      "locator": "用结构模型约束峰强的全谱精修",
+      "consulted": []
+    },
+    {
+      "id": "hill-howard-1987",
+      "short": "Hill & Howard 1987",
+      "kind": "paper",
+      "citation": "R. J. Hill, C. J. Howard, Quantitative phase analysis from neutron powder diffraction data using the Rietveld method, J. Appl. Cryst. 20, 467 (1987)",
+      "doi": "10.1107/S0021889887086199",
+      "locator": "Rietveld 标度因子到相质量分数的定量关系",
+      "consulted": []
     }
   ]
 }

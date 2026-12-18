@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+  <title>Near centrosymmetry suppresses odd-rank piezoelectric response</title>
+  <rect width="480" height="300" fill="#ffffff"/>
+  <!-- axes -->
+  <line x1="60" y1="240" x2="430" y2="240" stroke="#333" stroke-width="1.5"/>
+  <line x1="60" y1="240" x2="60" y2="40" stroke="#333" stroke-width="1.5"/>
+  <text x="245" y="280" text-anchor="middle" font-family="Arial Unicode MS, sans-serif" font-size="13" fill="#222">偏离反演的结构序参量 ε（示意）</text>
+  <text x="20" y="150" text-anchor="middle" font-family="Arial Unicode MS, sans-serif" font-size="13" fill="#222" transform="rotate(-90 20 150)">压电分量幅度</text>
+  <!-- curve d ~ ε -->
+  <path d="M60 240 L400 60" fill="none" stroke="#54A24B" stroke-width="2.5"/>
+  <!-- origin point -->
+  <circle cx="60" cy="240" r="5" fill="#E45756"/>
+  <text x="75" y="225" font-family="Arial Unicode MS, sans-serif" font-size="12" fill="#E45756">精确反演：d_ijk = 0</text>
+  <text x="250" y="90" font-family="Arial Unicode MS, sans-serif" font-size="12" fill="#333">偏离增大 → 奇数阶响应可增大</text>
+  <text x="240" y="28" text-anchor="middle" font-family="Arial Unicode MS, sans-serif" font-size="13" fill="#222">近中心对称：趋近反演时奇数阶张量被压到零（示意）</text>
+</svg>
