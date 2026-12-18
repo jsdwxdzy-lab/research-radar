@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-18（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:28 · 抓取窗口 12-16 19:28 → 现在 · 候选 1047 → 本轮入库 64 → 今日累计 **12**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:28 · 抓取窗口 12-16 20:28 → 现在 · 候选 1038 → 本轮入库 63 → 今日累计 **14**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Data for: "Pressure-Enabled Access to an Unusual Molecular Conformation in Hydrochlorothia…（18.4）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（29 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 7 · 化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 1 · 晶体生成模型与逆向设计 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（30 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 化学相关生成模型（分子、材料与反应） 4 · 分子晶体结构预测（CSP）与能量图景 1 · 晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
@@ -36,12 +36,19 @@
    <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
    > Fine-tuned machine-learning potentials give a stable free-energy surface for MIL-101(Cr) secondary building unit formation at a level of theory where ab initio molecular dynamics is prohibitive, resolving stepwise water release.
 
-6. **[Substitution-Based Analysis of Structural Novelty for Generative Models of Materials](https://doi.org/10.1038/s41524-026-02417-y)**
-   `生成设计` `生成模型` · *npj Computational Materials* · 2026-12-17 · 多源×2
-   <sub>命中：generative models、wyckoff</sub>
-   > There has been rapid progress in generative artificial intelligence (AI) models for inorganic crystal design, but it remains unclear to what extent they expand the accessible materials search space beyond conventional strategies such as elemental substitution within known structure types.
+6. **[MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space](https://arxiv.org/abs/2612.28622)**
+   `生成模型` · *arXiv* · 2026-12-17 · [PDF](https://arxiv.org/pdf/2612.28622)
+   <sub>命中：molecular generation、foundation model、autoregressive</sub>
+   > A central goal of molecular foundation modeling is to jointly model chemical and biological space. However, existing molecular foundation models often retain class-specific representations and encoding schemes even in joint modeling, while scaling behavior under a unified chemical representation remains underexplored.
 
 ## 按主题展开
+
+### 晶体生成模型与逆向设计 · 持平
+
+- **[Substitution-Based Analysis of Structural Novelty for Generative Models of Materials](https://doi.org/10.1038/s41524-026-02417-y)**
+  `生成设计` `生成模型` · *npj Computational Materials* · 2026-12-17 · 多源×2
+  <sub>命中：generative models、wyckoff</sub>
+  > There has been rapid progress in generative artificial intelligence (AI) models for inorganic crystal design, but it remains unclear to what extent they expand the accessible materials search space be…
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
 
@@ -61,6 +68,11 @@
   > Insertion of a fragment into an existing functional group offers a direct route to new chemical space without de novo synthesis.
 
 ### 机器学习势与通用势函数（MLIP / UMA） · 持平
+
+- **[Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians](https://arxiv.org/abs/2612.29050)**
+  `MLIP` · *arXiv* · 2026-12-17 · 👤Bartomeu Monserrat · [PDF](https://arxiv.org/pdf/2612.29050)
+  <sub>命中：density functional theory、equivariant</sub>
+  > Machine-learned Kohn-Sham Hamiltonians can bypass costly self-consistent density functional theory (DFT) calculations, but their practical use requires identifying predictions with large errors that s…
 
 - **[DeepScaleMD: A scalable molecular dynamics engine with machine-learned interatomic potentials](https://doi.org/10.26434/chemrxiv.15014096/v1)**
   `MLIP` · *ChemRxiv* · 2026-12-16
@@ -85,6 +97,10 @@ _（窗口内没有关注工具的版本发布）_
 
 _（窗口内没有命中关注主题的新闻）_
 
+## 关注课题组的新作
+
+- [Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians](https://arxiv.org/abs/2612.29050) — *arXiv* · 2026-12-17（Bartomeu Monserrat）
+
 ## 会议与活动（未来 120 天，日期以官网为准）
 
 - **03-10**（82 天后）[APS March Meeting](https://www.aps.org/meetings/march) — 凝聚态/材料模拟大本营，MLIP 与晶体方法学分会场集中
@@ -95,12 +111,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 762 | ok |
-| crossref | 149 | ok |
+| arxiv | 773 | ok |
+| crossref | 150 | ok |
 | openalex | 126 | ok |
 | rss | 115 | ok |
 | github | 2 | ok |
 
-> 原始 1154 → 去重 1047 → 剔除标题噪声 39 → 低相关度 944 → 入库 64。
+> 原始 1166 → 去重 1038 → 剔除标题噪声 41 → 低相关度 934 → 入库 63。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
