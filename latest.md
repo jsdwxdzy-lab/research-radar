@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-18（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 10:09 · 抓取窗口 12-16 18:09 → 现在 · 候选 1007 → 本轮入库 63 → 今日累计 **10**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:32 · 抓取窗口 12-16 18:32 → 现在 · 候选 1015 → 本轮入库 65 → 今日累计 **12**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Data for: "Pressure-Enabled Access to an Unusual Molecular Conformation in Hydrochlorothia…（18.4）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 6 · 化学相关生成模型（分子、材料与反应） 2 · 分子晶体结构预测（CSP）与能量图景 1 · 晶体生成模型与逆向设计 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（29 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 7 · 化学相关生成模型（分子、材料与反应） 3 · 分子晶体结构预测（CSP）与能量图景 1 · 晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
@@ -21,25 +21,25 @@
    <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential、mlip</sub>
    > The intrinsic chemical inertness and wide bandgap of two-dimensional hexagonal boron nitride (2D-BN) currently limit its use in surface-driven applications. Herein, an antimony-substituted 2D-BN (Sb-BN) monolayer is designed and investigated using density functional theory (PBE+U+D3 and HSE06+D3 approaches) and machine…
 
-3. **[Predicting the Thermodynamic Stability of Ce/Ti Nanoclusters under Synthetic Conditions](https://doi.org/10.1021/jacs.6c19722)**
+3. **[Configurational clustering before first principles labeling enables compact machine-learning interatomic potential datasets](https://arxiv.org/abs/2612.27597)**
+   `MLIP` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.27597)
+   <sub>命中：machine learning interatomic potential、density functional theory、interatomic potential、mlip</sub>
+   > Constructing compact, representative datasets is a key challenge in developing machine-learning interatomic potentials (MLIPs), as their accuracy depends strongly on the configurational space sampled during training.
+
+4. **[Predicting the Thermodynamic Stability of Ce/Ti Nanoclusters under Synthetic Conditions](https://doi.org/10.1021/jacs.6c19722)**
    `MLIP` · *Journal of the American Chemical Society* · 2026-12-17
    <sub>命中：machine-learned interatomic potential、density functional theory、interatomic potential</sub>
    > To predict which species form under given synthetic conditions, their thermodynamic stability relative to precursors and competing products should be understood. In solution, this requires both accurate electronic-structure calculations and sufficient configurational sampling.
 
-4. **[A machine-learned interatomic potential free-energy surface for the first step of MIL-101(Cr) secondary building unit formation](https://doi.org/10.1039/d6ma01471b)**
+5. **[A machine-learned interatomic potential free-energy surface for the first step of MIL-101(Cr) secondary building unit formation](https://doi.org/10.1039/d6ma01471b)**
    `MLIP` · *Materials Advances* · 2027-01-01
    <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
    > Fine-tuned machine-learning potentials give a stable free-energy surface for MIL-101(Cr) secondary building unit formation at a level of theory where ab initio molecular dynamics is prohibitive, resolving stepwise water release.
 
-5. **[Substitution-Based Analysis of Structural Novelty for Generative Models of Materials](https://doi.org/10.1038/s41524-026-02417-y)**
+6. **[Substitution-Based Analysis of Structural Novelty for Generative Models of Materials](https://doi.org/10.1038/s41524-026-02417-y)**
    `生成设计` `生成模型` · *npj Computational Materials* · 2026-12-17 · 多源×2
    <sub>命中：generative models、wyckoff</sub>
    > There has been rapid progress in generative artificial intelligence (AI) models for inorganic crystal design, but it remains unclear to what extent they expand the accessible materials search space beyond conventional strategies such as elemental substitution within known structure types.
-
-6. **[DeepScaleMD: A scalable molecular dynamics engine with machine-learned interatomic potentials](https://doi.org/10.26434/chemrxiv.15014096/v1)**
-   `MLIP` · *ChemRxiv* · 2026-12-16
-   <sub>命中：mlip、mace</sub>
-   > Large-scale molecular dynamics (MD) simulations require efficient parallel force evaluation, but their scalability is often limited by inter-GPU communication and synchronization.
 
 ## 按主题展开
 
@@ -50,12 +50,22 @@
   <sub>命中：inverse design、flow matching</sub>
   > Designing heterogeneous catalysts requires identifying stable materials with targeted adsorbate-surface interactions.
 
+- **[Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces](https://arxiv.org/abs/2612.27316)**
+  `生成模型` · *arXiv* · 2026-12-16 · [PDF](https://arxiv.org/pdf/2612.27316)
+  <sub>命中：diffusion models、diffusion model</sub>
+  > Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains pro…
+
 - **[Site-Selective Insertion of Amino Acids into Amide Bonds](https://doi.org/10.1021/jacs.6c22193)**
   `生成模型` · *Journal of the American Chemical Society* · 2026-12-17
   <sub>命中：de novo</sub>
   > Insertion of a fragment into an existing functional group offers a direct route to new chemical space without de novo synthesis.
 
 ### 机器学习势与通用势函数（MLIP / UMA） · 持平
+
+- **[DeepScaleMD: A scalable molecular dynamics engine with machine-learned interatomic potentials](https://doi.org/10.26434/chemrxiv.15014096/v1)**
+  `MLIP` · *ChemRxiv* · 2026-12-16
+  <sub>命中：mlip、mace</sub>
+  > Large-scale molecular dynamics (MD) simulations require efficient parallel force evaluation, but their scalability is often limited by inter-GPU communication and synchronization.
 
 - **[A Multielement Reactive Machine Learning Potential for Complex Systems in Heterogeneous Catalysis](https://doi.org/10.1021/acs.jpclett.6c03337)**
   `MLIP` · *The Journal of Physical Chemistry Letters* · 2026-12-17
@@ -85,12 +95,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 756 | ok |
+| arxiv | 757 | ok |
 | crossref | 149 | ok |
 | openalex | 126 | ok |
 | rss | 115 | ok |
 | github | 2 | ok |
 
-> 原始 1148 → 去重 1007 → 剔除标题噪声 31 → 低相关度 913 → 入库 63。
+> 原始 1149 → 去重 1015 → 剔除标题噪声 34 → 低相关度 916 → 入库 65。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
