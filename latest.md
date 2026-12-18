@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-18（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 12:28 · 抓取窗口 12-16 20:28 → 现在 · 候选 1038 → 本轮入库 63 → 今日累计 **14**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 13:56 · 抓取窗口 12-16 21:56 → 现在 · 候选 1029 → 本轮入库 63 → 今日累计 **15**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Data for: "Pressure-Enabled Access to an Unusual Molecular Conformation in Hydrochlorothia…（18.4）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（30 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 化学相关生成模型（分子、材料与反应） 4 · 分子晶体结构预测（CSP）与能量图景 1 · 晶体生成模型与逆向设计 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（31 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 9 · 化学相关生成模型（分子、材料与反应） 4 · 分子晶体结构预测（CSP）与能量图景 1 · 晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
@@ -89,6 +89,11 @@
   <sub>命中：active learning</sub>
   > Bisphenol A-glycidyl methacrylate (Bis-GMA) is widely used in dental resins, but its BPA-derived chemistry motivates the search for structurally distinct monomers that retain favorable cured-material…
 
+- **[Ammonia Coordination Reconstructs Rhodium Clusters: Superatomic Stability of Rh15(NH3)8+](https://doi.org/10.1021/acs.jpclett.6c03686)**
+  `MLIP` · *The Journal of Physical Chemistry Letters* · 2026-12-18
+  <sub>命中：density functional theory、fine-tuning</sub>
+  > Ligand-protected metal clusters are a cornerstone of nanoscience, where ligand engineering enables fine-tuning of charge distribution, electronic structure, and chemical stability.
+
 ## 工具与模型发布
 
 _（窗口内没有关注工具的版本发布）_
@@ -111,12 +116,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 773 | ok |
-| crossref | 150 | ok |
+| arxiv | 780 | ok |
+| crossref | 153 | ok |
 | openalex | 126 | ok |
 | rss | 115 | ok |
 | github | 2 | ok |
 
-> 原始 1166 → 去重 1038 → 剔除标题噪声 41 → 低相关度 934 → 入库 63。
+> 原始 1176 → 去重 1029 → 剔除标题噪声 40 → 低相关度 926 → 入库 63。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
