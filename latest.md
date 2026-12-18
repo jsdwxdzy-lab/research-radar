@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-18（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 09:08 · 抓取窗口 12-16 17:08 → 现在 · 候选 999 → 本轮入库 62 → 今日累计 **9**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:09 · 抓取窗口 12-16 18:09 → 现在 · 候选 1007 → 本轮入库 63 → 今日累计 **10**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Data for: "Pressure-Enabled Access to an Unusual Molecular Conformation in Hydrochlorothia…（18.4）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 6 · 分子晶体结构预测（CSP）与能量图景 1 · 晶体生成模型与逆向设计 1 · 化学相关生成模型（分子、材料与反应） 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 6 · 化学相关生成模型（分子、材料与反应） 2 · 分子晶体结构预测（CSP）与能量图景 1 · 晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
@@ -45,6 +45,11 @@
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
 
+- **[A conditional flow matching model for heterogeneous catalyst design](https://arxiv.org/abs/2612.27756)**
+  `生成模型` · *arXiv* · 2026-12-17 · [PDF](https://arxiv.org/pdf/2612.27756)
+  <sub>命中：inverse design、flow matching</sub>
+  > Designing heterogeneous catalysts requires identifying stable materials with targeted adsorbate-surface interactions.
+
 - **[Site-Selective Insertion of Amino Acids into Amide Bonds](https://doi.org/10.1021/jacs.6c22193)**
   `生成模型` · *Journal of the American Chemical Society* · 2026-12-17
   <sub>命中：de novo</sub>
@@ -80,12 +85,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 748 | ok |
+| arxiv | 756 | ok |
 | crossref | 149 | ok |
 | openalex | 126 | ok |
 | rss | 115 | ok |
 | github | 2 | ok |
 
-> 原始 1140 → 去重 999 → 剔除标题噪声 31 → 低相关度 906 → 入库 62。
+> 原始 1148 → 去重 1007 → 剔除标题噪声 31 → 低相关度 913 → 入库 63。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
