@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-21（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 14:22 · 抓取窗口 12-19 22:22 → 现在 · 候选 864 → 本轮入库 55 → 今日累计 **9**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 16:48 · 抓取窗口 12-20 00:48 → 现在 · 候选 855 → 本轮入库 56 → 今日累计 **11**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Deep machine learning interatomic potential for vanadium oxide（6.5）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 4 · 生成模型相关数学 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（29 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 化学相关生成模型（分子、材料与反应） 4 · 生成模型相关数学 1 · 分子晶体结构预测（CSP）与能量图景 1
 
 ## 今日最值得看
 
@@ -36,12 +36,19 @@
    <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
    > Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example.
 
-6. **[A Bias-Variance Perspective on Diffusion Models and Flow Matching](https://arxiv.org/abs/2612.30701)**
-   `生成数学` · *arXiv* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.30701)
-   <sub>命中：probability flow、flow matching</sub>
-   > Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data. We study these differences through a bias-variance analysis of estimated velocity fields.
+6. **[Capturing Many-Body Effects for Metal Ions in Aqueous Phase through Developing Specialized Machine Learning Force Fields](https://doi.org/10.1021/acs.jctc.6c01475)**
+   `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-21
+   <sub>命中：equivariant、mace</sub>
+   > Metal ion–ligand interactions govern reactivity, bioavailability, and catalytic function across chemistry and biology, yet the many-body effects underlying water exchange around multivalent metal ions remain difficult to capture with classical force fields.
 
 ## 按主题展开
+
+### 分子晶体结构预测（CSP）与能量图景 · 持平
+
+- **[Predicting the Charge Carrier Energy Landscape in Molecular Semiconductor Thin Films on Silica](https://doi.org/10.1021/acs.jctc.6c01389)**
+  `CSP` · *Journal of Chemical Theory and Computation* · 2026-12-21
+  <sub>命中：energy landscape</sub>
+  > Organic semiconductor performance is governed by a subtle interplay between molecular properties, solid-state packing, mesoscale morphology, and interfacial phenomena, yet quantitative access to these…
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
 
@@ -59,6 +66,13 @@
   `生成模型` · *arXiv* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31335)
   <sub>命中：de novo</sub>
   > MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test…
+
+### 生成模型相关数学 · 持平
+
+- **[A Bias-Variance Perspective on Diffusion Models and Flow Matching](https://arxiv.org/abs/2612.30701)**
+  `生成数学` · *arXiv* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.30701)
+  <sub>命中：probability flow、flow matching</sub>
+  > Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data.
 
 ## 工具与模型发布
 
@@ -79,11 +93,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 709 | ok |
-| crossref | 42 | ok |
+| crossref | 33 | ok |
 | openalex | 111 | ok |
 | rss | 105 | ok |
 | github | 0 | ok |
 
-> 原始 967 → 去重 864 → 剔除标题噪声 23 → 低相关度 786 → 入库 55。
+> 原始 958 → 去重 855 → 剔除标题噪声 23 → 低相关度 776 → 入库 56。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
