@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-21（周一）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 12:28 · 抓取窗口 12-19 20:28 → 现在 · 候选 649 → 本轮入库 51 → 今日累计 **7**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 14:22 · 抓取窗口 12-19 22:22 → 现在 · 候选 864 → 本轮入库 55 → 今日累计 **9**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Deep machine learning interatomic potential for vanadium oxide（6.5）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 3
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 4 · 化学相关生成模型（分子、材料与反应） 4 · 生成模型相关数学 1
 
 ## 今日最值得看
 
@@ -36,19 +36,29 @@
    <sub>命中：machine-learned interatomic potential、interatomic potential</sub>
    > Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example.
 
-6. **[Curriculum scheduled multi objective reinforcement learning with physical plausibility terms for structure based ligand design](https://arxiv.org/abs/2612.30414)**
-   `生成模型` · *arXiv* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.30414)
-   <sub>命中：generative models、autoregressive</sub>
-   > Generative models for structure based drug design often propose molecules that score well on predicted affinity but carry strained torsions and high internal energy, and such geometry rarely survives experiment.
+6. **[A Bias-Variance Perspective on Diffusion Models and Flow Matching](https://arxiv.org/abs/2612.30701)**
+   `生成数学` · *arXiv* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.30701)
+   <sub>命中：probability flow、flow matching</sub>
+   > Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data. We study these differences through a bias-variance analysis of estimated velocity fields.
 
 ## 按主题展开
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
 
+- **[Curriculum scheduled multi objective reinforcement learning with physical plausibility terms for structure based ligand design](https://arxiv.org/abs/2612.30414)**
+  `生成模型` · *arXiv* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.30414)
+  <sub>命中：generative models、autoregressive</sub>
+  > Generative models for structure based drug design often propose molecules that score well on predicted affinity but carry strained torsions and high internal energy, and such geometry rarely survives…
+
 - **[ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing](https://arxiv.org/abs/2612.30273)**
   `生成模型` `生成设计` · *arXiv* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.30273)
   <sub>命中：diffusion model</sub>
   > Electron backscatter diffraction (EBSD) is a widely used technique for measuring the crystal orientation and microstructure of crystalline materials, recording a diffraction image, the Kikuchi pattern…
+
+- **[One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](https://arxiv.org/abs/2612.31335)**
+  `生成模型` · *arXiv* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31335)
+  <sub>命中：de novo</sub>
+  > MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test…
 
 ## 工具与模型发布
 
@@ -68,12 +78,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 454 | ok |
+| arxiv | 709 | ok |
 | crossref | 42 | ok |
 | openalex | 111 | ok |
 | rss | 105 | ok |
 | github | 0 | ok |
 
-> 原始 712 → 去重 649 → 剔除标题噪声 23 → 低相关度 575 → 入库 51。
+> 原始 967 → 去重 864 → 剔除标题噪声 23 → 低相关度 786 → 入库 55。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
