@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-22（周二）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 09:08 · 抓取窗口 12-20 17:08 → 现在 · 候选 826 → 本轮入库 54 → 今日累计 **2**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:08 · 抓取窗口 12-20 18:08 → 现在 · 候选 749 → 本轮入库 54 → 今日累计 **4**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：CatWalk: Reaction Pathway Generation and Transition State Sampling via Score-Based Diffusi…（10.0）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（22 篇）
-- **构成**：化学相关生成模型（分子、材料与反应） 2
+- **构成**：化学相关生成模型（分子、材料与反应） 2 · 晶体生成模型与逆向设计 1 · 分子晶体结构预测（CSP）与能量图景 1
 
 ## 今日最值得看
 
@@ -16,7 +16,17 @@
    <sub>命中：diffusion models、diffusion model、score-based、machine-learned interatomic potential、interatomic potential 等 6 个</sub>
    > Computing transition states for heterogeneous catalyst surface reactions is computationally demanding due to the relatively high cost of precisely locating a saddle point using ab initio electronic structure calculations.
 
-2. **[Design Rules for Ultraviolet-C-Stable Organic Photovoltaic Active Layers: Predictive Modeling Points to Non-Fused Ring Electron Acceptors](https://doi.org/10.1021/jacs.6c21430)**
+2. **[FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation](https://arxiv.org/abs/2612.31873)**
+   `生成设计` `生成模型` · *arXiv* · 2026-12-19 · [PDF](https://arxiv.org/pdf/2612.31873)
+   <sub>命中：crystal generation、generative models、flow matching</sub>
+   > Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored.…
+
+3. **[AI-resistance of materials science: the château fort in the AI era](https://arxiv.org/abs/2612.31364)**
+   `CSP` · *arXiv* · 2026-12-19 · [PDF](https://arxiv.org/pdf/2612.31364)
+   <sub>命中：crystal structure prediction、crystal structure</sub>
+   > Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental p…
+
+4. **[Design Rules for Ultraviolet-C-Stable Organic Photovoltaic Active Layers: Predictive Modeling Points to Non-Fused Ring Electron Acceptors](https://doi.org/10.1021/jacs.6c21430)**
    `生成模型` · *Journal of the American Chemical Society* · 2026-12-21
    <sub>命中：inverse design</sub>
    > Ultraviolet (UV) radiation is a major contributor to the degradation of organic photovoltaics (OPV), making intrinsic UV stability a crucial consideration in active layer material design.
@@ -43,12 +53,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 661 | ok |
-| crossref | 79 | ok |
+| arxiv | 564 | ok |
+| crossref | 81 | ok |
 | openalex | 115 | ok |
 | rss | 70 | ok |
 | github | 0 | ok |
 
-> 原始 925 → 去重 826 → 剔除标题噪声 25 → 低相关度 747 → 入库 54。
+> 原始 830 → 去重 749 → 剔除标题噪声 23 → 低相关度 672 → 入库 54。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
