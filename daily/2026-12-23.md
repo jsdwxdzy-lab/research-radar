@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-23（周三）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 14:34 · 抓取窗口 12-21 22:34 → 现在 · 候选 800 → 本轮入库 63 → 今日累计 **13**（本次 +4） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 16:43 · 抓取窗口 12-22 00:43 → 现在 · 候选 915 → 本轮入库 63 → 今日累计 **15**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：Machine-Learned Interatomic Forces as Inference-Time Physical Guidance for All-Atom Diffus…（12.2）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（30 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 生成模型相关数学 3 · 化学相关生成模型（分子、材料与反应） 2 · 分子晶体结构预测（CSP）与能量图景 2 · AI for Science 方法与自动化 1
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 5 · 分子晶体结构预测（CSP）与能量图景 4 · 生成模型相关数学 3 · 化学相关生成模型（分子、材料与反应） 2 · AI for Science 方法与自动化 1
 
 ## 今日最值得看
 
@@ -44,6 +44,16 @@
 ## 按主题展开
 
 ### 分子晶体结构预测（CSP）与能量图景 · 持平
+
+- **[Probing the Atomic-Scale Mechanism of γ-Glycine’s Pressure-Driven Phase Transition](https://doi.org/10.1021/acs.cgd.6c01407)**
+  `CSP` · *Crystal Growth & Design* · 2026-12-23
+  <sub>命中：polymorph</sub>
+  > γ-glycine, a structurally unique polymorph of crystalline glycine, is known to undergo a sluggish and pressure-driven phase transition to form δ-glycine.
+
+- **[Molecular Electronic Structure Regulates Carrier–Lattice Interactions and Long-Range Transport](https://doi.org/10.1021/jacs.6c20779)**
+  `CSP` · *Journal of the American Chemical Society* · 2026-12-23
+  <sub>命中：lattice energy</sub>
+  > Lattice-driven potential fluctuations and phonon-mediated energy dissipation constrain carrier localization and long-range transport in halide perovskites.
 
 - **[Spray Drying of Metastable β-Glycine: Critical Process Parameters and Polymer-Mediated Stabilization](https://doi.org/10.1039/d6ce00747c)**
   `CSP` · *CrystEngComm* · 2026-12-22
@@ -109,12 +119,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 596 | ok |
-| crossref | 125 | ok |
-| openalex | 115 | ok |
+| arxiv | 782 | ok |
+| crossref | 91 | ok |
+| openalex | 111 | ok |
 | rss | 59 | ok |
 | github | 0 | ok |
 
-> 原始 895 → 去重 800 → 剔除标题噪声 24 → 低相关度 713 → 入库 63。
+> 原始 1043 → 去重 915 → 剔除标题噪声 24 → 低相关度 828 → 入库 63。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
