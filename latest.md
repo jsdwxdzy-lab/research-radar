@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-24（周四）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:08 · 抓取窗口 12-22 19:08 → 现在 · 候选 959 → 本轮入库 61 → 今日累计 **8**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 11:32 · 抓取窗口 12-22 19:32 → 现在 · 候选 995 → 本轮入库 61 → 今日累计 **9**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：First Synthesis of Enantiopure Hexabenzo[4.4.4]propellane via a Highly Stereoselective Cyc…（15.1）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（27 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 6 · 手性分子与分子晶体 1 · 分子晶体结构预测（CSP）与能量图景 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 7 · 手性分子与分子晶体 1 · 分子晶体结构预测（CSP）与能量图景 1
 
 ## 今日最值得看
 
@@ -50,6 +50,11 @@
   <sub>命中：mlip</sub>
   > Accurate and widely applicable computational predictions of acid dissociation constants (pKa) remain challenging.
 
+- **[Magnetic structure prediction with E(3)-equivariant graph neural networks](https://arxiv.org/abs/2612.38605)**
+  `MLIP` · *arXiv* · 2026-12-23 · [PDF](https://arxiv.org/pdf/2612.38605)
+  <sub>命中：density functional theory、equivariant</sub>
+  > Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities.
+
 - **[Global potential energy surface of the HNSi/HSiN system and quasi-classical and quantum dynamics of the Si + NH → H + SiN reaction](https://doi.org/10.1063/5.0368224)**
   `MLIP` · *The Journal of Chemical Physics* · 2026-12-23
   <sub>命中：potential energy surface</sub>
@@ -73,12 +78,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 771 | ok |
-| crossref | 132 | ok |
+| arxiv | 773 | ok |
+| crossref | 134 | ok |
 | openalex | 109 | ok |
 | rss | 74 | ok |
 | github | 0 | ok |
 
-> 原始 1086 → 去重 959 → 剔除标题噪声 29 → 低相关度 869 → 入库 61。
+> 原始 1090 → 去重 995 → 剔除标题噪声 34 → 低相关度 900 → 入库 61。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
