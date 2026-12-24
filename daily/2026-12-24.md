@@ -1,13 +1,13 @@
 # 科研雷达 · 2026-12-24（周四）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 11:32 · 抓取窗口 12-22 19:32 → 现在 · 候选 995 → 本轮入库 61 → 今日累计 **9**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 12:28 · 抓取窗口 12-22 20:28 → 现在 · 候选 984 → 本轮入库 59 → 今日累计 **11**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：First Synthesis of Enantiopure Hexabenzo[4.4.4]propellane via a Highly Stereoselective Cyc…（15.1）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 7 · 手性分子与分子晶体 1 · 分子晶体结构预测（CSP）与能量图景 1
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（29 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 8 · 分子晶体结构预测（CSP）与能量图景 2 · 手性分子与分子晶体 1
 
 ## 今日最值得看
 
@@ -36,14 +36,26 @@
    <sub>命中：molecular crystals</sub>
    > The thermodynamic stability of a desired solid form is critical for reliable product development as it directly influences the storage and performance of molecular materials. In this work, we have considered a short intramolecular OH···OH hydrogen bond (IMHB) chain in catechol (1) as a model system for investigating at…
 
-6. **[Voltage-Embedded Equivariant Machine Learning Potential for Open System Simulations](https://doi.org/10.1021/acs.jctc.6c02480)**
-   `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-23
-   <sub>命中：equivariant</sub>
-   > Modeling electrochemical interfaces under operational nonequilibrium conditions is vital for energy technologies but remains bottlenecked by the expensive cost of ab initio methods.
+6. **[Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design](https://arxiv.org/abs/2612.39015)**
+   `MLIP` · *arXiv* · 2026-12-23 · [PDF](https://arxiv.org/pdf/2612.39015)
+   <sub>命中：density functional theory、neural network potential、fine-tuning</sub>
+   > Large language models (LLMs) can propose molecules, but it is unclear whether they can optimize several quantum-chemical properties at once when data are scarce and evaluations costly. We examine this for molecular solar thermal energy storage, where photoswitches must balance competing properties.
 
 ## 按主题展开
 
+### 分子晶体结构预测（CSP）与能量图景 · 持平
+
+- **[From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3](https://arxiv.org/abs/2612.38883)**
+  `CSP` · *arXiv* · 2026-12-23 · [PDF](https://arxiv.org/pdf/2612.38883)
+  <sub>命中：polymorph</sub>
+  > Ion implantation can drive unconventional phase transformations in wide-bandgap oxides, yet the atomic-scale mechanisms linking defect formation to polymorph stability remain poorly understood.
+
 ### 机器学习势与通用势函数（MLIP / UMA） · 持平
+
+- **[Voltage-Embedded Equivariant Machine Learning Potential for Open System Simulations](https://doi.org/10.1021/acs.jctc.6c02480)**
+  `MLIP` · *Journal of Chemical Theory and Computation* · 2026-12-23
+  <sub>命中：equivariant</sub>
+  > Modeling electrochemical interfaces under operational nonequilibrium conditions is vital for energy technologies but remains bottlenecked by the expensive cost of ab initio methods.
 
 - **[Accurate Modeling of Acid Dissociation: Collective Variables, Hybrid Exchange-Correlation Functionals, and Long-Range Machine Learning Potentials](https://doi.org/10.1021/acs.jcim.6c03756)**
   `MLIP` · *Journal of Chemical Information and Modeling* · 2026-12-22
@@ -78,12 +90,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 773 | ok |
-| crossref | 134 | ok |
+| arxiv | 783 | ok |
+| crossref | 135 | ok |
 | openalex | 109 | ok |
 | rss | 74 | ok |
 | github | 0 | ok |
 
-> 原始 1090 → 去重 995 → 剔除标题噪声 34 → 低相关度 900 → 入库 61。
+> 原始 1101 → 去重 984 → 剔除标题噪声 31 → 低相关度 894 → 入库 59。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
