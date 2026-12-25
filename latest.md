@@ -1,15 +1,20 @@
 # 科研雷达 · 2026-12-25（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 10:08 · 抓取窗口 12-23 18:08 → 现在 · 候选 844 → 本轮入库 36 → 今日累计 **0**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 11:08 · 抓取窗口 12-23 19:08 → 现在 · 候选 839 → 本轮入库 31 → 今日累计 **1**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- 窗口内没有达到相关度阈值的新条目。可以考虑提高 `lookback_hours`，或补充主题关键词。
+- **最高相关度**：Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations（3.5）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（28 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 1
 
 ## 今日最值得看
 
-_（今日无）_
+1. **[Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](https://arxiv.org/abs/2612.40667)**
+   `MLIP` · *arXiv* · 2026-12-24 · [PDF](https://arxiv.org/pdf/2612.40667)
+   <sub>命中：potential energy surface、interatomic potential</sub>
+   > Finite-temperature elastic constants connect an interatomic potential to the mechanical response of a crystalline alloy. They also probe the curvature of the potential-energy surface, where recent benchmarks find the largest errors of machine-learned potentials.
 
 ## 按主题展开
 
@@ -33,12 +38,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 762 | ok |
+| arxiv | 770 | ok |
 | crossref | 101 | ok |
-| openalex | 40 | ok |
-| rss | 59 | ok |
+| openalex | 28 | ok |
+| rss | 54 | ok |
 | github | 0 | ok |
 
-> 原始 962 → 去重 844 → 剔除标题噪声 16 → 低相关度 792 → 入库 36。
+> 原始 953 → 去重 839 → 剔除标题噪声 13 → 低相关度 795 → 入库 31。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
