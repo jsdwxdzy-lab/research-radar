@@ -779,6 +779,36 @@
       "doi": "10.1103/PhysRevB.71.205214",
       "locator": "各向异性准简谐计算的实例",
       "consulted": []
+    },
+    {
+      "id": "dick-overhauser-1958",
+      "short": "Dick & Overhauser 1958",
+      "kind": "paper",
+      "citation": "B. G. Dick, A. W. Overhauser, Theory of the Dielectric Constants of Alkali Halide Crystals, Phys. Rev. 112, 90 (1958)",
+      "doi": "10.1103/PhysRev.112.90",
+      "locator": "壳模型与碱卤化物介电常数",
+      "note": "经典核–壳模型的代表性原始文献。",
+      "consulted": []
+    },
+    {
+      "id": "person-newton-1974-apt",
+      "short": "Person & Newton 1974",
+      "kind": "paper",
+      "citation": "W. B. Person, J. H. Newton, Dipole moment derivatives and infrared intensities. I. Polar tensors, J. Chem. Phys. 61, 1040 (1974)",
+      "doi": "10.1063/1.1681972",
+      "locator": "原子极化张量（APT）的定义与红外强度",
+      "note": "有限分子响应型有效电荷（极化张量）的标准表述之一。",
+      "consulted": []
+    },
+    {
+      "id": "carbeck-1996-pvdf-shell",
+      "short": "Carbeck & Rutledge 1996",
+      "kind": "paper",
+      "citation": "J. D. Carbeck, G. C. Rutledge, Temperature dependent elastic, piezoelectric and pyroelectric properties of β-poly(vinylidene fluoride) from molecular simulation, Polymer 37, 5089 (1996)",
+      "doi": "10.1016/0032-3861(96)00366-7",
+      "locator": "经典分子模拟给出 β-PVDF 的弹性与压电/热释电",
+      "note": "壳/极化经典模型用于聚合物压电响应的例子。",
+      "consulted": []
     }
   ]
 }
