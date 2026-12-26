@@ -779,6 +779,76 @@
       "doi": "10.1103/PhysRevB.71.205214",
       "locator": "各向异性准简谐计算的实例",
       "consulted": []
+    },
+    {
+      "id": "jones-1998-ego",
+      "short": "Jones 1998",
+      "kind": "paper",
+      "citation": "D. R. Jones, M. Schonlau, W. J. Welch, Efficient Global Optimization of Expensive Black-Box Functions, J. Global Optim. 13, 455 (1998)",
+      "doi": "10.1023/a:1008306431147",
+      "locator": "期望改进与昂贵黑箱的全局优化",
+      "note": "EGO / expected improvement 的经典文献。",
+      "consulted": []
+    },
+    {
+      "id": "rasmussen-2005-gpml",
+      "short": "Rasmussen & Williams 2005",
+      "kind": "textbook",
+      "citation": "C. E. Rasmussen, C. K. I. Williams, Gaussian Processes for Machine Learning, MIT Press (2005)",
+      "doi": "10.7551/mitpress/3206.001.0001",
+      "locator": "高斯过程回归的后验均值与方差",
+      "note": "GP 教材。",
+      "consulted": []
+    },
+    {
+      "id": "shahriari-2016-bo",
+      "short": "Shahriari 2016",
+      "kind": "paper",
+      "citation": "B. Shahriari, K. Swersky, Z. Wang, R. P. Adams, N. de Freitas, Taking the Human Out of the Loop: A Review of Bayesian Optimization, Proc. IEEE 104, 148 (2016)",
+      "doi": "10.1109/jproc.2015.2494218",
+      "locator": "贝叶斯优化综述：代理模型与采集函数",
+      "note": "BO 方法综述。",
+      "consulted": []
+    },
+    {
+      "id": "steed-2015-zprime",
+      "short": "Steed & Steed 2015",
+      "kind": "paper",
+      "citation": "K. M. Steed, J. W. Steed, Packing Problems: High Z′ Crystal Structures and Their Relationship to Cocrystals, Inclusion Compounds, and Polymorphism, Chem. Rev. 115, 2895 (2015)",
+      "doi": "10.1021/cr500564z",
+      "locator": "Z′ 的定义与高 Z′ 结构综述",
+      "note": "Z-prime 综述。",
+      "consulted": []
+    },
+    {
+      "id": "werling-2013-hbond-piezo",
+      "short": "Werling 2013",
+      "kind": "paper",
+      "citation": "K. A. Werling, G. R. Hutchison, D. S. Lambrecht, Piezoelectric Effects of Applied Electric Fields on Hydrogen-Bond Interactions: First-Principles Electronic Structure Investigation of Weak Electrostatic Interactions, J. Phys. Chem. Lett. 4, 1365 (2013)",
+      "doi": "10.1021/jz400355v",
+      "locator": "外电场下氢键机电响应的团簇计算",
+      "note": "有限氢键体系的机电响应。",
+      "consulted": []
+    },
+    {
+      "id": "werling-2014-piezo-hbond",
+      "short": "Werling 2014",
+      "kind": "paper",
+      "citation": "K. A. Werling, M. Griffin, G. R. Hutchison, D. S. Lambrecht, Piezoelectric Hydrogen Bonding: Computational Screening for a Design Rationale, J. Phys. Chem. A 118, 7404 (2014)",
+      "doi": "10.1021/jp412740j",
+      "locator": "氢键机电响应的计算筛选",
+      "note": "团簇层面的氢键压电设计思路。",
+      "consulted": []
+    },
+    {
+      "id": "resta-2007-polarization",
+      "short": "Resta & Vanderbilt 2007",
+      "kind": "paper",
+      "citation": "R. Resta, D. Vanderbilt, Theory of Polarization: A Modern Approach, in Physics of Ferroelectrics: A Modern Perspective, Topics in Applied Physics 105, 31 (2007)",
+      "doi": "10.1007/978-3-540-34591-6_2",
+      "locator": "周期体系宏观极化的现代理论",
+      "note": "极化现代理论综述章节。",
+      "consulted": []
     }
   ]
 }

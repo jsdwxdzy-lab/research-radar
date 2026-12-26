@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a2130" media="(prefers-color-scheme: dark)">
+<title>不对称单元与 Z′ · 理论地图 · 科研雷达</title>
+<meta name="description" content="分清 Z 与 Z′：后者是不对称单元里有几个独立的化学式单元；它决定 CSP 要搜多少相对取向，也不能只靠“看起来分子不同”来判断。">
+<link rel="stylesheet" href="../assets/theory.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
+<script defer src="../assets/search-index.js"></script>
+<script defer src="../assets/theory.js"></script>
+</head>
+<body data-page="node" data-prefix="../" data-node="z-prime" data-node-title="不对称单元与 Z′" data-status="draft">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+  <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">理论地图</span><span class="brand-sub">科研雷达</span></span></a>
+  <div class="search" role="search">
+    <label class="visually-hidden" for="theorySearch">搜索节点</label>
+    <input id="theorySearch" type="search" placeholder="搜索概念、方法或问题…" autocomplete="off" aria-controls="searchResults" aria-expanded="false" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <ul id="searchResults" class="search-results" role="listbox" aria-label="搜索结果" hidden></ul>
+  </div>
+  <nav class="top-nav" aria-label="站点">
+    <a href="../tree.html">知识树</a>
+    <a href="../guide.html">内容规则</a>
+    <a href="../../index.html">论文雷达</a>
+    <button class="icon-btn" type="button" data-action="theme" aria-label="切换深浅色" title="切换深浅色">◐</button>
+  </nav>
+</header>
+<div class="reader-shell" id="main">
+<details class="rail rail-left" data-rail open><summary>位置、路径与目录</summary><div class="rail-block"><p class="rail-label">在知识树中的位置</p><ol class="tree-trail"><li><a href="../tree.html#t-solids">晶体与固体</a></li><li><a class="node-link" href="../nodes/crystal-symmetry.html">晶体对称性与空间群</a></li><li aria-current="page">不对称单元与 Z′</li></ol><a class="small" href="../tree.html#t-z-prime">在整棵树里看</a></div><div class="rail-block"><p class="rail-label">本页目录</p><ol class="toc"><li><a href="#sec-1">直觉</a><span class="layer-dot layer-intuition" title="直观解释"></span></li><li><a href="#sec-2">定义与关键公式</a><span class="layer-dot layer-math" title="数学与推导"></span></li><li><a href="#sec-3">在本研究线里的样子</a><span class="layer-dot layer-mapping" title="对应与边界"></span></li><li><a href="#sec-4">常见坑</a><span class="layer-dot layer-mapping" title="对应与边界"></span></li><li><a href="#sec-5">检验自己</a><span class="layer-dot layer-mapping" title="对应与边界"></span></li></ol></div><p class="resume hidden" id="resume"></p></details>
+<article class="node" aria-labelledby="nodeTitle">
+  <nav class="crumbs" aria-label="当前位置"><a href="../index.html">理论地图</a><span aria-hidden="true">/</span><a href="../tree.html#t-solids">晶体与固体</a><span aria-hidden="true">/</span><a class="node-link" href="../nodes/crystal-symmetry.html">晶体对称性与空间群</a></nav>
+  <h1 id="nodeTitle">不对称单元与 Z′</h1>
+  <p class="node-meta"><span class="type">概念节点</span><span>领域：<a href="../tree.html#t-solids">晶体与固体</a></span><span class="rlines">研究线：<a class="rline" href="../tree.html?line=csp">结构预测与能量景观</a></span><span>v0.1 · 2026-12-03</span></p>
+  <div class="banner banner-draft" role="note"><strong>草稿</strong>已有正文，但来源和推导还没有核查完，不能当作定论。</div>
+  <p class="purpose">分清 Z 与 Z′：后者是不对称单元里有几个独立的化学式单元；它决定 CSP 要搜多少相对取向，也不能只靠“看起来分子不同”来判断。</p>
+  <section class="prereq" aria-label="已有认识与必要先修"><div><p class="pre-label">直观阅读需要</p><ul><li>晶胞、空间群与对称操作的基本图像</li><li><a class="node-link" href="../nodes/crystal-symmetry.html">晶体对称性与空间群</a></li></ul></div><div><p class="pre-label">完整推导还需要</p><ul><li>一般位置与特殊位置（Wyckoff）</li><li><a class="node-link" href="../nodes/csp-search-ranking.html">晶体结构预测：搜索与排序</a> 中的搜索自由度计数</li></ul></div><p class="pre-hint">只是提示，不需要先读完才能往下看。</p></section>
+  <div class="layer-bar" role="group" aria-label="阅读层次"><button type="button" data-layer-filter="" aria-pressed="true">连续阅读</button><button type="button" data-layer-filter="intuition" aria-pressed="false"><span class="layer-dot layer-intuition" aria-hidden="true"></span>只看直观解释</button><button type="button" data-layer-filter="math" aria-pressed="false"><span class="layer-dot layer-math" aria-hidden="true"></span>只看数学与推导</button><button type="button" data-layer-filter="mapping" aria-pressed="false"><span class="layer-dot layer-mapping" aria-hidden="true"></span>只看对应与边界</button></div>
+  <div class="prose" id="prose">
+<section class="node-section" id="sec-1" data-layer="intuition">
+<h2><a class="anchor" href="#sec-1">直觉</a><span class="layer-tag layer-intuition">直观解释</span></h2>
+<p>看一个分子晶体的 CIF，常会看到两个很像、但取向不同的分子。要问的不是“它们看起来一不一样”，而是：</p>
+<p><strong>空间群里有没有一个对称操作，能把其中一个分子的全部原子坐标精确映射到另一个？</strong></p>
+<ul><li>有：不对称单元里只需放一个，另一个由对称操作生成，<span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span>。</li><li>没有：两个都是独立的，必须一起放进不对称单元，<span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span>。</li></ul>
+<p><span class="math" data-tex="Z&#x27;">Z&#x27;</span>（Z-prime）就是不对称单元中化学式单元的个数；对单组分、分子都在一般位置的有机晶体，它常常就是“有几个对称独立的分子”<a class="cite" href="#src-steed-2015-zprime">[Steed &amp; Steed 2015]</a>。<span class="math" data-tex="Z">Z</span> 则是<strong>整个晶胞</strong>里的化学式单元数，两者由空间群的一般位置重数联系起来，不能混用。</p>
+<figure class="fig"><img src="../figs/z-prime-asymmetric-unit.svg" alt="左：分子 B 由 A 经 2₁ 生成，$Z&#x27;=1$。右：A 与 B 无法用空间群操作互推，$Z&#x27;=2$。均为示意。" loading="lazy"><figcaption>左：分子 B 由 A 经 2₁ 生成，<span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span>。右：A 与 B 无法用空间群操作互推，<span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span>。均为示意。</figcaption></figure>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">符号</th><th scope="col">是什么</th><th scope="col">图里对应</th></tr></thead><tbody><tr><td>不对称单元</td><td>用空间群操作铺满晶胞所需的最小独立内容</td><td>需要显式放置的分子集合</td></tr><tr><td><span class="math" data-tex="Z&#x27;">Z&#x27;</span></td><td>不对称单元中的化学式单元数</td><td>左图 1 个实线分子；右图 A 与 B 两个</td></tr><tr><td><span class="math" data-tex="Z">Z</span></td><td>晶胞中的化学式单元数</td><td>由 <span class="math" data-tex="Z&#x27;">Z&#x27;</span> 与一般位置重数决定</td></tr><tr><td><span class="math" data-tex="2_1">2_1</span></td><td>螺旋对称操作（示例）</td><td>左图橙色箭头</td></tr></tbody></table></div>
+</section>
+<section class="node-section" id="sec-2" data-layer="math">
+<h2><a class="anchor" href="#sec-2">定义与关键公式</a><span class="layer-tag layer-math">数学与推导</span></h2>
+<aside class="claim claim-definition" aria-label="定义"><p class="claim-head"><span class="claim-kind">定义</span><span class="claim-title">Z 与 Z′</span></p><p>在晶体学约定下 <a class="cite" href="#src-itc-vol-a">[International Tables A]</a><a class="cite" href="#src-steed-2015-zprime">[Steed &amp; Steed 2015]</a>：</p>
+<ul><li><span class="math" data-tex="Z">Z</span>：一个晶胞中的化学式单元数；</li><li><span class="math" data-tex="Z&#x27;">Z&#x27;</span>：一个不对称单元中的化学式单元数。</li></ul>
+<p>若分子占据一般位置、重数为 <span class="math" data-tex="m">m</span>（该空间群一般等价点的个数），则</p>
+<div class="math-block" tabindex="0" role="math" aria-label="公式"><span class="math" data-display="1" data-tex="Z = m\,Z&#x27;.">Z = m\,Z&#x27;.</span></div>
+<p>例如空间群 <span class="math" data-tex="P2_1">P2_1</span> 的一般位置重数 <span class="math" data-tex="m=2">m=2</span>：若 <span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span>，则 <span class="math" data-tex="Z=2">Z=2</span>；若 <span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span>，则 <span class="math" data-tex="Z=4">Z=4</span>。</p></aside>
+<aside class="claim claim-definition" aria-label="定义"><p class="claim-head"><span class="claim-kind">定义</span><span class="claim-title">对称独立</span></p><p>两个分子（或分子片段）<strong>对称相关</strong>，当且仅当存在该空间群的某个操作 <span class="math" data-tex="g">g</span>，使一个分子的全部原子坐标在实验精度内等于 <span class="math" data-tex="g">g</span> 作用于另一个分子的结果。否则它们对称独立，各自计入 <span class="math" data-tex="Z&#x27;">Z&#x27;</span>。</p></aside>
+<p>取向不同<strong>不足以</strong>推出 <span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span>：螺旋轴、滑移面等可以把一个分子转到另一个取向。构象不同通常支持 <span class="math" data-tex="Z&#x27;&gt;1">Z&#x27;&gt;1</span>，但仍要用对称操作（或可靠的空间群识别）核实，而不是只看视觉差异 <a class="cite" href="#src-steed-2015-zprime">[Steed &amp; Steed 2015]</a>。</p>
+<aside class="claim claim-unverified" aria-label="待核验"><p class="claim-head"><span class="claim-kind">待核验</span><span class="claim-title">待核验</span></p><ul><li>特殊位置（分子坐在对称元素上）时，<span class="math" data-tex="Z&#x27;">Z&#x27;</span> 可以是分数（如 <span class="math" data-tex="1/2">1/2</span>）；本条目正文只处理一般位置的整数 <span class="math" data-tex="Z&#x27;">Z&#x27;</span>。分数 <span class="math" data-tex="Z&#x27;">Z&#x27;</span> 的计数规则按 <a class="cite" href="#src-steed-2015-zprime">[Steed &amp; Steed 2015]</a> 与 <a class="cite" href="#src-itc-vol-a">[International Tables A]</a> 核对后补。</li></ul></aside>
+</section>
+<section class="node-section" id="sec-3" data-layer="mapping">
+<h2><a class="anchor" href="#sec-3">在本研究线里的样子</a><span class="layer-tag layer-mapping">对应与边界</span></h2>
+<ul><li><strong>CSP 搜索维数</strong>：给定空间群后，刚性分子的搜索自由度随 <span class="math" data-tex="Z&#x27;">Z&#x27;</span> 近似线性增加，<span class="math" data-tex="n\approx 6+Z&#x27;(6+n_{\mathrm{tors}})">n\approx 6+Z&#x27;(6+n_{\mathrm{tors}})</span>（晶胞参数另行计数），见 <a class="node-link" href="../nodes/csp-search-ranking.html">晶体结构预测：搜索与排序</a><a class="cite" href="#src-price-2014-csp">[Price 2014]</a>。只搜 <span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span> 时，真实结构若在 <span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span>，会系统性漏掉。</li><li><strong>代价</strong>：同一化学式下，<span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span> 的不对称单元原子数约为 <span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span> 的两倍，后续 DFT、弹性与压电计算的代价也近似加倍。</li><li><strong>压电筛选</strong>：中心对称空间群的 <span class="math" data-tex="Z&#x27;">Z&#x27;</span> 再大也不能压电；非中心对称且 <span class="math" data-tex="Z&#x27;&gt;1">Z&#x27;&gt;1</span> 的结构 freer，分子相对取向本身可以贡献极化与内应变，见 <a class="node-link" href="../nodes/piezoelectric-tensor.html">压电张量</a>、<a class="node-link" href="../nodes/crystal-symmetry.html">晶体对称性与空间群</a>。</li><li><strong>自动识别</strong>：优化后的数值噪声会改变 spglib 等工具给出的空间群与 <span class="math" data-tex="Z&#x27;">Z&#x27;</span>；容差过紧常把 <span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span> 误判成 <span class="math" data-tex="P1">P1</span> 的 <span class="math" data-tex="Z&#x27;=Z">Z&#x27;=Z</span>。</li></ul>
+</section>
+<section class="node-section" id="sec-4" data-layer="mapping">
+<h2><a class="anchor" href="#sec-4">常见坑</a><span class="layer-tag layer-mapping">对应与边界</span></h2>
+<ul><li><strong>把 <span class="math" data-tex="Z">Z</span> 当成 <span class="math" data-tex="Z&#x27;">Z&#x27;</span></strong>：文献或 CIF 里的 <span class="math" data-tex="Z">Z</span> 是整胞计数；CSP 输入要的是不对称单元内容。</li><li><strong>“两个取向不同 ⇒ <span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span>”</strong>：忽略螺旋与滑移等生成关系。</li><li><strong>默认只搜 <span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span></strong>：对目标化学空间没有先验时，这是覆盖性假设，不是物理定律。</li><li><strong>用错误空间群解释 <span class="math" data-tex="Z&#x27;">Z&#x27;</span></strong>：先认错群，再数独立分子，会得到自洽但错误的描述。</li></ul>
+</section>
+<section class="node-section" id="sec-5" data-layer="mapping">
+<h2><a class="anchor" href="#sec-5">检验自己</a><span class="layer-tag layer-mapping">对应与边界</span></h2>
+<aside class="claim claim-question" aria-label="检验问题"><p class="claim-head"><span class="claim-kind">检验问题</span><span class="claim-title">解释</span></p><p>为什么“晶胞里有两个看起来朝向相反的分子”既可能是 <span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span>，也可能是 <span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span>？判定标准是什么？</p></aside>
+<aside class="claim claim-question" aria-label="检验问题"><p class="claim-head"><span class="claim-kind">检验问题</span><span class="claim-title">推导</span></p><p>空间群一般位置重数 <span class="math" data-tex="m=4">m=4</span>。不对称单元放 1 个完整分子且分子在一般位置。写出 <span class="math" data-tex="Z&#x27;">Z&#x27;</span> 与 <span class="math" data-tex="Z">Z</span>。若改为放 2 个对称独立分子，又是多少？</p></aside>
+<aside class="claim claim-question" aria-label="检验问题"><p class="claim-head"><span class="claim-kind">检验问题</span><span class="claim-title">迁移</span></p><p>一套 CSP 预设只采样 <span class="math" data-tex="Z&#x27;=1">Z&#x27;=1</span>。你在实验结构里看到同一分子的两种构象、且空间群识别为非中心对称。下一步应先查什么，才能决定要不要重开 <span class="math" data-tex="Z&#x27;=2">Z&#x27;=2</span> 搜索？</p></aside>
+</section>
+  </div>
+  
+  <p class="related"><span>相关条目</span><a class="node-link" href="../nodes/crystal-symmetry.html">晶体对称性与空间群</a>、<a class="node-link" href="../nodes/csp-search-ranking.html">晶体结构预测：搜索与排序</a></p>
+  <section class="refs" aria-labelledby="refsTitle"><h2 id="refsTitle">参考资料</h2><ol class="src-list"><li id="src-steed-2015-zprime"><p class="src-kind">论文<span class="src-short">Steed &amp; Steed 2015</span></p><p class="src-cit"><a href="https://doi.org/10.1021/cr500564z" rel="noopener" target="_blank">K. M. Steed, J. W. Steed, Packing Problems: High Z′ Crystal Structures and Their Relationship to Cocrystals, Inclusion Compounds, and Polymorphism, Chem. Rev. 115, 2895 (2015)</a></p><p class="src-meta">位置：Z′ 的定义与高 Z′ 结构综述</p><p class="src-note">Z-prime 综述。</p><p class="src-state todo">尚未实际查阅，目前只是拟查阅书目</p></li><li id="src-itc-vol-a"><p class="src-kind">教材<span class="src-short">International Tables A</span></p><p class="src-cit"><a href="https://doi.org/10.1107/97809553602060000114" rel="noopener" target="_blank">International Tables for Crystallography, Volume A: Space-group symmetry, International Union of Crystallography</a></p><p class="src-meta">版本：2016 年在线版（第 6 版）；DOI 指向 2016 年版条目，卷次对应待查阅时确认；位置：空间群、点群与 Wyckoff 位置的表</p><p class="src-state todo">尚未实际查阅，目前只是拟查阅书目</p></li><li id="src-price-2014-csp"><p class="src-kind">论文<span class="src-short">Price 2014</span></p><p class="src-cit"><a href="https://doi.org/10.1039/C3CS60279F" rel="noopener" target="_blank">S. L. Price, Predicting crystal structures of organic compounds, Chem. Soc. Rev. 43, 2098 (2014)</a></p><p class="src-meta">位置：有机分子 CSP 的流程、能量模型与难点</p><p class="src-state todo">尚未实际查阅，目前只是拟查阅书目</p></li></ol></section>
+  <section class="radar-papers hidden" id="radarPapers" aria-labelledby="radarPapersTitle" data-keywords="[&quot;Z-prime&quot;, &quot;asymmetric unit&quot;, &quot;Z&#x27;&quot;, &quot;independent molecules&quot;]"><h2 id="radarPapersTitle">论文雷达里的相关论文</h2><ul></ul><p class="small">按关键词匹配，最近的在前；点开在雷达里阅读。</p></section>
+  <p class="cat-foot"><span>分类</span>晶体与固体 · 概念 · 研究线：结构预测与能量景观 · 状态：草稿</p>
+  
+  <section class="mine" id="mine" aria-labelledby="mineTitle" data-node="z-prime">
+  <div class="mine-head"><h2 id="mineTitle">我的理解</h2><span class="save-state" id="saveState" aria-live="polite">只保存在这台设备</span></div>
+  <label class="field-label" for="myQuestion">我还没想通的地方</label>
+  <textarea id="myQuestion" rows="3" placeholder="写下读到这里的疑问，首页会列出未解决的疑问…"></textarea>
+  <label class="field-label" for="myNote">我的笔记</label>
+  <textarea id="myNote" rows="4" placeholder="用自己的话复述，或记下推导中卡住的一步…"></textarea>
+  <fieldset class="dims"><legend>自评（读过不等于掌握，按需填写）</legend><div class="dim"><label for="dim-explain">能解释核心概念</label><select id="dim-explain" data-dim="explain"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="explain" aria-label="能解释核心概念：我的说明" placeholder="说明（可选）…"></div><div class="dim"><label for="dim-derive">能重建关键推导</label><select id="dim-derive" data-dim="derive"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="derive" aria-label="能重建关键推导：我的说明" placeholder="说明（可选）…"></div><div class="dim"><label for="dim-limits">理解成立条件和局限</label><select id="dim-limits" data-dim="limits"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="limits" aria-label="理解成立条件和局限：我的说明" placeholder="说明（可选）…"></div><div class="dim"><label for="dim-connect">能与其他节点正确联系</label><select id="dim-connect" data-dim="connect"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="connect" aria-label="能与其他节点正确联系：我的说明" placeholder="说明（可选）…"></div><div class="dim"><label for="dim-apply">能应用于新问题</label><select id="dim-apply" data-dim="apply"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="apply" aria-label="能应用于新问题：我的说明" placeholder="说明（可选）…"></div></fieldset>
+  <label class="check"><input type="checkbox" id="resolved"> 疑问已解决</label>
+</section>
+</article>
+<details class="rail rail-right" data-rail open><summary>关联与核验</summary><div class="rail-block"><h2 class="rail-label">关联</h2><ul class="rel-list"><li class="rel rel-foundation"><p class="rel-head"><span class="rel-tag">推导基础</span><span class="status status-draft">草稿</span></p><p class="rel-sentence"><a class="node-link" href="../nodes/crystal-symmetry.html">晶体对称性与空间群</a> 是 <strong class="self">本节点</strong> 某一层推导的基础</p><p class="rel-expl">Z′ 的判定建立在空间群操作能否映射分子坐标之上；没有对称操作的语言就无法区分 Z′=1 与 Z′=2。</p><p class="rel-cond"><span>成立条件</span>无额外条件</p><p class="rel-src">依据：<a href="#src-steed-2015-zprime">Steed &amp; Steed 2015</a>、<a href="#src-itc-vol-a">International Tables A</a></p></li><li class="rel rel-foundation"><p class="rel-head"><span class="rel-tag">推导基础</span><span class="status status-draft">草稿</span></p><p class="rel-sentence"><strong class="self">本节点</strong> 是 <a class="node-link" href="../nodes/csp-search-ranking.html">晶体结构预测：搜索与排序</a> 某一层推导的基础</p><p class="rel-expl">CSP 在给定空间群下的搜索维数随 Z′ 增加；Z′ 范围选错会导致搜索系统性不完备。</p><p class="rel-cond"><span>成立条件</span>讨论分子晶体、按空间群采样的搜索时</p><p class="rel-src">依据：<a href="#src-price-2014-csp">Price 2014</a></p></li></ul></div><div class="rail-block"><h2 class="rail-label">核验与修订</h2><p class="empty">暂无核验记录。</p><p class="rev-label">修订记录</p><ul class="changelog"><li><span>v0.1</span><span>2026-12-03</span>初稿：Z 与 Z′ 定义、对称映射判定、对 CSP 自由度的含义与常见坑；配图 1 张</li></ul></div><div class="rail-block"><h2 class="rail-label">发现问题</h2><p class="small">在 GitHub 上公开提交纠错，会附上节点编号和版本，不含你的笔记。</p><a class="btn" href="https://github.com/jsdwxdzy-lab/research-radar/issues/new?title=%5B%E7%90%86%E8%AE%BA%E5%9C%B0%E5%9B%BE%E7%BA%A0%E9%94%99%5D%20%E4%B8%8D%E5%AF%B9%E7%A7%B0%E5%8D%95%E5%85%83%E4%B8%8E%20Z%E2%80%B2%EF%BC%88z-prime%20v0.1%EF%BC%89&amp;body=%E8%8A%82%E7%82%B9%EF%BC%9Az-prime%0A%E7%89%88%E6%9C%AC%EF%BC%9Av0.1%0A%0A%E5%93%AA%E4%B8%80%E5%A4%84%E6%9C%89%E9%97%AE%E9%A2%98%EF%BC%88%E5%B0%8F%E8%8A%82%E6%88%96%E5%8E%9F%E5%8F%A5%EF%BC%89%EF%BC%9A%0A%0A%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E9%97%AE%E9%A2%98%E3%80%81%E4%BE%9D%E6%8D%AE%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9A%0A%0A%E5%BB%BA%E8%AE%AE%E6%80%8E%E4%B9%88%E6%94%B9%EF%BC%9A%0A" rel="noopener" target="_blank">提交纠错</a></div></details>
+<button type="button" class="rail-toggle" data-action="toggle-rails" aria-pressed="false">收起侧栏</button>
+</div>
+<footer class="foot">
+  <p>草稿与候选内容未经核验，只是整理中的思路。正式结论以“已核验”节点及其核验范围为准。</p>
+  <p>你的疑问、笔记和自评只保存在这台设备的浏览器里，不会上传。<button type="button" class="link-btn" data-action="export">导出备份</button><button type="button" class="link-btn" data-action="import">从备份恢复</button></p>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

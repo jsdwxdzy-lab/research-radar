@@ -37,8 +37,73 @@
       "type": "computes",
       "explanation": "两种方法都是计算力常数、玻恩有效电荷、内应变等二阶导数的数值途径。",
       "condition": "线性响应范围内，且两者各自的数值参数（有限差分步长、微扰自洽阈值）已收敛",
-      "sources": ["baroni-2001-dfpt"],
+      "sources": [
+        "baroni-2001-dfpt"
+      ],
       "status": "candidate"
+    },
+    {
+      "id": "numopt-generalizes-bo",
+      "from": "numerical-optimization",
+      "to": "bayesian-optimization",
+      "type": "generalizes",
+      "explanation": "贝叶斯优化是昂贵黑箱设定下的一类全局优化策略，仍属于数值优化，但用概率代理和采集函数代替逐步梯度迭代。",
+      "condition": "目标评估昂贵、可并行次数有限，且可用核或嵌入刻画候选相似性时",
+      "sources": [
+        "shahriari-2016-bo"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "symmetry-foundation-zprime",
+      "from": "crystal-symmetry",
+      "to": "z-prime",
+      "type": "foundation",
+      "explanation": "Z′ 的判定建立在空间群操作能否映射分子坐标之上；没有对称操作的语言就无法区分 Z′=1 与 Z′=2。",
+      "condition": "无额外条件",
+      "sources": [
+        "steed-2015-zprime",
+        "itc-vol-a"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "zprime-foundation-csp",
+      "from": "z-prime",
+      "to": "csp-search-ranking",
+      "type": "foundation",
+      "explanation": "CSP 在给定空间群下的搜索维数随 Z′ 增加；Z′ 范围选错会导致搜索系统性不完备。",
+      "condition": "讨论分子晶体、按空间群采样的搜索时",
+      "sources": [
+        "price-2014-csp"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "cluster-contrasts-piezo-tensor",
+      "from": "cluster-vs-periodic-piezoelectricity",
+      "to": "piezoelectric-tensor",
+      "type": "contrasts",
+      "explanation": "有限团簇机电系数与周期晶体的 e、d 张量是不同对象：前者基于分子偶极与局部形变，后者基于宏观极化对晶胞应变的导数。",
+      "condition": "比较团簇筛选指标与单晶压电张量，或讨论氢键局部机制是否可外推到晶体时",
+      "sources": [
+        "werling-2014-piezo-hbond",
+        "wu-2005-strain"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "berry-explains-periodic-piezo",
+      "from": "berry-phase-polarization",
+      "to": "cluster-vs-periodic-piezoelectricity",
+      "type": "explains",
+      "explanation": "周期体系的宏观极化由 Berry 相定义，说明为什么不能把有限团簇偶极密度直接当作晶体压电计算的起点。",
+      "condition": "讨论周期边界下的极化与压电，而非有限体系偶极时",
+      "sources": [
+        "king-smith-1993-polarization",
+        "resta-2007-polarization"
+      ],
+      "status": "draft"
     }
   ]
 }
