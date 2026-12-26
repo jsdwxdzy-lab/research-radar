@@ -779,6 +779,24 @@
       "doi": "10.1103/PhysRevB.71.205214",
       "locator": "各向异性准简谐计算的实例",
       "consulted": []
+    },
+    {
+      "id": "damjanovic-1998-ferroelectric",
+      "short": "Damjanovic 1998",
+      "kind": "paper",
+      "citation": "D. Damjanovic, Ferroelectric, dielectric and piezoelectric properties of ferroelectric thin films and ceramics, Rep. Prog. Phys. 61, 1267 (1998)",
+      "doi": "10.1088/0034-4885/61/9/002",
+      "locator": "压电与介电的本征与外禀贡献；频率与畴壁运动",
+      "consulted": []
+    },
+    {
+      "id": "stewart-2014-berlincourt",
+      "short": "Stewart & Cain 2014",
+      "kind": "paper",
+      "citation": "M. Stewart, M. G. Cain, Direct Piezoelectric Measurement: The Berlincourt Method, in Characterisation of Ferroelectric Bulk Materials and Thin Films, Springer (2014)",
+      "doi": "10.1007/978-1-4020-9311-1_3",
+      "locator": "Berlincourt 准静态直接压电测量的原理与几何因子",
+      "consulted": []
     }
   ]
 }
