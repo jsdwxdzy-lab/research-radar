@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a2130" media="(prefers-color-scheme: dark)">
+<title>配位场分裂与高低自旋 · 理论地图 · 科研雷达</title>
+<meta name="description" content="八面体等配位场怎样把 d 轨道劈裂，劈裂能与成对能怎样决定高自旋或低自旋，以及这件事为什么会改键长、磁矩和能量排序。">
+<link rel="stylesheet" href="../assets/theory.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
+<script defer src="../assets/search-index.js"></script>
+<script defer src="../assets/theory.js"></script>
+</head>
+<body data-page="node" data-prefix="../" data-node="ligand-field-spin-states" data-node-title="配位场分裂与高低自旋" data-status="draft">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+  <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">理论地图</span><span class="brand-sub">科研雷达</span></span></a>
+  <div class="search" role="search">
+    <label class="visually-hidden" for="theorySearch">搜索节点</label>
+    <input id="theorySearch" type="search" placeholder="搜索概念、方法或问题…" autocomplete="off" aria-controls="searchResults" aria-expanded="false" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <ul id="searchResults" class="search-results" role="listbox" aria-label="搜索结果" hidden></ul>
+  </div>
+  <nav class="top-nav" aria-label="站点">
+    <a href="../tree.html">知识树</a>
+    <a href="../guide.html">内容规则</a>
+    <a href="../../index.html">论文雷达</a>
+    <button class="icon-btn" type="button" data-action="theme" aria-label="切换深浅色" title="切换深浅色">◐</button>
+  </nav>
+</header>
+<div class="reader-shell" id="main">
+<details class="rail rail-left" data-rail open><summary>位置、路径与目录</summary><div class="rail-block"><p class="rail-label">在知识树中的位置</p><ol class="tree-trail"><li><a href="../tree.html#t-quantum">量子力学</a></li><li aria-current="page">配位场分裂与高低自旋</li></ol><a class="small" href="../tree.html#t-ligand-field-spin-states">在整棵树里看</a></div><div class="rail-block"><p class="rail-label">本页目录</p><ol class="toc"><li><a href="#sec-1">直觉</a><span class="layer-dot layer-intuition" title="直观解释"></span></li><li><a href="#sec-2">定义与公式</a><span class="layer-dot layer-math" title="数学与推导"></span></li><li><a href="#sec-3">在本研究线里的样子</a><span class="layer-dot layer-mapping" title="对应与边界"></span></li><li><a href="#sec-4">常见坑</a><span class="layer-dot layer-mapping" title="对应与边界"></span></li><li><a href="#sec-5">检验自己</a><span class="layer-dot layer-mapping" title="对应与边界"></span></li></ol></div><p class="resume hidden" id="resume"></p></details>
+<article class="node" aria-labelledby="nodeTitle">
+  <nav class="crumbs" aria-label="当前位置"><a href="../index.html">理论地图</a><span aria-hidden="true">/</span><a href="../tree.html#t-quantum">量子力学</a></nav>
+  <h1 id="nodeTitle">配位场分裂与高低自旋</h1>
+  <p class="node-meta"><span class="type">概念节点</span><span>领域：<a href="../tree.html#t-quantum">量子力学</a></span><span class="rlines">研究线：<a class="rline" href="../tree.html?line=mlip">机器学习势</a></span><span>v0.1 · 2026-12-15</span></p>
+  <div class="banner banner-draft" role="note"><strong>草稿</strong>已有正文，但来源和推导还没有核查完，不能当作定论。</div>
+  <p class="purpose">八面体等配位场怎样把 d 轨道劈裂，劈裂能与成对能怎样决定高自旋或低自旋，以及这件事为什么会改键长、磁矩和能量排序。</p>
+  <section class="prereq" aria-label="已有认识与必要先修"><div><p class="pre-label">直观阅读需要</p><ul><li>d 轨道的角度形状</li><li>泡利不相容与洪特规则</li></ul></div><div><p class="pre-label">完整推导还需要</p><ul><li><a class="node-link" href="../nodes/kohn-sham-dft.html">Kohn–Sham 密度泛函理论</a>：开壳层与自旋极化</li><li>多电子项符与 Racah 参数（阅读 Tanabe–Sugano 图时）</li></ul></div><p class="pre-hint">只是提示，不需要先读完才能往下看。</p></section>
+  <div class="layer-bar" role="group" aria-label="阅读层次"><button type="button" data-layer-filter="" aria-pressed="true">连续阅读</button><button type="button" data-layer-filter="intuition" aria-pressed="false"><span class="layer-dot layer-intuition" aria-hidden="true"></span>只看直观解释</button><button type="button" data-layer-filter="math" aria-pressed="false"><span class="layer-dot layer-math" aria-hidden="true"></span>只看数学与推导</button><button type="button" data-layer-filter="mapping" aria-pressed="false"><span class="layer-dot layer-mapping" aria-hidden="true"></span>只看对应与边界</button></div>
+  <div class="prose" id="prose">
+<section class="node-section" id="sec-1" data-layer="intuition">
+<h2><a class="anchor" href="#sec-1">直觉</a><span class="layer-tag layer-intuition">直观解释</span></h2>
+<p>过渡金属离子若孤立存在，<span class="math" data-tex="d">d</span> 的五条轨道能量相同（忽略自旋–轨道等更细的效应）。一旦被配体围住，电子云与配体的排斥（以及成键）不再各向同性：<strong>有的轨道正对配体、能量升高，有的插在配体缝隙里、相对较低</strong>。八面体场里，这两组就是 <span class="math" data-tex="e_g">e_g</span>（升高）与 <span class="math" data-tex="t_{2g}">t_{2g}</span>（降低），间隔记作 <span class="math" data-tex="\Delta_o">\Delta_o</span>（或 <span class="math" data-tex="10Dq">10Dq</span>）。</p>
+<p>往这些轨道里填电子时，有两种互相打架的倾向：</p>
+<ol><li><strong>分占不同轨道、自旋平行</strong>（洪特规则），避免同轨道成对；</li><li><strong>尽量待在低的 <span class="math" data-tex="t_{2g}">t_{2g}</span> 里</strong>，即使需要自旋反平行成对。</li></ol>
+<p>成对要付出成对能 <span class="math" data-tex="P">P</span>。于是出现简单判据：<span class="math" data-tex="\Delta_o &lt; P">\Delta_o &lt; P</span> 时倾向<strong>高自旋</strong> (high-spin)，<span class="math" data-tex="\Delta_o &gt; P">\Delta_o &gt; P</span> 时倾向<strong>低自旋</strong> (low-spin)。同一金属、同一 <span class="math" data-tex="d">d</span> 电子数，只因配体场强弱不同，就可以是两种磁态；两者能量接近时还能发生<strong>自旋交叉</strong> (spin crossover) <a class="cite" href="#src-gutlich-2000-sc">[Gütlich et al. 2000]</a>。</p>
+<p>这对结构和能量很要紧：高自旋通常金属–配体键更长、体积更大；低自旋更紧。算势能面或训练机器学习势时，若默认了一种自旋多重度，等于只在一个电子态分支上拟合。</p>
+<figure class="fig"><img src="../figs/ligand-field-octahedral.svg" alt="左（示意）：弱场八面体，$d^6$ 高自旋。右（示意）：强场八面体，$d^6$ 低自旋。箭头表示占据，不是实验光谱强度。" loading="lazy"><figcaption>左（示意）：弱场八面体，<span class="math" data-tex="d^6">d^6</span> 高自旋。右（示意）：强场八面体，<span class="math" data-tex="d^6">d^6</span> 低自旋。箭头表示占据，不是实验光谱强度。</figcaption></figure>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">符号</th><th scope="col">是什么</th><th scope="col">图里对应</th></tr></thead><tbody><tr><td><span class="math" data-tex="e_g">e_g</span></td><td>指向配体的一对 <span class="math" data-tex="d">d</span> 轨道</td><td>上方橙线</td></tr><tr><td><span class="math" data-tex="t_{2g}">t_{2g}</span></td><td>插在配体之间的三重 <span class="math" data-tex="d">d</span> 轨道</td><td>下方蓝线</td></tr><tr><td><span class="math" data-tex="\Delta_o">\Delta_o</span></td><td>八面体劈裂能</td><td>绿箭头间隔</td></tr><tr><td><span class="math" data-tex="P">P</span></td><td>成对能（把两个电子放进同一轨道的额外代价）</td><td>与 <span class="math" data-tex="\Delta_o">\Delta_o</span> 比较的判据</td></tr></tbody></table></div>
+</section>
+<section class="node-section" id="sec-2" data-layer="math">
+<h2><a class="anchor" href="#sec-2">定义与公式</a><span class="layer-tag layer-math">数学与推导</span></h2>
+<aside class="claim claim-definition" aria-label="定义"><p class="claim-head"><span class="claim-kind">定义</span><span class="claim-title">八面体晶体场劈裂</span></p><p>在八面体点电荷晶体场的最低阶图像中，自由离子的 <span class="math" data-tex="d">d</span> 五重态劈裂为</p>
+<div class="math-block" tabindex="0" role="math" aria-label="公式"><span class="math" data-display="1" data-tex="e_g\quad\text{（二重，升高）},\qquad t_{2g}\quad\text{（三重，降低）}">e_g\quad\text{（二重，升高）},\qquad t_{2g}\quad\text{（三重，降低）}</span></div>
+<p>重心保持不变时，<span class="math" data-tex="e_g">e_g</span> 相对重心升高 <span class="math" data-tex="(2/5)\Delta_o">(2/5)\Delta_o</span>，<span class="math" data-tex="t_{2g}">t_{2g}</span> 降低 <span class="math" data-tex="(3/5)\Delta_o">(3/5)\Delta_o</span>。真正的配位场理论还包含共价与多重态结构；光谱项随 <span class="math" data-tex="\Delta_o">\Delta_o</span> 的演化由 Tanabe–Sugano 图系统给出 <a class="cite" href="#src-tanabe-1954-spectra">[Tanabe &amp; Sugano 1954]</a>。</p></aside>
+<aside class="claim claim-definition" aria-label="定义"><p class="claim-head"><span class="claim-kind">定义</span><span class="claim-title">高自旋与低自旋（<span class="math" data-tex="d^4">d^4</span>–<span class="math" data-tex="d^7">d^7</span> 八面体）</span></p><p>对 <span class="math" data-tex="d^4">d^4</span> 到 <span class="math" data-tex="d^7">d^7</span> 的八面体配合物，弱场（<span class="math" data-tex="\Delta_o &lt; P">\Delta_o &lt; P</span>）给出高自旋组态，强场（<span class="math" data-tex="\Delta_o &gt; P">\Delta_o &gt; P</span>）给出低自旋组态。<span class="math" data-tex="d^3">d^3</span>、<span class="math" data-tex="d^8">d^8</span> 等在八面体场中通常没有这两种互竞的填充方式（在同一简单图像下）。</p></aside>
+<aside class="claim claim-definition" aria-label="定义"><p class="claim-head"><span class="claim-kind">定义</span><span class="claim-title">自旋交叉</span></p><p>当高自旋与低自旋焓差与熵差接近可补偿时，温度、压力或光照可驱动自旋态转换；铁(II) 的 <span class="math" data-tex="d^6">d^6</span> 体系是教科书与综述中最常见的例子 <a class="cite" href="#src-gutlich-2000-sc">[Gütlich et al. 2000]</a>。</p></aside>
+<aside class="claim claim-approximation" aria-label="近似"><p class="claim-head"><span class="claim-kind">近似</span><span class="claim-title">晶体场图像的边界</span></p><p>点电荷晶体场只是入门图像。光谱化学序列、 nephelauxetic 效应和金属–配体共价都会改写有效的 <span class="math" data-tex="\Delta">\Delta</span> 与 <span class="math" data-tex="P">P</span>。定量比较两种自旋态的能量，最终仍要回到电子结构方法（杂化泛函、DFT+U、多参考等），而不是只读 <span class="math" data-tex="\Delta_o">\Delta_o</span> 表。</p></aside>
+</section>
+<section class="node-section" id="sec-3" data-layer="mapping">
+<h2><a class="anchor" href="#sec-3">在本研究线里的样子</a><span class="layer-tag layer-mapping">对应与边界</span></h2>
+<ul><li><strong>开壳层框架与分子晶体中的过渡金属</strong>：同一组成下，高/低自旋会改键长、晶胞体积和相对能量；比较“哪个排布更稳”之前，先要固定或系统扫描自旋假设。</li><li><strong>机器学习势的标签</strong>：多数局域势学习的是某一自旋多重度下的能量与力。没有显式自旋通道时，模型<strong>不能</strong>在推理阶段“自己选出”另一种自旋态；换自旋等于换了一张势能面。</li><li><strong>与自相互作用误差的交叠</strong>：半局域泛函常压低自旋分裂、偏向某一自旋；这是泛函误差，不是配位场定义变了（见 <a class="node-link" href="../nodes/xc-functionals.html">交换关联泛函</a>、<a class="node-link" href="../nodes/kohn-sham-dft.html">Kohn–Sham 密度泛函理论</a>）。</li></ul>
+</section>
+<section class="node-section" id="sec-4" data-layer="mapping">
+<h2><a class="anchor" href="#sec-4">常见坑</a><span class="layer-tag layer-mapping">对应与边界</span></h2>
+<ul><li><strong>把形式氧化态直接当成光谱学价态/磁态</strong>：氧化态是电子计数约定；高/低自旋还要看配位场与测量（磁化率、谱学）。</li><li><strong>只比较不同自旋的总能绝对值</strong>：不同多重度、不同泛函设置下的总能差，必须在同一方法内解释。</li><li><strong>用气相手性或溶液标准电势推断固体中的自旋与价态比例</strong>：配位环境与晶格约束会改相对稳定性。</li><li><strong>在势函数优化中途偷偷改磁矩初猜</strong>：若没有自洽决定自旋态的机制，结果不可复现，也难以和训练集一致。</li></ul>
+</section>
+<section class="node-section" id="sec-5" data-layer="mapping">
+<h2><a class="anchor" href="#sec-5">检验自己</a><span class="layer-tag layer-mapping">对应与边界</span></h2>
+<aside class="claim claim-question" aria-label="检验问题"><p class="claim-head"><span class="claim-kind">检验问题</span><span class="claim-title">解释</span></p><p>为什么 <span class="math" data-tex="d^6">d^6</span> 八面体可以有高自旋和低自旋两种填充，而同样图像下 <span class="math" data-tex="d^3">d^3</span> 通常没有？</p></aside>
+<aside class="claim claim-question" aria-label="检验问题"><p class="claim-head"><span class="claim-kind">检验问题</span><span class="claim-title">推导</span></p><p>在重心不变的八面体劈裂下，写出一个 <span class="math" data-tex="t_{2g}^6">t_{2g}^6</span> 低自旋组态相对自由离子重心的晶体场稳定化能（只用 <span class="math" data-tex="\Delta_o">\Delta_o</span>）。</p></aside>
+<aside class="claim claim-question" aria-label="检验问题"><p class="claim-head"><span class="claim-kind">检验问题</span><span class="claim-title">迁移</span></p><p>你的机器学习势在训练时从未见过某金属的低自旋局域环境。用它去比较“全高自旋”与“混合自旋”排布的能量差，主要风险是什么？</p></aside>
+</section>
+  </div>
+  
+  <p class="related"><span>相关条目</span><a class="node-link" href="../nodes/mlip-basics.html">机器学习势</a></p>
+  <section class="refs" aria-labelledby="refsTitle"><h2 id="refsTitle">参考资料</h2><ol class="src-list"><li id="src-tanabe-1954-spectra"><p class="src-kind">论文<span class="src-short">Tanabe &amp; Sugano 1954</span></p><p class="src-cit"><a href="https://doi.org/10.1143/JPSJ.9.753" rel="noopener" target="_blank">Y. Tanabe, S. Sugano, On the Absorption Spectra of Complex Ions. I, J. Phys. Soc. Jpn. 9, 753–766 (1954)</a></p><p class="src-meta">位置：配位场下 d^n 光谱项随劈裂的演化</p><p class="src-state todo">尚未实际查阅，目前只是拟查阅书目</p></li><li id="src-gutlich-2000-sc"><p class="src-kind">论文<span class="src-short">Gütlich et al. 2000</span></p><p class="src-cit"><a href="https://doi.org/10.1039/b003504l" rel="noopener" target="_blank">P. Gütlich, Y. Garcia, H. A. Goodwin, Spin crossover phenomena in Fe(II) complexes, Chem. Soc. Rev. 29, 419–427 (2000)</a></p><p class="src-meta">位置：高低自旋与自旋交叉的综述性讨论</p><p class="src-state todo">尚未实际查阅，目前只是拟查阅书目</p></li></ol></section>
+  <section class="radar-papers hidden" id="radarPapers" aria-labelledby="radarPapersTitle" data-keywords="[&quot;ligand field theory&quot;, &quot;crystal field splitting&quot;, &quot;high-spin&quot;, &quot;low-spin&quot;, &quot;spin crossover&quot;]"><h2 id="radarPapersTitle">论文雷达里的相关论文</h2><ul></ul><p class="small">按关键词匹配，最近的在前；点开在雷达里阅读。</p></section>
+  <p class="cat-foot"><span>分类</span>量子力学 · 概念 · 研究线：机器学习势 · 状态：草稿</p>
+  
+  <section class="mine" id="mine" aria-labelledby="mineTitle" data-node="ligand-field-spin-states">
+  <div class="mine-head"><h2 id="mineTitle">我的理解</h2><span class="save-state" id="saveState" aria-live="polite">只保存在这台设备</span></div>
+  <label class="field-label" for="myQuestion">我还没想通的地方</label>
+  <textarea id="myQuestion" rows="3" placeholder="写下读到这里的疑问，首页会列出未解决的疑问…"></textarea>
+  <label class="field-label" for="myNote">我的笔记</label>
+  <textarea id="myNote" rows="4" placeholder="用自己的话复述，或记下推导中卡住的一步…"></textarea>
+  <fieldset class="dims"><legend>自评（读过不等于掌握，按需填写）</legend><div class="dim"><label for="dim-explain">能解释核心概念</label><select id="dim-explain" data-dim="explain"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="explain" aria-label="能解释核心概念：我的说明" placeholder="说明（可选）…"></div><div class="dim"><label for="dim-derive">能重建关键推导</label><select id="dim-derive" data-dim="derive"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="derive" aria-label="能重建关键推导：我的说明" placeholder="说明（可选）…"></div><div class="dim"><label for="dim-limits">理解成立条件和局限</label><select id="dim-limits" data-dim="limits"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="limits" aria-label="理解成立条件和局限：我的说明" placeholder="说明（可选）…"></div><div class="dim"><label for="dim-connect">能与其他节点正确联系</label><select id="dim-connect" data-dim="connect"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="connect" aria-label="能与其他节点正确联系：我的说明" placeholder="说明（可选）…"></div><div class="dim"><label for="dim-apply">能应用于新问题</label><select id="dim-apply" data-dim="apply"><option value="">未评估</option><option value="learning">正在理解</option><option value="confident">已有把握</option><option value="review">需要复习</option></select><input type="text" data-dim-note="apply" aria-label="能应用于新问题：我的说明" placeholder="说明（可选）…"></div></fieldset>
+  <label class="check"><input type="checkbox" id="resolved"> 疑问已解决</label>
+</section>
+</article>
+<details class="rail rail-right" data-rail open><summary>关联与核验</summary><div class="rail-block"><h2 class="rail-label">关联</h2><ul class="rel-list"><li class="rel rel-explains"><p class="rel-head"><span class="rel-tag">用于解释</span><span class="status status-draft">草稿</span></p><p class="rel-sentence"><strong class="self">本节点</strong> 用于解释 <a class="node-link" href="../nodes/mlip-basics.html">机器学习势</a></p><p class="rel-expl">配位场决定的高低自旋对应不同的势能面分支；多数局域机器学习势在固定自旋标签上训练，因此不能在推理时自动切换自旋态。</p><p class="rel-cond"><span>成立条件</span>势函数未显式包含自旋/磁矩自由度，或训练集只覆盖单一自旋多重度</p><p class="rel-src">依据：<a href="#src-gutlich-2000-sc">Gütlich et al. 2000</a></p></li></ul></div><div class="rail-block"><h2 class="rail-label">核验与修订</h2><p class="empty">暂无核验记录。</p><p class="rev-label">修订记录</p><ul class="changelog"><li><span>v0.1</span><span>2026-12-15</span>初稿：八面体劈裂、高低自旋判据、与光谱/自旋交叉的联系、对势能面与机器学习势标签的含义、常见坑；配图 1 张</li></ul></div><div class="rail-block"><h2 class="rail-label">发现问题</h2><p class="small">在 GitHub 上公开提交纠错，会附上节点编号和版本，不含你的笔记。</p><a class="btn" href="https://github.com/jsdwxdzy-lab/research-radar/issues/new?title=%5B%E7%90%86%E8%AE%BA%E5%9C%B0%E5%9B%BE%E7%BA%A0%E9%94%99%5D%20%E9%85%8D%E4%BD%8D%E5%9C%BA%E5%88%86%E8%A3%82%E4%B8%8E%E9%AB%98%E4%BD%8E%E8%87%AA%E6%97%8B%EF%BC%88ligand-field-spin-states%20v0.1%EF%BC%89&amp;body=%E8%8A%82%E7%82%B9%EF%BC%9Aligand-field-spin-states%0A%E7%89%88%E6%9C%AC%EF%BC%9Av0.1%0A%0A%E5%93%AA%E4%B8%80%E5%A4%84%E6%9C%89%E9%97%AE%E9%A2%98%EF%BC%88%E5%B0%8F%E8%8A%82%E6%88%96%E5%8E%9F%E5%8F%A5%EF%BC%89%EF%BC%9A%0A%0A%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E9%97%AE%E9%A2%98%E3%80%81%E4%BE%9D%E6%8D%AE%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9A%0A%0A%E5%BB%BA%E8%AE%AE%E6%80%8E%E4%B9%88%E6%94%B9%EF%BC%9A%0A" rel="noopener" target="_blank">提交纠错</a></div></details>
+<button type="button" class="rail-toggle" data-action="toggle-rails" aria-pressed="false">收起侧栏</button>
+</div>
+<footer class="foot">
+  <p>草稿与候选内容未经核验，只是整理中的思路。正式结论以“已核验”节点及其核验范围为准。</p>
+  <p>你的疑问、笔记和自评只保存在这台设备的浏览器里，不会上传。<button type="button" class="link-btn" data-action="export">导出备份</button><button type="button" class="link-btn" data-action="import">从备份恢复</button></p>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

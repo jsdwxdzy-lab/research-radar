@@ -37,8 +37,47 @@
       "type": "computes",
       "explanation": "两种方法都是计算力常数、玻恩有效电荷、内应变等二阶导数的数值途径。",
       "condition": "线性响应范围内，且两者各自的数值参数（有限差分步长、微扰自洽阈值）已收敛",
-      "sources": ["baroni-2001-dfpt"],
+      "sources": [
+        "baroni-2001-dfpt"
+      ],
       "status": "candidate"
+    },
+    {
+      "id": "ising-specializes-ensembles",
+      "from": "ising-model",
+      "to": "ensembles",
+      "type": "special-case",
+      "explanation": "伊辛模型是正则系综在离散二值自由度、近邻相互作用下的具体可解/可抽样例子，用来把配分函数和相变从定义落到计算。",
+      "condition": "经典伊辛（无量子隧穿）；讨论的是格点自旋组态的配分函数，不含连续坐标振动",
+      "sources": [
+        "ising-1925",
+        "onsager-1944"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ligand-field-explains-mlip-spin",
+      "from": "ligand-field-spin-states",
+      "to": "mlip-basics",
+      "type": "explains",
+      "explanation": "配位场决定的高低自旋对应不同的势能面分支；多数局域机器学习势在固定自旋标签上训练，因此不能在推理时自动切换自旋态。",
+      "condition": "势函数未显式包含自旋/磁矩自由度，或训练集只覆盖单一自旋多重度",
+      "sources": [
+        "gutlich-2000-sc"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "occupancy-computes-from-reciprocal",
+      "from": "reciprocal-space",
+      "to": "site-occupancy-diffraction",
+      "type": "foundation",
+      "explanation": "Bragg 角与指标由倒易点阵决定；占位率只进入结构因子振幅，从而在固定晶胞下改强度不改峰位。",
+      "condition": "运动学衍射；晶胞与空间群固定",
+      "sources": [
+        "dinnebier-2008-powder"
+      ],
+      "status": "draft"
     }
   ]
 }
