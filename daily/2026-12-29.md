@@ -1,24 +1,54 @@
 # 科研雷达 · 2026-12-29（周二）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 10:08 · 抓取窗口 12-27 18:08 → 现在 · 候选 697 → 本轮入库 41 → 今日累计 **1**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 11:37 · 抓取窗口 12-27 19:37 → 现在 · 候选 693 → 本轮入库 35 → 今日累计 **7**（本次 +6） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：Learning compact equivariant Hamiltonians for large-scale electronic structure across the…（2.7）
-- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（17 篇）
-- **构成**：机器学习势与通用势函数（MLIP / UMA） 1
+- **最高相关度**：Hypergraph-guided Complex Structure Enhancement for Accurate 3D Molecule Generation（10.1）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（18 篇）
+- **构成**：化学相关生成模型（分子、材料与反应） 4 · 机器学习势与通用势函数（MLIP / UMA） 2 · 生成模型相关数学 1
 
 ## 今日最值得看
 
-1. **[Learning compact equivariant Hamiltonians for large-scale electronic structure across the magnetic symmetry hierarchy](https://arxiv.org/abs/2612.41862)**
-   `MLIP` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.41862)
-   <sub>命中：density functional theory、equivariant</sub>
-   > Large-scale magnetic electronic-structure calculations require accurate, efficient first-principles Hamiltonian representations. Neural Hamiltonians constrained only by joint spin--lattice rotations do not guarantee independent spin-rotation equivariance without spin--orbit coupling (SOC), while multi-zeta bases yield…
+1. **[Hypergraph-guided Complex Structure Enhancement for Accurate 3D Molecule Generation](https://arxiv.org/abs/2612.42142)**
+   `生成模型` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.42142)
+   <sub>命中：molecular generation、molecule generation、generative models、de novo</sub>
+   > Recent advances in generative models have enabled the de novo generation of 3D molecules, offering new opportunities for drug discovery. Despite substantial progress with flow- and diffusion-based methods, accurately generating chemically valid molecules with complex structural patterns remains challenging.
+
+2. **[FieldForge-2: Conditional Crystal Flows Are Multi-Task Materials Designers](https://arxiv.org/abs/2612.42133)**
+   `生成模型` `CSP` `生成设计` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.42133)
+   <sub>命中：generative models、rectified flow、inverse design、de novo、crystal structure prediction (csp) 等 7 个</sub>
+   > Deep generative models show growing promise in inorganic crystal design, yet remain divided into separate specialists for isolated tasks. We present FieldForge-2, a conditional rectified-flow generator that consolidates multi-property inverse design, crystal structure prediction (CSP), and de novo generation (DNG) in o…
+
+3. **[Magnetic Interatomic Potentials with Equivariant Cartesian Tensor Networks](https://arxiv.org/abs/2612.42249)**
+   `MLIP` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.42249)
+   <sub>命中：machine learning interatomic potential、interatomic potential、equivariant</sub>
+   > The properties of magnetic materials are intimately linked to the interplay between atomic structure and magnetic order. Capturing this interplay in atomistic simulations remains challenging owing to the complexity of magnetic interactions and their dependence on the local atomic environment.
+
+4. **[Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery](https://arxiv.org/abs/2612.41922)**
+   `生成模型` `生成设计` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.41922)
+   <sub>命中：generative models、generative model</sub>
+   > Crystalline materials underpin technological advances in numerous fields, yet discovering candidates that simultaneously satisfy multiple desired properties remains challenging. Deep generative models can learn from massive material data, but they are typically trained for a single property objective or a fixed weighte…
+
+5. **[Conditional Flow Matching: Statistical Guarantees and Stability of Generation](https://arxiv.org/abs/2612.42058)**
+   `生成数学` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.42058)
+   <sub>命中：flow matching、wasserstein</sub>
+   > When does accurate velocity regression imply accurate conditional generation? We analyze additive interpolation from a Gaussian reference using independent covariate--response pairs.
+
+6. **[Probabilistic inference of air-carbon ablation model parameters using conditional flow matching](https://arxiv.org/abs/2612.42399)**
+   `生成模型` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.42399)
+   <sub>命中：flow matching</sub>
+   > Air carbon ablation models are central to predicting the thermochemical response of carbon based thermal protection systems during atmospheric entry. Existing finite-rate air carbon ablation (ACA) models contain numerous reaction rate parameters calibrated primarily using molecular beam scattering experiments performed…
 
 ## 按主题展开
 
-_（今日无）_
+### 机器学习势与通用势函数（MLIP / UMA） · 回落 ↓0.5×
+
+- **[Learning compact equivariant Hamiltonians for large-scale electronic structure across the magnetic symmetry hierarchy](https://arxiv.org/abs/2612.41862)**
+  `MLIP` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.41862)
+  <sub>命中：density functional theory、equivariant</sub>
+  > Large-scale magnetic electronic-structure calculations require accurate, efficient first-principles Hamiltonian representations.
 
 ## 工具与模型发布
 
@@ -38,12 +68,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 649 | ok |
-| crossref | 49 | ok |
-| openalex | 109 | ok |
+| arxiv | 667 | ok |
+| crossref | 51 | ok |
+| openalex | 84 | ok |
 | rss | 4 | ok |
 | github | 0 | ok |
 
-> 原始 811 → 去重 697 → 剔除标题噪声 21 → 低相关度 635 → 入库 41。
+> 原始 806 → 去重 693 → 剔除标题噪声 16 → 低相关度 642 → 入库 35。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
