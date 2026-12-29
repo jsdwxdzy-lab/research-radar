@@ -1,15 +1,20 @@
 # 科研雷达 · 2026-12-29（周二）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 09:08 · 抓取窗口 12-27 17:08 → 现在 · 候选 666 → 本轮入库 40 → 今日累计 **0**（本次 +0） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 10:08 · 抓取窗口 12-27 18:08 → 现在 · 候选 697 → 本轮入库 41 → 今日累计 **1**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- 窗口内没有达到相关度阈值的新条目。可以考虑提高 `lookback_hours`，或补充主题关键词。
+- **最高相关度**：Learning compact equivariant Hamiltonians for large-scale electronic structure across the…（2.7）
+- **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（17 篇）
+- **构成**：机器学习势与通用势函数（MLIP / UMA） 1
 
 ## 今日最值得看
 
-_（今日无）_
+1. **[Learning compact equivariant Hamiltonians for large-scale electronic structure across the magnetic symmetry hierarchy](https://arxiv.org/abs/2612.41862)**
+   `MLIP` · *arXiv* · 2026-12-25 · [PDF](https://arxiv.org/pdf/2612.41862)
+   <sub>命中：density functional theory、equivariant</sub>
+   > Large-scale magnetic electronic-structure calculations require accurate, efficient first-principles Hamiltonian representations. Neural Hamiltonians constrained only by joint spin--lattice rotations do not guarantee independent spin-rotation equivariance without spin--orbit coupling (SOC), while multi-zeta bases yield…
 
 ## 按主题展开
 
@@ -33,12 +38,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 617 | ok |
-| crossref | 48 | ok |
+| arxiv | 649 | ok |
+| crossref | 49 | ok |
 | openalex | 109 | ok |
 | rss | 4 | ok |
 | github | 0 | ok |
 
-> 原始 778 → 去重 666 → 剔除标题噪声 21 → 低相关度 605 → 入库 40。
+> 原始 811 → 去重 697 → 剔除标题噪声 21 → 低相关度 635 → 入库 41。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
