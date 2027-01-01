@@ -1,13 +1,13 @@
 # 科研雷达 · 2027-01-01（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 12:48 · 抓取窗口 12-30 20:48 → 现在 · 候选 807 → 本轮入库 66 → 今日累计 **15**（本次 +6） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 15:40 · 抓取窗口 12-30 23:40 → 现在 · 候选 805 → 本轮入库 66 → 今日累计 **16**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
 - **最高相关度**：A Solid-Solution Strategy for Stabilizing a Metastable Polymorph Lattice with Simultaneous…（10.7）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（24 篇）
-- **构成**：分子晶体结构预测（CSP）与能量图景 4 · 生成模型相关数学 4 · 机器学习势与通用势函数（MLIP / UMA） 3 · 化学相关生成模型（分子、材料与反应） 3 · 晶体生成模型与逆向设计 1
+- **构成**：分子晶体结构预测（CSP）与能量图景 4 · 化学相关生成模型（分子、材料与反应） 4 · 生成模型相关数学 4 · 机器学习势与通用势函数（MLIP / UMA） 3 · 晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
@@ -67,6 +67,11 @@
   <sub>命中：generative models、diffusion model</sub>
   > Computational catalyst discovery still relies on screening predefined structures. Generative models could accelerate this search by designing catalyst surfaces from target reaction energetics.
 
+- **[A generative algorithm for atomically heterogeneous materials](https://arxiv.org/abs/2612.51200)**
+  `生成模型` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.51200)
+  <sub>命中：generative model、diffusion models</sub>
+  > Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale.
+
 - **[Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning](https://arxiv.org/abs/2612.49778)**
   `生成模型` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.49778)
   <sub>命中：foundation model、de novo</sub>
@@ -112,12 +117,12 @@ _（窗口内没有命中关注主题的新闻）_
 
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
-| arxiv | 719 | ok |
-| crossref | 73 | ok |
+| arxiv | 723 | ok |
+| crossref | 74 | ok |
 | openalex | 120 | ok |
 | rss | 5 | ok |
 | github | 2 | ok |
 
-> 原始 919 → 去重 807 → 剔除标题噪声 25 → 低相关度 716 → 入库 66。
+> 原始 924 → 去重 805 → 剔除标题噪声 26 → 低相关度 713 → 入库 66。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
