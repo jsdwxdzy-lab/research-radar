@@ -1,45 +1,45 @@
 # 科研雷达 · 2027-01-01（周五）
 
 > 领域：计算化学 / 有机分子晶体结构预测、化学生成模型、有机铁电计算与手性分子晶体；低优先级跟踪视觉生成  
-> 自动生成 15:40 · 抓取窗口 12-30 23:40 → 现在 · 候选 805 → 本轮入库 66 → 今日累计 **16**（本次 +1） · 来源 arxiv/crossref/openalex/rss/github
+> 自动生成 17:41 · 抓取窗口 12-31 01:41 → 现在 · 候选 781 → 本轮入库 64 → 今日累计 **18**（本次 +2） · 来源 arxiv/crossref/openalex/rss/github
 
 ## 今日速览
 
-- **最高相关度**：A Solid-Solution Strategy for Stabilizing a Metastable Polymorph Lattice with Simultaneous…（10.7）
+- **最高相关度**：Stress-Testing Machine-Learned Interatomic Potentials for Temperature-Dependent Crystal St…（13.1）
 - **本周条目最多**：机器学习势与通用势函数（MLIP / UMA）（24 篇）
-- **构成**：分子晶体结构预测（CSP）与能量图景 4 · 化学相关生成模型（分子、材料与反应） 4 · 生成模型相关数学 4 · 机器学习势与通用势函数（MLIP / UMA） 3 · 晶体生成模型与逆向设计 1
+- **构成**：分子晶体结构预测（CSP）与能量图景 6 · 化学相关生成模型（分子、材料与反应） 4 · 生成模型相关数学 4 · 机器学习势与通用势函数（MLIP / UMA） 3 · 晶体生成模型与逆向设计 1
 
 ## 今日最值得看
 
-1. **[A Solid-Solution Strategy for Stabilizing a Metastable Polymorph Lattice with Simultaneous Permeability Tuning and Trace Detection](https://doi.org/10.1021/acs.cgd.6c01594)**
+1. **[Stress-Testing Machine-Learned Interatomic Potentials for Temperature-Dependent Crystal Structure Prediction](https://doi.org/10.26434/chemrxiv.15015295/v1)**
+   `CSP` · *ChemRxiv* · 2026-12-30
+   <sub>命中：crystal structure prediction (csp)、crystal structure prediction、dispersion-corrected、molecular crystals、crystal structure</sub>
+   > Universal machine-learned interatomic potentials (MLIPs) promise first-principles accuracy for molecular crystals at greatly reduced cost, but are limited by the level of theory and structures used in training.
+
+2. **[A Solid-Solution Strategy for Stabilizing a Metastable Polymorph Lattice with Simultaneous Permeability Tuning and Trace Detection](https://doi.org/10.1021/acs.cgd.6c01594)**
    `CSP` · *Crystal Growth & Design* · 2026-12-31
    <sub>命中：lattice energy、space group、polymorph、cocrystal</sub>
    > Here, we show that nicotinamide (NIA) incorporation stabilizes the lattice of metastable favipiravir (FPV) Form II, tunes membrane transport, and enables monitoring of phase conversion. In neat FPV, Form II (FPV-II) is metastable relative to Form I (FPV-I).
 
-2. **[Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations](https://arxiv.org/abs/2612.49902)**
-   `MLIP` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.49902)
+3. **[Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations](https://arxiv.org/abs/2612.49902)**
+   `MLIP` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.49902) · 多源×2
    <sub>命中：nequip、mlip、mace</sub>
    > We develop auto-kappa-MLIP, an automated workflow that integrates universal machine-learning interatomic potentials (uMLIPs) into anharmonic lattice dynamics calculations, enabling efficient and systematic lattice thermal conductivity ($κ_L$) calculations for diverse crystalline materials.
 
-3. **[GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics](https://arxiv.org/abs/2612.50112)**
+4. **[GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics](https://arxiv.org/abs/2612.50112)**
    `生成模型` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.50112)
    <sub>命中：generative models、autoregressive、flow matching</sub>
    > Ab initio molecular dynamics (AIMD) reveals atomic-scale motion at a computational cost that limits accessible timescales. Generative models offer a way to learn dynamics directly from trajectories, but accurately reproducing the coordinated motion of interacting atoms over successive generation steps remains challengi…
 
-4. **[No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces](https://arxiv.org/abs/2612.50715)**
+5. **[No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces](https://arxiv.org/abs/2612.50715)**
    `MLIP` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.50715)
    <sub>命中：machine-learned interatomic potential、interatomic potential、fine-tuning</sub>
    > Ab initio molecular dynamics (AIMD) simulations at constant electrode potential describe electrified solid-liquid interfaces from first principles; however, their computational demand limits trajectory lengths to tens of picoseconds.
 
-5. **[The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery](https://arxiv.org/abs/2612.50434)**
+6. **[The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery](https://arxiv.org/abs/2612.50434)**
    `生成设计` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.50434)
    <sub>命中：crystal generation、wyckoff</sub>
    > Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search.
-
-6. **[Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials](https://arxiv.org/abs/2612.50794)**
-   `MLIP` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.50794)
-   <sub>命中：equivariant、fine-tuning、mace</sub>
-   > Equivariant machine-learning interatomic potentials (MLIPs) are usually more accurate and transferable but slower than invariant MLIPs. One key reason for their lower efficiency is that redundant entries in full Cartesian arrays of size $3^\ell$ increase runtime and GPU memory use, while spherical models retain costly…
 
 ## 按主题展开
 
@@ -59,6 +59,11 @@
   `CSP` · *Crystal Growth & Design* · 2026-12-31
   <sub>命中：crystal packing</sub>
   > Energetic isomers can exhibit substantial differences in crystal density (dc) despite having identical molecular compositions, providing a suitable model to elucidate structure-density relationships a…
+
+- **[A review on combining machine learning for characterization and analysis of microstructure and spectral data of materials](https://doi.org/10.62184/in.jin010420266)**
+  `CSP` · *Integrated Nano* · 2026-12-31
+  <sub>命中：crystal structure、space group</sub>
+  > Integrating machine learning (ML) with advanced analytical methods like Raman spectroscopy and X-ray diffraction (XRD) has greatly improved material characterization.
 
 ### 化学相关生成模型（分子、材料与反应） · 持平
 
@@ -99,6 +104,13 @@
   <sub>命中：optimal transport、wasserstein</sub>
   > Assessing and certifying the performance of a learned model under distribution shifts is essential for its deployment.
 
+### 机器学习势与通用势函数（MLIP / UMA） · 持平
+
+- **[Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials](https://arxiv.org/abs/2612.50794)**
+  `MLIP` · *arXiv* · 2026-12-31 · [PDF](https://arxiv.org/pdf/2612.50794)
+  <sub>命中：equivariant、fine-tuning、mace</sub>
+  > Equivariant machine-learning interatomic potentials (MLIPs) are usually more accurate and transferable but slower than invariant MLIPs.
+
 ## 工具与模型发布
 
 _（窗口内没有关注工具的版本发布）_
@@ -118,11 +130,11 @@ _（窗口内没有命中关注主题的新闻）_
 | 数据源 | 抓取 | 状态 |
 | --- | --- | --- |
 | arxiv | 723 | ok |
-| crossref | 74 | ok |
-| openalex | 120 | ok |
+| crossref | 46 | ok |
+| openalex | 127 | ok |
 | rss | 5 | ok |
-| github | 2 | ok |
+| github | 1 | ok |
 
-> 原始 924 → 去重 805 → 剔除标题噪声 26 → 低相关度 713 → 入库 66。
+> 原始 902 → 去重 781 → 剔除标题噪声 28 → 低相关度 689 → 入库 64。
 
 <sub>配置 `config/config.json` · 历史 `state/radar.sqlite3` · 重跑 `./run_daily.sh` · 调试 `python3 -m radar explain '标题'`</sub>
